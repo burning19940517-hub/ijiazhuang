@@ -1,0 +1,36 @@
+{
+  "version": "1.7.0-a-ui-8",
+  "stage": "page-drawing",
+  "verifiedAt": "2026-08-01T18:00:00+08:00",
+  "package": { "pages": 28, "scenarios": 224, "controls": 812, "implemented": 0, "runtime": "not-run" },
+  "project": { "persistentPages": 198, "uiComplete": 185, "scenarios": 1240, "pendingControls": 3792, "implemented": 0, "runtimeNotRun": 3792 },
+  "admin": { "persistentPages": 140, "uiComplete": 127, "notStarted": 13 },
+  "checks": {
+    "productionBuild": "pass",
+    "staticContracts": "pass",
+    "aui1ThroughAui8Regression": "pass",
+    "skillManifestNonStrict": "pass",
+    "skillManifestStrict": "expected-fail-page-drawing-stage",
+    "utf8Json": "pass",
+    "browserScenarios": { "checked": 224, "passed": 224, "failed": 0 },
+    "responsiveCanvas": { "checked": 112, "passed": 112, "widths": [1280, 1440, 1600, 1920] },
+    "crossPackageBrowserRegression": { "checked": 10, "passed": 10 },
+    "duplicateProductControlIds": 0,
+    "missingProductControlIds": 0,
+    "brokenImages": 0,
+    "documentHorizontalOverflow": 0,
+    "reviewColumnOverlap": 0,
+    "runtimeErrors": 0,
+    "consoleErrors": 0,
+    "experienceModeInternalTerms": 0
+  },
+  "targetedRepair": {
+    "issue": "A-UI-8业务操作区曾显示interaction-pending评审术语",
+    "rootCause": "产品画布直接复用了控件合同状态文案",
+    "file": "src/aui8-pages.js",
+    "repair": "保留禁用业务入口，将标题与说明改为面向后台用户的权限、金额、双人复核和审计提示",
+    "retest": "体验模式隐藏树、Scenario、注释、页面标题区且内部术语计数为0；评审模式三栏恢复"
+  },
+  "simulationBoundaries": ["no real payout", "no real invoice", "no real fraud engine", "no real tax service", "no backend", "no deployment"]
+}
+

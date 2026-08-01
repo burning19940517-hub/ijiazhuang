@@ -1,0 +1,46 @@
+{
+  "candidateVersion": "1.4.0-a-ui-5",
+  "stage": "A-UI-5-page-drawing",
+  "generatedAt": "2026-08-02T18:30:00+08:00",
+  "package": { "pages": 15, "scenarios": 121, "controls": 357, "uiComplete": 15, "implemented": 0 },
+  "project": { "pages": 164, "uiComplete": 121, "scenarios": 704, "controls": 1956, "runtimeTestsNotRun": 1956 },
+  "admin": { "persistentPages": 106, "uiComplete": 63, "notStarted": 43 },
+  "baselines": {
+    "customer": { "pages": 41, "scenarios": 184, "controls": 451, "passed": true },
+    "worker": { "pages": 17, "scenarios": 100, "controls": 253, "passed": true },
+    "aui1": { "pages": 6, "scenarios": 34, "controls": 97, "passed": true },
+    "aui2": { "pages": 17, "scenarios": 89, "controls": 278, "passed": true },
+    "aui3": { "pages": 12, "scenarios": 79, "controls": 237, "passed": true },
+    "aui4": { "pages": 13, "scenarios": 97, "controls": 283, "passed": true }
+  },
+  "browser": {
+    "scenarioChecks": 121,
+    "scenarioFailures": 0,
+    "responsiveWidths": [1280, 1440, 1600, 1920],
+    "responsiveChecks": 60,
+    "responsiveFailures": 0,
+    "regressionPages": ["C-01", "C-14", "T-02", "T-09-02", "A-00-01", "A-02-01", "A-03-07", "A-05-02"],
+    "regressionFailures": 0,
+    "brokenImages": 0,
+    "horizontalOverflowFailures": 0,
+    "duplicateControlIdFailures": 0,
+    "runtimeOrConsoleErrors": 0,
+    "reviewPanelIntersections": 0,
+    "experienceModeInternalTermsVisible": false
+  },
+  "assertions": {
+    "formalOrderBoundary": true,
+    "noPaymentBeforeSizeConfirmation": true,
+    "mainSubItemIsolation": true,
+    "stageRatioTotals100": true,
+    "unknownPaymentBlocksDuplicateActions": true,
+    "postShipmentCustomerRefundBlocked": true,
+    "authorizedBackendRefundRequiresApproval": true,
+    "partialRefundIsolation": true,
+    "amountsUseMinorUnits": true,
+    "selfApprovalBlocked": true,
+    "aui4A1203SemanticPreserved": true
+  },
+  "validators": { "build": "pass", "static": "pass", "manifest": "pass", "strictManifest": "expected-reject", "utf8Json": "pass" },
+  "interactionState": { "implemented": 0, "status": "interaction-pending", "runtimeTests": "not-run" }
+}

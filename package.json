@@ -1,0 +1,26 @@
+{
+  "name": "aijiazhuang-local-prototype",
+  "version": "1.8.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "serve": "node scripts/serve.mjs",
+    "check": "node scripts/check-static.mjs",
+    "audit:customer": "node scripts/audit-customer-stage.mjs",
+    "audit:worker:tui1": "node scripts/audit-worker-tui1.mjs",
+    "audit:worker:tui2": "node scripts/audit-worker-tui2.mjs",
+    "audit:worker:tui3": "node scripts/audit-worker-tui3.mjs",
+    "audit:worker:stage": "node scripts/audit-worker-stage.mjs",
+    "audit:admin:aui1": "node scripts/audit-admin-aui1.mjs",
+    "audit:admin:aui2": "node scripts/audit-admin-aui2.mjs",
+    "audit:admin:aui3": "node scripts/audit-admin-aui3.mjs",
+    "audit:admin:aui4": "node scripts/audit-admin-aui4.mjs",
+    "audit:admin:aui5": "node scripts/audit-admin-aui5.mjs",
+    "audit:admin:aui6": "node scripts/audit-admin-aui6.mjs",
+    "audit:admin:aui7": "node scripts/audit-admin-aui7.mjs",
+    "audit:admin:aui8": "node scripts/audit-admin-aui8.mjs",
+    "audit:admin:aui9": "node scripts/audit-admin-aui9.mjs",
+    "audit:admin:stage": "node scripts/audit-admin-stage.mjs"
+  }
+}

@@ -1,0 +1,179 @@
+{
+  "schemaVersion": "1.0",
+  "reportId": "AIJIAZHUANG-C-PAGE-DRAWING-STAGE-GATE",
+  "generatedAt": "2026-08-01T10:20:41+08:00",
+  "candidateVersion": "0.6.4-c-stage-gate",
+  "status": "passed-with-targeted-fixes",
+  "scope": {
+    "included": ["C端页面树", "C端页面与同页场景", "页面和控件注释", "业务口径", "响应式与评审壳", "静态与浏览器证据"],
+    "excluded": ["师傅端", "后台端", "正式产品交互", "后端", "线上部署"]
+  },
+  "baseline": {
+    "persistentPagesOverall": 138,
+    "customerPersistentPages": 41,
+    "customerUiCompletePages": 41,
+    "customerScenarios": 184,
+    "customerPendingControls": 451,
+    "implementedPages": 0,
+    "interactionRuntimeTests": { "total": 451, "status": "not-run" }
+  },
+  "migrationAudit": [
+    { "legacyId": "C-07", "aliasTarget": "C-07-01", "legacyInTree": false },
+    { "legacyId": "C-08", "aliasTarget": "C-08-01", "legacyInTree": false },
+    { "legacyId": "C-09", "aliasTarget": "C-09-01", "legacyInTree": false },
+    { "legacyId": "C-10", "aliasTarget": "C-10-01", "legacyInTree": false },
+    { "legacyId": "C-11", "aliasTarget": "C-11-01", "legacyInTree": false },
+    { "legacyId": "C-16", "aliasTarget": "C-16-01", "legacyInTree": false },
+    { "legacyId": "C-19", "aliasTarget": "C-19-01", "legacyInTree": false },
+    { "legacyId": "C-20", "aliasTarget": "C-20-01", "legacyInTree": false },
+    { "legacyId": "C-21", "aliasTarget": "C-21-01", "legacyInTree": false }
+  ],
+  "pageMatrix": [
+    {
+      "moduleId": "C-M01",
+      "moduleName": "启动与授权",
+      "pages": [
+        { "pageId": "C-LOGIN-01", "scenarios": ["first-login", "wechat-denied", "phone-conflict", "login-failed", "account-limited"], "controlCount": 12, "ruleRefs": ["BR-11"] }
+      ]
+    },
+    {
+      "moduleId": "C-M02",
+      "moduleName": "发现与产品库",
+      "pages": [
+        { "pageId": "C-01", "scenarios": ["normal", "no-service-city"], "controlCount": 18, "ruleRefs": ["BR-01"] },
+        { "pageId": "C-02", "scenarios": ["normal", "no-results"], "controlCount": 11, "ruleRefs": ["BR-01"] },
+        { "pageId": "C-03", "scenarios": ["normal", "related-offline"], "controlCount": 10, "ruleRefs": ["BR-01"] },
+        { "pageId": "C-04", "scenarios": ["normal", "measurement-risk"], "controlCount": 8, "ruleRefs": ["BR-01", "BR-03"] },
+        { "pageId": "C-05", "scenarios": ["normal", "invalid-items"], "controlCount": 12, "ruleRefs": ["BR-01"] }
+      ]
+    },
+    {
+      "moduleId": "C-M03",
+      "moduleName": "选品与测量",
+      "pages": [
+        { "pageId": "C-06", "scenarios": ["multi-merchant", "inventory-changed"], "controlCount": 8, "ruleRefs": ["BR-02"] },
+        { "pageId": "C-07-01", "scenarios": ["task-isolation", "same-sku-repeat", "platform-preferred"], "controlCount": 8, "ruleRefs": ["BR-02", "BR-03"] },
+        { "pageId": "C-07-02", "scenarios": ["whole-house", "partial-renovation", "component-template"], "controlCount": 8, "ruleRefs": ["BR-02", "BR-03"] },
+        { "pageId": "C-07-03", "scenarios": ["whole-house-complex", "partial-scope", "component-template", "missing-required", "numeric-risk"], "controlCount": 9, "ruleRefs": ["BR-02", "BR-03"] },
+        { "pageId": "C-07-04", "scenarios": ["complete", "missing-required", "upload-failed"], "controlCount": 8, "ruleRefs": ["BR-02", "BR-03"] },
+        { "pageId": "C-07-05", "scenarios": ["ready", "blocked", "snapshot-readonly"], "controlCount": 9, "ruleRefs": ["BR-02", "BR-03"] },
+        { "pageId": "C-08-01", "scenarios": ["available", "no-slots"], "controlCount": 9, "ruleRefs": ["BR-02", "BR-03"] },
+        { "pageId": "C-08-02", "scenarios": ["awaiting-worker", "accepted", "en-route", "arrived", "completed", "cancel-policy"], "controlCount": 9, "ruleRefs": ["BR-02", "BR-03"] },
+        { "pageId": "C-09-01", "scenarios": ["ready", "self-measure-risk", "version-updated"], "controlCount": 9, "ruleRefs": ["BR-02", "BR-03", "BR-04"] },
+        { "pageId": "C-09-02", "scenarios": ["merchant-pending", "merchant-confirmed", "merchant-rejected", "merchant-timeout", "merchant-counteroffer"], "controlCount": 9, "ruleRefs": ["BR-03", "BR-04"] },
+        { "pageId": "C-09-03", "scenarios": ["single-merchant-ready", "multi-merchant-split", "partial-items-unready", "validation-blocked"], "controlCount": 10, "ruleRefs": ["BR-02", "BR-04", "BR-08"] },
+        { "pageId": "C-10-01", "scenarios": ["deposit-due", "midterm-due", "final-due", "deadline-near", "payment-overdue"], "controlCount": 10, "ruleRefs": ["BR-05", "BR-09"] },
+        { "pageId": "C-10-02", "scenarios": ["success", "failed", "cancelled", "processing", "duplicate-blocked"], "controlCount": 8, "ruleRefs": ["BR-05"] }
+      ]
+    },
+    {
+      "moduleId": "C-M04",
+      "moduleName": "找工帮",
+      "pages": [
+        { "pageId": "C-11-01", "scenarios": ["nearby-normal", "location-denied", "no-workers", "map-failed", "filtered-empty"], "controlCount": 10, "ruleRefs": ["BR-06", "BR-07"] },
+        { "pageId": "C-11-02", "scenarios": ["standard-install", "urgent-repair", "linked-product", "validation-blocked", "out-of-area"], "controlCount": 12, "ruleRefs": ["BR-06", "BR-07"] },
+        { "pageId": "C-11-03", "scenarios": ["dispatching", "matched", "no-match", "worker-rejected", "user-cancelled", "platform-paused"], "controlCount": 9, "ruleRefs": ["BR-06"] },
+        { "pageId": "C-12", "scenarios": ["available", "schedule-full", "profile-partial-failed"], "controlCount": 9, "ruleRefs": ["BR-06"] }
+      ]
+    },
+    {
+      "moduleId": "C-M05",
+      "moduleName": "消息",
+      "pages": [
+        { "pageId": "C-13", "scenarios": ["unread-mixed", "all-read", "first-use-empty", "load-failed", "conversation-closed"], "controlCount": 10, "ruleRefs": ["BR-07"] },
+        { "pageId": "C-14", "scenarios": ["worker-normal", "merchant-quote", "support-complaint", "contact-safety", "offline-surcharge", "upload-failed", "send-failed", "read-only", "history-failed"], "controlCount": 16, "ruleRefs": ["BR-07", "BR-08"] }
+      ]
+    },
+    {
+      "moduleId": "C-M06",
+      "moduleName": "我的与交易",
+      "pages": [
+        { "pageId": "C-15", "scenarios": ["signed-in", "profile-incomplete", "overdue-actions", "account-limited"], "controlCount": 12, "ruleRefs": ["BR-05", "BR-10", "BR-11"] },
+        { "pageId": "C-16-01", "scenarios": ["multi-status", "filter-empty", "load-failed", "multi-merchant-partial", "refund-after-sale"], "controlCount": 10, "ruleRefs": ["BR-02", "BR-05", "BR-08"] },
+        { "pageId": "C-16-02", "scenarios": ["await-first-payment", "merchant-confirming", "production", "partial-shipped", "await-install", "await-acceptance", "dispute", "completed", "after-sale"], "controlCount": 16, "ruleRefs": ["BR-02", "BR-03", "BR-05", "BR-08", "BR-09"] },
+        { "pageId": "C-17", "scenarios": ["multiple-due", "deadline-near", "overdue", "nothing-due", "refund-processing"], "controlCount": 12, "ruleRefs": ["BR-05", "BR-08"] },
+        { "pageId": "C-18", "scenarios": ["await-acceptance", "partial-failed", "reinspection", "dispute-paused", "auto-near", "completed-rated"], "controlCount": 14, "ruleRefs": ["BR-03", "BR-09"] },
+        { "pageId": "C-19-01", "scenarios": ["product-quality", "platform-measurement", "user-self-measure", "installation-quality", "evidence-insufficient", "out-of-window"], "controlCount": 13, "ruleRefs": ["BR-03", "BR-08", "BR-09"] },
+        { "pageId": "C-19-02", "scenarios": ["platform-review", "responsible-pending", "evidence-needed", "remediation", "reinspection", "dispute-escalated", "solution-complete", "closed"], "controlCount": 14, "ruleRefs": ["BR-03", "BR-09"] },
+        { "pageId": "C-20-01", "scenarios": ["earnings", "new-empty", "clawback-limited"], "controlCount": 10, "ruleRefs": ["BR-10"] },
+        { "pageId": "C-20-02", "scenarios": ["materials", "ineligible-offline", "generation-failed", "compliance-updated"], "controlCount": 11, "ruleRefs": ["BR-10"] },
+        { "pageId": "C-20-03", "scenarios": ["two-level", "first-level-only", "expiring", "relationship-dispute", "empty-team"], "controlCount": 10, "ruleRefs": ["BR-10"] },
+        { "pageId": "C-20-04", "scenarios": ["estimated", "frozen", "settleable", "refund-deduction", "attribution-dispute", "load-failed"], "controlCount": 12, "ruleRefs": ["BR-10"] },
+        { "pageId": "C-20-05", "scenarios": ["withdrawable", "below-minimum", "processing", "arrival-failed", "account-abnormal", "clawback-shortfall"], "controlCount": 14, "ruleRefs": ["BR-10"] },
+        { "pageId": "C-21-01", "scenarios": ["complete", "incomplete", "avatar-failed", "content-invalid", "save-failed"], "controlCount": 12, "ruleRefs": ["BR-11"] },
+        { "pageId": "C-21-02", "scenarios": ["multiple", "empty", "out-of-scope", "incomplete", "default-confirm"], "controlCount": 13, "ruleRefs": ["BR-11"] },
+        { "pageId": "C-21-03", "scenarios": ["multiple-houses", "new-empty", "history", "address-change", "archived"], "controlCount": 13, "ruleRefs": ["BR-02", "BR-11"] },
+        { "pageId": "C-21-04", "scenarios": ["normal", "security-risk", "permissions-off", "closure-blocked", "account-limited"], "controlCount": 14, "ruleRefs": ["BR-11"] }
+      ]
+    }
+  ],
+  "businessRuleCoverage": [
+    { "id": "BR-01", "rule": "首页、广告、产品库及整装/局改/散件并存", "status": "passed", "pages": ["C-01", "C-02", "C-03", "C-04", "C-05"] },
+    { "id": "BR-02", "rule": "SelectionItem/MeasurementTask隔离，同SKU二次购买和HouseProfile非全局锁", "status": "passed", "pages": ["C-06", "C-07-01", "C-07-02", "C-07-03", "C-07-04", "C-07-05", "C-08-01", "C-08-02", "C-09-01", "C-09-03", "C-16-01", "C-16-02", "C-21-03"] },
+    { "id": "BR-03", "rule": "99元量房配置与用户/平台/商品/安装责任边界", "status": "passed", "pages": ["C-04", "C-07-01", "C-07-02", "C-07-03", "C-07-04", "C-07-05", "C-08-01", "C-08-02", "C-09-01", "C-09-02", "C-16-02", "C-18", "C-19-01", "C-19-02"] },
+    { "id": "BR-04", "rule": "方案报价与商家履约确认后才生成正式主订单", "status": "passed", "pages": ["C-09-01", "C-09-02", "C-09-03"] },
+    { "id": "BR-05", "rule": "30/50/20为可配置演示基线且支付中心位于我的", "status": "passed", "pages": ["C-10-01", "C-10-02", "C-15", "C-16-01", "C-16-02", "C-17"] },
+    { "id": "BR-06", "rule": "1km脱敏公开供给与平台派单", "status": "passed", "pages": ["C-11-01", "C-11-02", "C-11-03", "C-12"] },
+    { "id": "BR-07", "rule": "消息允许联系方式、平台统一安装费与线下加价投诉提示", "status": "passed", "pages": ["C-11-01", "C-11-02", "C-13", "C-14"] },
+    { "id": "BR-08", "rule": "待发货前退款申请进入审核，之后由客服后台处理", "status": "passed", "pages": ["C-09-03", "C-14", "C-16-01", "C-16-02", "C-17", "C-19-01"] },
+    { "id": "BR-09", "rule": "30天自动确认、整改/争议暂停与责任一致", "status": "passed", "pages": ["C-10-01", "C-16-02", "C-18", "C-19-01", "C-19-02"] },
+    { "id": "BR-10", "rule": "仅二级分销，90天为确定规则，其余为可配置演示基线", "status": "passed", "pages": ["C-15", "C-20-01", "C-20-02", "C-20-03", "C-20-04", "C-20-05"] },
+    { "id": "BR-11", "rule": "头像签名、地址快照、房屋档案与注销阻断完整", "status": "passed", "pages": ["C-LOGIN-01", "C-15", "C-21-01", "C-21-02", "C-21-03", "C-21-04"] }
+  ],
+  "structuralBrowserAudit": {
+    "status": "passed",
+    "pagesChecked": 41,
+    "scenariosChecked": 184,
+    "scenarioFailures": 0,
+    "controlScenarioUnion": 451,
+    "missingMaterialControlIds": 0,
+    "duplicateProductOrDocumentControlIds": 0,
+    "brokenImages": 0,
+    "horizontalOverflowFailures": 0,
+    "placeholderScenes": 0,
+    "missingPageRoots": 0,
+    "runtimeErrors": 0,
+    "unhandledRejections": 0,
+    "consoleErrors": 0
+  },
+  "responsiveAudit": {
+    "status": "passed",
+    "representativePages": ["C-01", "C-07-03", "C-09-03", "C-11-01", "C-13", "C-16-02", "C-19-02", "C-20-01", "C-21-03"],
+    "phoneWidths": [375, 390, 430, 780],
+    "checks": 36,
+    "failures": 0,
+    "containerQuery": { "pageId": "C-20-01", "browserWidth": 1280, "at390": "2 columns", "at780": "4 columns", "status": "passed" },
+    "messageBottomBoundary": {
+      "checks": 8,
+      "c13At390": { "phoneWidth": 390, "tabbarWidth": 390, "position": "absolute", "scrollPaddingBottom": 82, "contained": true, "treeIntersection": false, "annotationIntersection": false },
+      "c14At390": { "phoneWidth": 390, "composerWidth": 390, "position": "relative", "tabbarCount": 0, "contained": true, "treeIntersection": false, "annotationIntersection": false }
+    },
+    "rootNavigationBoundary": { "pages": ["C-01", "C-11-01", "C-15"], "checks": 12, "failures": 0 },
+    "experienceMode": { "treeHidden": true, "scenarioHidden": true, "annotationsHidden": true, "phonePageVisible": true },
+    "reviewMode": { "browserWidthVerified": 1280, "treeWidth": 260, "canvasWidth": 655, "annotationWidth": 350, "panelIntersections": 0 },
+    "reviewShell1440": { "method": "static geometry plus narrower 1280 live stress test", "browserBindingSupportsExact1440": false, "calculatedCanvasWidthAfterScrollbar": 815, "desktopPhoneWidth": 780, "fits": true, "claimBoundary": "No fabricated 1440 screenshot" }
+  },
+  "targetedFixes": [
+    { "issue": "Search input ID was attached to outer label", "files": ["src/app.js", "src/ui5-pages.js", "src/ui6a-pages.js"], "result": "fixed" },
+    { "issue": "C-18/C-19-01 textarea ID was attached to composite wrapper", "files": ["src/ui6b1-pages.js"], "result": "fixed" },
+    { "issue": "C-04 install options were created but not mounted", "files": ["src/app.js"], "result": "fixed" },
+    { "issue": "C-05 invalid card and replacement button duplicated one control ID", "files": ["src/app.js"], "result": "fixed" },
+    { "issue": "C-07-03 read-only visual previews used uncontracted native inputs", "files": ["src/ui2-pages.js", "src/styles.css"], "result": "fixed" },
+    { "issue": "C-11-01 root page lacked four-item primary navigation", "files": ["src/ui4-pages.js", "src/ui4-data.js", "src/styles.css"], "result": "fixed without changing control count" },
+    { "issue": "C-01/C-05 legacy page scroll ownership placed TabBar below phone viewport", "files": ["src/app.js", "src/styles.css"], "result": "fixed with independent content scroller and in-screen navigation" },
+    { "issue": "Source audit false-positive for controlled dynamic UI-1 IDs", "files": ["scripts/audit-customer-stage.mjs"], "result": "audit logic corrected; browser union independently verified" }
+  ],
+  "validation": {
+    "productionBuild": "passed",
+    "skillManifestStructuralMode": "passed",
+    "skillManifestStrictImplementedMode": "not-applicable-expected-rejection-because-implemented-is-zero",
+    "customerStageAudit": "passed",
+    "utf8StrictDecode": "passed",
+    "jsonParse": "passed",
+    "replacementCharacterScan": "passed",
+    "mojibakeAndPlaceholderScan": "passed",
+    "deployment": "not-run"
+  },
+  "deferredInteractions": ["登录授权", "搜索筛选", "收藏", "购物车", "测量与照片", "量房预约", "方案接受", "订单提交", "微信支付", "定位地图", "需求提交与派单", "消息发送与上传", "退款与客服", "验收评价", "售后整改", "推广绑定与分享", "佣金提现", "资料地址房屋写入", "退出与注销"],
+  "nextStage": "待用户确认C端页面绘制大阶段后，才进入正式产品交互统一串联；本轮不进入师傅端或后台端。"
+}

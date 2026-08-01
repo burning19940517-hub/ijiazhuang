@@ -1,0 +1,63 @@
+{
+  "candidateVersion": "0.8.0-t-ui-2",
+  "timestamp": "2026-08-01T11:30:00+08:00",
+  "status": "pass",
+  "baseline": {
+    "productPages": 140,
+    "uiComplete": 51,
+    "scenarios": 239,
+    "pendingControls": 591,
+    "implemented": 0,
+    "runtimeTestsNotRun": 591
+  },
+  "tui2": {
+    "pages": 5,
+    "scenarios": 29,
+    "controls": 75,
+    "pageScenarioControlCounts": {
+      "T-04": [5, 13],
+      "T-05": [6, 17],
+      "T-06": [6, 16],
+      "T-07": [6, 15],
+      "T-08": [6, 14]
+    }
+  },
+  "browserReview": {
+    "scenarioChecks": 29,
+    "pageStateFailures": 0,
+    "controlScenarioUnion": 75,
+    "brokenImages": 0,
+    "duplicateControlIds": 0,
+    "horizontalOverflowFailures": 0,
+    "phoneFrameContainmentFailures": 0,
+    "runtimeErrors": 0,
+    "consoleErrors": 0
+  },
+  "responsiveReview": {
+    "pages": 5,
+    "viewports": [375, 390, 430, 780],
+    "checks": 20,
+    "failures": 0,
+    "fixedBottomEscapes": 0,
+    "liveReviewShellWidth": 1280,
+    "livePanelIntersections": 0,
+    "liveBodyOverflow": 0,
+    "exact1440BrowserViewportAvailable": false,
+    "reviewShell1440Evidence": "static geometry: 1440 - tree260 - annotation350 = canvas830; after 32px canvas padding, 798px remains for the 780px frame; 1280 live lower-bound stress passed"
+  },
+  "regression": {
+    "customer": { "pages": 41, "scenarios": 184, "controls": 451, "status": "pass" },
+    "tui1": { "pages": 5, "scenarios": 26, "controls": 65, "status": "pass" },
+    "browserPages": ["C-01", "C-13", "C-14", "T-02", "T-03"],
+    "browserFailures": 0
+  },
+  "encoding": {
+    "utf8Decoded": 56,
+    "jsonParsed": 8,
+    "replacementCharacters": 0,
+    "failures": 0,
+    "pendingFinalScan": false
+  },
+  "runtimeProductInteractions": { "status": "not-run", "implemented": 0 },
+  "deployment": { "status": "not-run", "policy": "local-only; no Sites; no online deployment" }
+}

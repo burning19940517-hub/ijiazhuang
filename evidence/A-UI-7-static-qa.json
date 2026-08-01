@@ -1,0 +1,60 @@
+{
+  "candidateVersion": "1.6.0-a-ui-7",
+  "generatedAt": "2026-08-04T12:00:00+08:00",
+  "scope": "A-UI-7 backend after-sales, remediation, disputes and customer service conversations",
+  "counts": {
+    "packagePages": 17,
+    "packageScenarios": 151,
+    "packageControls": 545,
+    "projectPersistentPages": 183,
+    "projectUiCompletePages": 157,
+    "projectScenarios": 1016,
+    "projectPendingControls": 2980,
+    "adminPersistentPages": 125,
+    "adminUiCompletePages": 99,
+    "adminNotStartedPages": 26,
+    "implementedControls": 0,
+    "runtimeTestsNotRun": 2980
+  },
+  "browser": {
+    "scenarioChecks": { "expected": 151, "passed": 151, "failed": 0 },
+    "responsiveChecks": { "pages": 17, "widths": [1280, 1440, 1600, 1920], "expected": 68, "passed": 68, "failed": 0 },
+    "regressionPages": ["C-14", "C-19-02", "T-09-02", "T-14", "A-08-05", "A-06-18", "A-10-09", "A-10-03", "A-10-17", "A-11-05"],
+    "regressionChecks": { "expected": 10, "passed": 10, "failed": 0 },
+    "brokenImages": 0,
+    "horizontalOverflow": 0,
+    "missingControlIds": 0,
+    "duplicateControlIds": 0,
+    "runtimeErrors": 0,
+    "consoleErrors": 0,
+    "reviewPanelIntersections": 0,
+    "experienceModeInternalTermsVisible": false,
+    "experienceModeScenarioVisible": false
+  },
+  "static": {
+    "productionBuild": "passed",
+    "manifestStructure": "passed",
+    "pageTreeAndAlias": "passed",
+    "utf8AndJson": "passed",
+    "skillManifestNonStrict": "passed",
+    "skillManifestStrict": "expected-reject-page-drawing-stage"
+  },
+  "regressionBaselines": {
+    "C": { "pages": 41, "scenarios": 184, "controls": 451 },
+    "T": { "pages": 17, "scenarios": 100, "controls": 253 },
+    "A-UI-1": { "pages": 6, "scenarios": 34, "controls": 97 },
+    "A-UI-2": { "pages": 17, "scenarios": 89, "controls": 278 },
+    "A-UI-3": { "pages": 12, "scenarios": 79, "controls": 237 },
+    "A-UI-4": { "pages": 13, "scenarios": 97, "controls": 283 },
+    "A-UI-5": { "pages": 15, "scenarios": 121, "controls": 357 },
+    "A-UI-6": { "pages": 19, "scenarios": 161, "controls": 479 }
+  },
+  "issues": [],
+  "deliveryTruth": {
+    "uiStatus": "ui-complete",
+    "businessInteractionStatus": "interaction-pending",
+    "backend": "not-developed",
+    "deployment": "not-performed",
+    "nextModuleStarted": false
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "candidateVersion": "1.5.0-a-ui-6",
+  "generatedAt": "2026-08-01T16:00:00+08:00",
+  "scope": "A-UI-6 backend logistics, platform dispatch and installation fulfillment",
+  "counts": {
+    "packagePages": 19,
+    "packageScenarios": 161,
+    "packageControls": 479,
+    "projectPersistentPages": 173,
+    "projectUiCompletePages": 140,
+    "projectScenarios": 865,
+    "projectPendingControls": 2435,
+    "adminPersistentPages": 115,
+    "adminUiCompletePages": 82,
+    "adminNotStartedPages": 33,
+    "implementedControls": 0,
+    "runtimeTestsNotRun": 2435
+  },
+  "browser": {
+    "scenarioChecks": { "expected": 161, "passed": 161, "failed": 0 },
+    "responsiveChecks": { "pages": 19, "widths": [1280, 1440, 1600, 1920], "expected": 76, "passed": 76, "failed": 0 },
+    "regressionPages": ["C-01", "C-14", "T-02", "T-09-02", "A-00-01", "A-02-01", "A-03-07", "A-05-02", "A-06-02", "A-08-05"],
+    "regressionChecks": { "expected": 10, "passed": 10, "failed": 0 },
+    "brokenImages": 0,
+    "horizontalOverflow": 0,
+    "missingControlIds": 0,
+    "duplicateControlIds": 0,
+    "runtimeErrors": 0,
+    "consoleErrors": 0,
+    "reviewPanelIntersections": 0,
+    "experienceModeInternalTermsVisible": false
+  },
+  "static": {
+    "productionBuild": "passed",
+    "manifestStructure": "passed",
+    "pageTreeAndAlias": "passed",
+    "utf8AndJson": "passed",
+    "skillManifestNonStrict": "passed",
+    "skillManifestStrict": "expected-reject-page-drawing-stage"
+  },
+  "regressionBaselines": {
+    "C": { "pages": 41, "scenarios": 184, "controls": 451 },
+    "T": { "pages": 17, "scenarios": 100, "controls": 253 },
+    "A-UI-1": { "pages": 6, "scenarios": 34, "controls": 97 },
+    "A-UI-2": { "pages": 17, "scenarios": 89, "controls": 278 },
+    "A-UI-3": { "pages": 12, "scenarios": 79, "controls": 237 },
+    "A-UI-4": { "pages": 13, "scenarios": 97, "controls": 283 },
+    "A-UI-5": { "pages": 15, "scenarios": 121, "controls": 357 }
+  },
+  "issues": [
+    {
+      "id": "AUI6-RUNTIME-001",
+      "finding": "A-UI-6 renderer map initially registered page renderer functions directly, so the review shell argument was treated as a page definition and scenario access failed.",
+      "rootCause": "Renderer signature mismatch between the shared shell contract and new page renderers.",
+      "fix": "Wrap every A-UI-6 renderer with its stable page ID before registration.",
+      "verification": "161/161 scenarios, 76/76 responsive combinations and 10/10 regression pages passed after the fix.",
+      "status": "closed"
+    }
+  ],
+  "deliveryTruth": {
+    "uiStatus": "ui-complete",
+    "businessInteractionStatus": "interaction-pending",
+    "backend": "not-developed",
+    "deployment": "not-performed",
+    "nextModuleStarted": false
+  }
+}

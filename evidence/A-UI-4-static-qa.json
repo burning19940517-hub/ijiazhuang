@@ -1,0 +1,62 @@
+{
+  "candidateVersion": "1.3.0-a-ui-4",
+  "stage": "admin-page-drawing-aui4",
+  "status": "pass",
+  "generatedAt": "2026-08-02T02:20:00+08:00",
+  "package": {
+    "pages": 13,
+    "scenarios": 97,
+    "controls": 283,
+    "implemented": 0,
+    "runtimeTests": "not-run"
+  },
+  "project": {
+    "persistentPages": 161,
+    "uiComplete": 106,
+    "scenarios": 583,
+    "pendingControls": 1599,
+    "runtimeTestsNotRun": 1599
+  },
+  "admin": {
+    "persistentPages": 103,
+    "uiComplete": 48,
+    "notStarted": 55
+  },
+  "baselineRegression": {
+    "customer": { "pages": 41, "scenarios": 184, "controls": 451, "status": "pass" },
+    "worker": { "pages": 17, "scenarios": 100, "controls": 253, "status": "pass" },
+    "aui1": { "pages": 6, "scenarios": 34, "controls": 97, "status": "pass" },
+    "aui2": { "pages": 17, "scenarios": 89, "controls": 278, "status": "pass" },
+    "aui3": { "pages": 12, "scenarios": 79, "controls": 237, "status": "pass" }
+  },
+  "browser": {
+    "scenarioLoads": { "checked": 97, "passed": 97 },
+    "responsive": { "checked": 52, "passed": 52, "widths": [1280, 1440, 1600, 1920] },
+    "brokenImages": 0,
+    "productHorizontalOverflow": 0,
+    "duplicateControlIds": 0,
+    "missingControlIds": 0,
+    "runtimeErrors": 0,
+    "consoleErrors": 0,
+    "reviewPanelIntersections": 0,
+    "experienceModeInternalTerms": 0,
+    "wideCanvasScrollScope": "canvas-stage-only"
+  },
+  "businessAssertions": {
+    "independentMeasurementTaskPerSelectionItem": "pass",
+    "repeatSkuCreatesNewTask": "pass",
+    "roomSupportsMultipleWalls": "pass",
+    "revisionOnlyWithinSameTask": "pass",
+    "legacyRequiresExplicitOwnership": "pass",
+    "noHouseGlobalLock": "pass",
+    "responsibilitySnapshotConsistent": "pass",
+    "formalOrderBoundary": "pass",
+    "measurementRulesVersionedAndConfigurable": "pass"
+  },
+  "files": {
+    "manifest": "prototype-manifest.json",
+    "treeAudit": "docs/aui4-page-tree-audit.md",
+    "coverage": "docs/aui4-coverage-matrix.md",
+    "report": "evidence/A-UI-4验收报告.md"
+  }
+}

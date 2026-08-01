@@ -1,0 +1,25 @@
+import{architectureTree,buildManifest,controlAnnotations,pageDefinitions}from"../src/data.js";
+import{aui4Renderers}from"../src/aui4-pages.js";
+const m=buildManifest(),failures=[],fail=x=>failures.push(x);
+const ids=["A-05-01","A-05-02","A-05-03","A-05-04","A-05-06","A-05-07","A-05-08","A-05-09","A-05-10","A-05-11","A-05-12","A-05-13","A-12-03"];
+const expected={"A-05-01":[7,19],"A-05-02":[8,24],"A-05-03":[8,23],"A-05-04":[7,19],"A-05-06":[7,20],"A-05-07":[7,19],"A-05-08":[7,22],"A-05-09":[7,19],"A-05-10":[8,23],"A-05-11":[7,21],"A-05-12":[8,24],"A-05-13":[8,22],"A-12-03":[8,28]};
+const pageKeys=["objective","entry","exits","role","objects","regions","rules","responsive","privacy","audit","recovery","scenarios"],controlKeys=["purpose","userAction","expectedResult","validation","dataObject","futureInterface","sideEffects","recovery","permission","notification","audit","privacy","crossRoleImpact","currentStatus"];
+for(const id of ids){const p=m.pages.find(x=>x.id===id),d=pageDefinitions[id];if(!p||p.platformId!=="admin"||p.uiStatus!=="ui-complete")fail(`${id}: ui-complete page missing`);if(typeof aui4Renderers[id]!=="function")fail(`${id}: renderer missing`);for(const k of pageKeys)if(!d?.[k]||!d[k].length)fail(`${id}: annotation missing ${k}`);if(d?.scenarios.length!==expected[id][0])fail(`${id}: scenario mismatch`);if((controlAnnotations[id]||[]).length!==expected[id][1])fail(`${id}: control mismatch`);for(const c of controlAnnotations[id]||[]){for(const k of controlKeys)if(!c[k]||!String(c[k]).length)fail(`${c.id}: contract missing ${k}`);if(c.currentStatus!=="interaction-pending")fail(`${c.id}: not pending`)}}
+const admins=m.pages.filter(x=>x.platformId==="admin"),aui4Sc=m.scenarios.filter(x=>ids.includes(x.pageId)),aui4Ctl=m.controls.filter(x=>ids.includes(x.pageId));
+if(m.pages.length<161||m.pages.filter(x=>x.uiStatus==="ui-complete").length<106||m.scenarios.length<583||m.controls.length<1599)fail("project baseline regressed");
+if(admins.length<103||admins.filter(x=>x.uiStatus==="ui-complete").length<48)fail("admin baseline regressed");
+if(aui4Sc.length!==97||aui4Ctl.length!==283)fail("A-UI-4 package totals mismatch");
+if(m.runtimeTests.length!==m.controls.length||m.runtimeTests.some(x=>x.status!=="not-run"))fail("runtime tests must all remain not-run");
+if(m.pages.some(x=>x.status==="implemented"||x.interactionStatus!=="interaction-pending"))fail("implemented claim detected");
+const packages=[["customer",/^C-/,41,184,451],["worker",/^T-/,17,100,253]];for(const[prefix,re,pages,sc,ctl]of packages){if(m.pages.filter(x=>x.platformId===prefix).length!==pages||m.scenarios.filter(x=>x.platformId===prefix).length!==sc||m.controls.filter(x=>re.test(x.pageId)).length!==ctl)fail(`${prefix} baseline regressed`)}
+const prior={aui1:[["A-00-01","A-01-01","A-01-02","A-01-05","A-12-01","A-12-06"],34,97],aui2:[["A-02-01","A-02-02","A-02-03","A-02-04","A-02-05","A-04-01","A-04-02","A-04-03","A-04-04","A-04-05","A-04-06","A-03-01","A-03-02","A-03-09","A-03-10","A-03-11","A-03-12"],89,278],aui3:[["A-03-13","A-03-04","A-03-14","A-03-15","A-03-05","A-03-06","A-03-07","A-03-19","A-03-03","A-03-16","A-03-17","A-03-18"],79,237]};
+for(const[name,[set,sc,ctl]]of Object.entries(prior))if(m.scenarios.filter(x=>set.includes(x.pageId)).length!==sc||m.controls.filter(x=>set.includes(x.pageId)).length!==ctl)fail(`${name} baseline regressed`);
+const module=architectureTree.find(x=>x.id==="admin")?.modules.find(x=>x.id==="A-05");if(!module||module.pages.length!==13)fail("A-05 tree must contain 13 persistent tasks");if(!m.pages.find(x=>x.id==="A-05-05"))fail("A-05-05 stable task missing");
+for(const [legacy,target] of [["A-05-01#资料尺寸方案报价混合列表","A-05-07"],["A-05-02#自测审核","A-05-08"],["A-05-02#量房服务单","A-05-09"],["A-05-02#测量报告对照","A-05-11"],["A-05-02#方案编辑","A-05-12"],["A-05-04#商家确认详情","A-05-13"]])if(!m.idMigrations.some(x=>x.legacyId===legacy&&x.aliasTarget===target))fail(`missing migration ${legacy}`);
+const semantic=JSON.stringify(ids.map(id=>pageDefinitions[id]));for(const term of ["SelectionItem","MeasurementTask","同 SKU","House→Room[]→Wall/Surface[]","revisionNo+1","legacy","不得静默","平台上门测量错误由平台负责","用户自测导致尺寸错误由用户承担","商品质量由平台负责","安装质量由工人负责","正式主订单","99元","后台可配置","待业务最终确认"])if(!semantic.includes(term))fail(`semantic assertion missing: ${term}`);
+if(/house\/global 完成锁/.test(semantic)&&!semantic.includes("禁止 house/global 完成锁"))fail("house/global lock wording invalid");
+if(failures.length){console.error(failures.join("\n"));process.exit(1)}
+console.log("A-UI-4 structural audit passed");
+console.log("A-UI-4: 13 pages / 97 scenarios / 283 pending controls");
+console.log(`Project: ${m.pages.length} pages / ${m.pages.filter(x=>x.uiStatus==="ui-complete").length} ui-complete / ${m.scenarios.length} scenarios / ${m.controls.length} pending controls`);
+console.log(`Admin: ${admins.length} persistent / ${admins.filter(x=>x.uiStatus==="ui-complete").length} ui-complete / ${admins.filter(x=>x.uiStatus==="not-started").length} not-started; implemented=0; runtime=${m.runtimeTests.length} not-run`);

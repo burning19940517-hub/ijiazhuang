@@ -1,0 +1,87 @@
+{
+  "schemaVersion": "1.0",
+  "candidateVersion": "0.9.1-t-stage-gate",
+  "timestamp": "2026-08-01T12:09:53+08:00",
+  "scope": "worker-page-drawing-stage-gate",
+  "status": "pass",
+  "boundaries": {
+    "businessInteractionsImplemented": 0,
+    "backendDeveloped": false,
+    "adminPagesEntered": false,
+    "deployed": false
+  },
+  "baseline": {
+    "project": { "persistentPages": 141, "uiComplete": 58, "scenarios": 284, "pendingControls": 704, "runtimeTestsNotRun": 704 },
+    "customer": { "persistentPages": 41, "uiComplete": 41, "scenarios": 184, "pendingControls": 451 },
+    "worker": { "modules": 5, "persistentPages": 17, "uiComplete": 17, "notStarted": 0, "scenarios": 100, "pendingControls": 253 }
+  },
+  "workerTree": [
+    { "moduleId": "T-M01", "name": "身份与入驻", "pageIds": ["T-01-01", "T-01-02", "T-01-03"], "scenarios": 15, "controls": 34 },
+    { "moduleId": "T-M02", "name": "工作台与派单", "pageIds": ["T-02", "T-03", "T-04"], "scenarios": 16, "controls": 44 },
+    { "moduleId": "T-M03", "name": "现场履约", "pageIds": ["T-05", "T-06", "T-07", "T-08"], "scenarios": 24, "controls": 62 },
+    { "moduleId": "T-M04", "name": "消息", "pageIds": ["T-09-01", "T-09-02"], "scenarios": 13, "controls": 30 },
+    { "moduleId": "T-M05", "name": "我的与经营", "pageIds": ["T-10", "T-11", "T-12", "T-13", "T-14"], "scenarios": 32, "controls": 83 }
+  ],
+  "pages": [
+    { "id": "T-01-01", "scenarios": 4, "controls": 10 },
+    { "id": "T-01-02", "scenarios": 6, "controls": 15 },
+    { "id": "T-01-03", "scenarios": 5, "controls": 9 },
+    { "id": "T-02", "scenarios": 5, "controls": 15 },
+    { "id": "T-03", "scenarios": 6, "controls": 16 },
+    { "id": "T-04", "scenarios": 5, "controls": 13 },
+    { "id": "T-05", "scenarios": 6, "controls": 17 },
+    { "id": "T-06", "scenarios": 6, "controls": 16 },
+    { "id": "T-07", "scenarios": 6, "controls": 15 },
+    { "id": "T-08", "scenarios": 6, "controls": 14 },
+    { "id": "T-09-01", "scenarios": 5, "controls": 13 },
+    { "id": "T-09-02", "scenarios": 8, "controls": 17 },
+    { "id": "T-10", "scenarios": 5, "controls": 14 },
+    { "id": "T-11", "scenarios": 7, "controls": 18 },
+    { "id": "T-12", "scenarios": 6, "controls": 17 },
+    { "id": "T-13", "scenarios": 7, "controls": 17 },
+    { "id": "T-14", "scenarios": 7, "controls": 17 }
+  ],
+  "migrations": {
+    "legacyNodesInTree": 0,
+    "aliases": { "T-01": "T-01-01", "T-09": "T-09-01" },
+    "status": "pass"
+  },
+  "crossRoleRules": [
+    { "id": "directed-dispatch", "customer": ["C-11-01", "C-11-03"], "worker": ["T-02", "T-03"], "status": "pass" },
+    { "id": "public-location-privacy", "customer": ["C-11-01", "C-12"], "worker": ["T-12", "T-13"], "status": "pass" },
+    { "id": "service-order-creation", "customer": ["C-16-02"], "worker": ["T-05"], "status": "pass" },
+    { "id": "item-scoped-work-order", "customer": ["C-16-02"], "worker": ["T-04", "T-05"], "status": "pass" },
+    { "id": "platform-pricing-and-fee", "customer": ["C-04", "C-16-02"], "worker": ["T-03", "T-05", "T-07", "T-11"], "status": "pass" },
+    { "id": "contact-safe-chat", "customer": ["C-14"], "worker": ["T-09-02"], "status": "pass" },
+    { "id": "completion-and-settlement", "customer": ["C-18", "C-19-02"], "worker": ["T-08", "T-11"], "status": "pass" },
+    { "id": "rejected-additional-work", "customer": ["C-19-02"], "worker": ["T-07"], "status": "pass" },
+    { "id": "four-party-responsibility", "customer": ["C-18", "C-19-01"], "worker": ["T-05", "T-08"], "status": "pass" },
+    { "id": "rating-complaint-appeal", "customer": ["C-12", "C-18"], "worker": ["T-12", "T-14"], "status": "pass" },
+    { "id": "worker-income-separation", "customer": ["C-20-05"], "worker": ["T-11"], "status": "pass" }
+  ],
+  "browser": {
+    "allWorkerScenarios": { "pages": 17, "scenarios": 100, "expectedControlUnion": 253, "actualControlUnion": 253, "failures": 0 },
+    "responsive": { "representativePages": 14, "widths": [375, 390, 430, 780], "checks": 56, "failures": 0 },
+    "reviewExperienceModes": { "liveViewport": 1280, "reviewColumnsDoNotIntersect": true, "experienceTreeRendered": false, "experienceAnnotationsRendered": false, "experienceScenarioVisible": false },
+    "reviewShell1440": { "exactBrowserViewportAvailable": false, "evidence": "1280 live lower-bound plus static geometry", "canvasColumn": 830, "canvasInner": 798, "preview": 780, "remaining": 18, "status": "pass" },
+    "customerRegression": { "pageIds": ["C-01", "C-11-01", "C-13", "C-14", "C-16-02", "C-18", "C-19-02"], "width": 390, "checks": 7, "failures": 0 },
+    "defects": { "brokenImages": 0, "horizontalOverflow": 0, "duplicateControlIds": 0, "missingControlIds": 0, "runtimeErrors": 0, "unhandledPromiseErrors": 0, "consoleErrors": 0 }
+  },
+  "fixes": [
+    { "id": "RESPONSIBILITY-VISIBILITY", "rootCause": "four-party responsibility was distributed and not directly visible as one contract", "files": ["src/tui2-data.js", "src/tui2-pages.js"], "retest": "pass" },
+    { "id": "LEGACY-T09-ACTIVE-REFERENCE", "rootCause": "earlier page annotations were not fully migrated after T-09 split", "files": ["src/tui1-data.js", "src/tui2-data.js"], "retest": "pass" },
+    { "id": "REVIEW-780-OVERLAP", "rootCause": "canvas stage allowed a wide child to visibly overflow into the annotation column", "files": ["src/styles.css"], "retest": "pass" }
+  ],
+  "verification": {
+    "productionBuild": "pass",
+    "staticCheck": "pass",
+    "workerStageAudit": "pass",
+    "skillManifestStructural": "pass",
+    "skillManifestStrict": "expected-rejection",
+    "skillManifestStrictReason": "page-drawing stage intentionally keeps implemented=0",
+    "utf8": "pass",
+    "json": "pass"
+  },
+  "formalProductInteractions": { "implemented": 0, "tests": 704, "status": "not-run" },
+  "next": "stop and wait for user confirmation; do not enter admin"
+}

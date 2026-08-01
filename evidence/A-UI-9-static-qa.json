@@ -1,0 +1,40 @@
+{
+  "version": "1.8.0-a-ui-9-admin-stage-gate",
+  "stage": "page-drawing",
+  "verifiedAt": "2026-08-06T20:00:00+08:00",
+  "package": { "pages": 12, "scenarios": 96, "controls": 348, "implemented": 0, "runtime": "not-run" },
+  "project": { "persistentPages": 197, "uiComplete": 197, "scenarios": 1336, "pendingControls": 4140, "implemented": 0, "runtimeNotRun": 4140 },
+  "admin": { "persistentPages": 139, "uiComplete": 139, "notStarted": 0, "scenarios": 1052, "pendingControls": 3436 },
+  "disposition": { "implementedV1": 12, "retiredDuplicate": 1, "deferredExistingPages": 0, "deferredFutureScopes": 1 },
+  "checks": {
+    "productionBuild": "pass",
+    "staticContracts": "pass",
+    "aui1ThroughAui9Regression": "pass",
+    "skillManifestNonStrict": "pass",
+    "skillManifestStrict": "expected-fail-page-drawing-stage",
+    "utf8Json": "pass-131-files",
+    "browserPackageScenarios": { "checked": 96, "passed": 96, "failed": 0 },
+    "browserAdminNormal": { "checked": 139, "passed": 139, "failed": 0 },
+    "responsivePackageCanvas": { "checked": 48, "passed": 48, "widths": [1280, 1440, 1600, 1920] },
+    "responsiveAdminFull": { "checked": 556, "passed": 556, "widths": [1280, 1440, 1600, 1920] },
+    "crossModuleRepresentative": { "checked": 16, "passed": 16 },
+    "duplicateProductControlIds": 0,
+    "missingProductControlIds": 0,
+    "brokenImages": 0,
+    "documentHorizontalOverflow": 0,
+    "reviewColumnOverlap": 0,
+    "runtimeErrors": 0,
+    "consoleErrors": 0,
+    "experienceModePanelsVisible": 0
+  },
+  "targetedRepair": {
+    "issue": "A-UI-9产品画布公共标题与时间线曾出现页面已绘制、待串联、未来动作合同等评审术语",
+    "rootCause": "新后台公共渲染器把阶段说明直接放入产品画布",
+    "file": "src/aui9-pages.js",
+    "repair": "改为草稿数据、权限复核、负责人/截止/恢复等后台使用者文案，并清理首页发布与集成模拟内部措辞",
+    "retest": "12/12产品页内部术语扫描通过；体验模式树/注释/场景可见数0；运行与控制台错误0"
+  },
+  "migration": { "legacyId": "A-10-04", "aliasTarget": "A-08-05", "type": "retired-duplicate" },
+  "deferredScope": { "id": "DEFER-A-CONTENT-FEED", "countedInV1": false },
+  "simulationBoundaries": ["no product interactions", "no backend", "no real integrations", "no deployment"]
+}

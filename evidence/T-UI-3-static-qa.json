@@ -1,0 +1,69 @@
+{
+  "candidateVersion": "0.9.0-t-ui-3",
+  "timestamp": "2026-08-01T16:30:00+08:00",
+  "status": "pass",
+  "baseline": {
+    "productPages": 141,
+    "uiComplete": 58,
+    "scenarios": 284,
+    "pendingControls": 704,
+    "implemented": 0,
+    "runtimeTestsNotRun": 704
+  },
+  "worker": { "persistentPages": 17, "uiComplete": 17, "notStarted": 0, "scenarios": 100, "controls": 253 },
+  "tui3": {
+    "pages": 7,
+    "scenarios": 45,
+    "controls": 113,
+    "pageScenarioControlCounts": {
+      "T-09-01": [5, 13],
+      "T-09-02": [8, 17],
+      "T-10": [5, 14],
+      "T-11": [7, 18],
+      "T-12": [6, 17],
+      "T-13": [7, 17],
+      "T-14": [7, 17]
+    }
+  },
+  "browserReview": {
+    "scenarioChecks": 45,
+    "pageStateFailures": 0,
+    "controlScenarioUnion": 113,
+    "brokenImages": 0,
+    "duplicateControlIds": 0,
+    "horizontalOverflowFailures": 0,
+    "phoneFrameContainmentFailures": 0,
+    "runtimeErrors": 0,
+    "consoleErrors": 0
+  },
+  "responsiveReview": {
+    "pages": 7,
+    "viewports": [375, 390, 430, 780],
+    "checks": 28,
+    "failures": 0,
+    "fixedBottomEscapes": 0,
+    "liveReviewShellWidth": 1280,
+    "exact1440BrowserViewportAvailable": false,
+    "reviewShell1440Evidence": "static geometry: 1440 - tree260 - annotation350 = canvas830; after 32px canvas padding, 798px remains for the 780px frame"
+  },
+  "regression": {
+    "customer": { "pages": 41, "scenarios": 184, "controls": 451, "status": "pass" },
+    "tui1": { "pages": 5, "scenarios": 26, "controls": 65, "status": "pass" },
+    "tui2": { "pages": 5, "scenarios": 29, "controls": 75, "status": "pass" },
+    "browserPages": ["C-01", "C-13", "C-14", "T-02", "T-04"],
+    "browserFailures": 0
+  },
+  "experienceMode": { "treeRendered": false, "annotationRendered": false, "canvasHeadDisplay": "none", "scenarioStripDisplay": "none" },
+  "skillManifestValidator": {
+    "structuralMode": "pass",
+    "productPages": 141,
+    "incomplete": 141,
+    "placeholder": 0,
+    "runtimeTestsNotRun": 704,
+    "strictMode": "not-applicable-expected-rejection",
+    "reason": "Page drawing stage intentionally keeps implemented=0."
+  },
+  "encoding": { "utf8Decoded": 63, "jsonParsed": 9, "replacementCharacters": 0, "failures": 0 },
+  "runtimeProductInteractions": { "status": "not-run", "implemented": 0 },
+  "deployment": { "status": "not-run", "policy": "local-only; no Sites; no online deployment" }
+}

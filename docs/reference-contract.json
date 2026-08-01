@@ -1,0 +1,52 @@
+{
+  "source": [
+    "爱家装 V1.2 原型审查与重构报告",
+    "旧原型代表图片 case-living-room.png / case-bathroom.png / product-kitchen.png"
+  ],
+  "shell": {
+    "navigationPattern": "Project → 端 → 模块 → 页面树",
+    "layout": "左侧页面树、中间真实产品画布、右侧逐页注释",
+    "frameStrategy": "单一实时产品画布；场景通过同一渲染器切换",
+    "portability": "本地静态构建，无云端依赖"
+  },
+  "product": {
+    "formFactors": ["C端手机小程序", "师傅端手机", "后台桌面"],
+    "screenPatterns": ["发现首页", "搜索筛选", "案例详情", "商品详情", "收藏与浏览"],
+    "interactionPatterns": ["本轮只定义合同，不执行产品交互"],
+    "dataPersistence": "本轮无产品数据变更；场景为确定性种子",
+    "resetStrategy": "切换页面或场景重新渲染确定性数据"
+  },
+  "scenarios": [
+    {
+      "module": "发现与产品库",
+      "variants": [
+        "服务城市未开通",
+        "筛选无结果",
+        "关联商品下架",
+        "测量高风险",
+        "收藏商品失效或价格变化"
+      ],
+      "whyCompared": "每个场景都会改变用户能否继续购买、是否应切换城市、放宽条件、选择替代或采用平台量房。"
+    }
+  ],
+  "review": {
+    "instructionPattern": "场景名称直接说明业务条件，右侧注释说明决策与后续结果",
+    "annotationDepth": "页面级目标/入口/出口/对象/规则/响应式 + 逐控件九项注释",
+    "flowPattern": "第二阶段统一串联后再建立可播放流程",
+    "stateMachinePattern": "状态不进入页面树；后续由真实对象状态驱动"
+  },
+  "goldenSliceParity": [
+    {
+      "mechanic": "首屏真实内容",
+      "targetAdaptation": "首页首屏展示真实成都案例与局改活动",
+      "browserResult": "待视觉复查记录",
+      "status": "ui-stage"
+    },
+    {
+      "mechanic": "同页决策场景",
+      "targetAdaptation": "五页共十个场景，复用同一渲染器",
+      "browserResult": "待视觉复查记录",
+      "status": "ui-stage"
+    }
+  ]
+}

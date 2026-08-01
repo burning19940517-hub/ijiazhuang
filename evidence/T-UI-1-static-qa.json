@@ -1,0 +1,21 @@
+{
+  "candidateVersion": "0.7.0-t-ui-1",
+  "status": "pass",
+  "pageIds": ["T-01-01", "T-01-02", "T-01-03", "T-02", "T-03"],
+  "counts": { "pages": 5, "scenarios": 26, "controls": 65, "implemented": 0, "runtimeTestsNotRun": 65 },
+  "browser": {
+    "scenarioChecks": 26,
+    "scenarioFailures": 0,
+    "controlUnion": 65,
+    "brokenImages": 0,
+    "missingControlIds": 0,
+    "duplicateControlIds": 0,
+    "overflowFailures": 0,
+    "runtimeErrors": 0,
+    "consoleErrors": 0
+  },
+  "responsive": { "viewports": [375, 390, 430, 780], "checks": 20, "failures": 0, "bottomBoundaryChecks": 8, "bottomBoundaryFailures": 0 },
+  "customerBaseline": { "pages": 41, "scenarios": 184, "controls": 451, "status": "pass" },
+  "limitations": ["Formal product interactions are not run by stage policy.", "Exact 1440 live viewport unavailable; static geometry plus 1280 live lower-bound evidence recorded."],
+  "deployment": "not-run"
+}

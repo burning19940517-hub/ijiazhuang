@@ -1,0 +1,1 @@
+{"baseUrl":"http://127.0.0.1:4173","stage":"C-stage + T-stage + A-UI-1/2/3 page-drawing","policy":"Product interactions intentionally not run in this stage.","uiCompletePageCount":93,"interactionStatus":"interaction-pending","runtimeStatus":"not-run-by-stage","runtimeTestCount":1316,"implementedCount":0,"tests":[]}

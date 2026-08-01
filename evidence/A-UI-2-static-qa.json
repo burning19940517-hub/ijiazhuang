@@ -1,0 +1,36 @@
+{
+  "candidateVersion": "1.1.0-a-ui-2",
+  "status": "pass",
+  "package": { "pages": 17, "scenarios": 89, "controls": 278, "implemented": 0, "runtimeTests": "not-run" },
+  "modules": {
+    "A-02": { "pages": 5, "scenarios": 25, "controls": 79 },
+    "A-04": { "pages": 6, "scenarios": 32, "controls": 99 },
+    "A-03": { "pages": 6, "scenarios": 32, "controls": 100 }
+  },
+  "checks": {
+    "build": "pass",
+    "staticContracts": "pass",
+    "skillManifestStructural": "pass",
+    "skillManifestStrict": "expected-rejection-page-drawing-stage (80 P0 pages remain incomplete by policy)",
+    "utf8AndJson": "pass",
+    "pageIdUnique": "pass",
+    "controlIdUniquePerScenario": "pass",
+    "aliasesAndMigrations": "pass",
+    "browserAllScenarios": "89/89 pass",
+    "responsive": "40/40 representative page-width combinations pass",
+    "reviewShell": "pass",
+    "experienceMode": "pass",
+    "brokenImages": 0,
+    "overflow": 0,
+    "runtimeErrors": 0,
+    "consoleErrors": 0
+  },
+  "regression": { "customer": "41/184/451 pass", "worker": "17/100/253 pass", "aui1": "6/34/97 pass" },
+  "screenshots": [
+    "screenshots/A-UI-2-user-list.png",
+    "screenshots/A-UI-2-user-detail.png",
+    "screenshots/A-UI-2-worker-review.png",
+    "screenshots/A-UI-2-merchant-review.png",
+    "screenshots/A-UI-2-merchant-governance.png"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "candidateVersion":"1.2.0-a-ui-3","status":"pass",
+  "package":{"pages":12,"scenarios":79,"controls":237,"implemented":0,"runtimeTests":"not-run"},
+  "project":{"pages":154,"uiComplete":93,"scenarios":486,"controls":1316,"runtimeTestsNotRun":1316},
+  "admin":{"persistentPages":96,"uiComplete":35,"notStarted":61,"scenarios":202,"controls":612},
+  "browser":{"pages":12,"scenariosChecked":79,"controlMountChecks":1575,"responsiveChecks":48,"widths":[1280,1440,1600,1920],"brokenImages":0,"overflow":0,"missingOrDuplicateControls":0,"runtimeErrors":0,"consoleErrors":0,"reviewPanelOverlap":0,"experienceInternalsHidden":true},
+  "regression":{"customer":"41/184/451 pass","worker":"17/100/253 pass","aui1":"6/34/97 and 34 browser scenarios pass","aui2":"17/89/278 and 89 browser scenarios pass"},
+  "skillManifest":{"structural":"pass","strict":"expected-rejection-page-drawing-stage","p0Incomplete":92},
+  "idGovernance":{"A-03-07":"stable installation semantics preserved","productReview":"A-03-19","migrations":3,"conflicts":0},
+  "encoding":{"utf8":"pass","json":"pass","replacementCharacters":0},
+  "screenshots":["screenshots/A-UI-3-category-config.png","screenshots/A-UI-3-product-editor.png","screenshots/A-UI-3-install-attributes.png","screenshots/A-UI-3-product-review.png","screenshots/A-UI-3-case-editor.png","screenshots/A-UI-3-media-library.png"],
+  "deployment":"not-run"
+}

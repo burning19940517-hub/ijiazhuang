@@ -1,0 +1,23 @@
+{
+  "version": "1.8.0-a-ui-9-admin-stage-gate",
+  "stage": "admin-page-drawing-stage-gate",
+  "status": "passed-ui-only",
+  "admin": { "v1PersistentPages": 139, "uiComplete": 139, "scenarios": 1052, "pendingControls": 3436, "notStarted": 0, "implemented": 0 },
+  "project": { "persistentPages": 197, "uiComplete": 197, "scenarios": 1336, "pendingControls": 4140, "runtimeNotRun": 4140 },
+  "packages": {
+    "A-UI-1": { "pages": 6, "scenarios": 34, "controls": 97 },
+    "A-UI-2": { "pages": 17, "scenarios": 89, "controls": 278 },
+    "A-UI-3": { "pages": 12, "scenarios": 79, "controls": 237 },
+    "A-UI-4": { "pages": 13, "scenarios": 97, "controls": 283 },
+    "A-UI-5": { "pages": 15, "scenarios": 121, "controls": 357 },
+    "A-UI-6": { "pages": 19, "scenarios": 161, "controls": 479 },
+    "A-UI-7": { "pages": 17, "scenarios": 151, "controls": 545 },
+    "A-UI-8": { "pages": 28, "scenarios": 224, "controls": 812 },
+    "A-UI-9": { "pages": 12, "scenarios": 96, "controls": 348 }
+  },
+  "retired": [{ "id": "A-10-04", "target": "A-08-05", "reason": "duplicate refund truth source" }],
+  "deferred": [{ "id": "DEFER-A-CONTENT-FEED", "name": "知识视频/图文信息流内容运营", "countedInV1": false }],
+  "browser": { "packageScenarios": "96/96", "adminNormal": "139/139", "packageResponsive": "48/48", "adminResponsive": "556/556", "crossModule": "16/16", "runtimeErrors": 0, "consoleErrors": 0, "brokenImages": 0, "horizontalOverflow": 0, "reviewOverlap": 0 },
+  "formalRuntime": { "status": "not-run", "count": 4140, "implemented": 0, "strictGate": "expected-rejection" },
+  "nextStage": "only after user confirmation: cross-role full-page acceptance or interaction wiring; no backend"
+}

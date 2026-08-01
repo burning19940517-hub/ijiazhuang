@@ -1,0 +1,12 @@
+{
+  "candidateVersion": "1.0.0-a-ui-1",
+  "status": "pass",
+  "adminTree": { "modules": 13, "persistentPages": 85, "uiComplete": 6, "notStarted": 79 },
+  "package": { "pages": 6, "scenarios": 34, "pendingControls": 97, "implemented": 0 },
+  "project": { "pages": 143, "uiComplete": 64, "scenarios": 318, "pendingControls": 801, "runtimeTestsNotRun": 801 },
+  "browser": { "scenariosChecked": 34, "responsiveWidths": [1280,1440,1600,1920], "reviewShellWidth": 1440, "brokenImages": 0, "horizontalOverflow": 0, "missingOrDuplicateControls": 0, "runtimeErrors": 0, "consoleErrors": 0 },
+  "regressions": { "customer": "41/184/451 pass", "worker": "17/100/253 pass" },
+  "skillManifest": { "structural": "pass", "strict": "expected-rejection-page-drawing-stage" },
+  "encoding": { "utf8": "pass", "json": "pass", "replacementCharacters": 0 },
+  "deployment": "not-run"
+}
