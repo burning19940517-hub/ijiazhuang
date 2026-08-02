@@ -1,0 +1,1408 @@
+{
+  "schemaVersion": "1.0",
+  "contract": "C:\\Users\\admin\\Documents\\Codex\\2026-07-29\\new-chat\\outputs\\aijiazhuang-prototype\\runtime-contract-stage1.json",
+  "generatedAt": "2026-08-02T08:05:29.441Z",
+  "passed": 59,
+  "failed": 0,
+  "results": [
+    {
+      "id": "S1-RESET",
+      "startUrl": "http://127.0.0.1:4173/#/page/C-01?seed=stage1",
+      "startedAt": "2026-08-02T08:05:14.005Z",
+      "finishedAt": "2026-08-02T08:05:14.578Z",
+      "before": {
+        "url": "http://127.0.0.1:4173/#/page/C-01?seed=stage1",
+        "pageId": "C-01",
+        "stateId": "normal"
+      },
+      "after": {
+        "url": "http://127.0.0.1:4173/#/page/C-01?state=normal&seed=stage1",
+        "pageId": "C-01",
+        "stateId": "normal"
+      },
+      "expected": {
+        "pageId": "C-01",
+        "stateId": "normal",
+        "visibleText": "Stage 1 数据已重置",
+        "entityMutationText": "SEED-STAGE1-001"
+      },
+      "status": "pass",
+      "failures": []
+    },
+    {
+      "id": "GS01-DISCOVERY-SEARCH",
+      "startUrl": "http://127.0.0.1:4173/#/page/C-01?seed=stage1",
+      "startedAt": "2026-08-02T08:05:14.578Z",
+      "finishedAt": "2026-08-02T08:05:14.847Z",
+      "before": {
+        "url": "http://127.0.0.1:4173/#/page/C-01?seed=stage1",
+        "pageId": "C-01",
+        "stateId": "normal"
+      },
+      "after": {
+        "url": "http://127.0.0.1:4173/#/page/C-02?state=normal&seed=stage1",
+        "pageId": "C-02",
+        "stateId": "normal"
+      },
+      "expected": {
+        "urlContains": "/page/C-02",
+        "pageId": "C-02",
+        "stateId": "normal",
+        "visibleText": "原木厨房"
+      },
+      "status": "pass",
+      "failures": []
+    },
+    {
+      "id": "GS01-RESULT-DETAIL",
+      "startUrl": "http://127.0.0.1:4173/#/page/C-02?seed=stage1",
+      "startedAt": "2026-08-02T08:05:14.847Z",
+      "finishedAt": "2026-08-02T08:05:15.122Z",
+      "before": {
+        "url": "http://127.0.0.1:4173/#/page/C-02?seed=stage1",
+        "pageId": "C-02",
+        "stateId": "normal"
+      },
+      "after": {
+        "url": "http://127.0.0.1:4173/#/page/C-04?state=normal&seed=stage1",
+        "pageId": "C-04",
+        "stateId": "normal"
+      },
+      "expected": {
+        "urlContains": "/page/C-04",
+        "pageId": "C-04",
+        "visibleText": "L型模块化厨房"
+      },
+      "status": "pass",
+      "failures": []
+    },
+    {
+      "id": "GS01-FAVORITE-MUTATION",
+      "startUrl": "http://127.0.0.1:4173/#/page/C-04?seed=stage1",
+      "startedAt": "2026-08-02T08:05:15.122Z",
+      "finishedAt": "2026-08-02T08:05:15.363Z",
+      "before": {
+        "url": "http://127.0.0.1:4173/#/page/C-04?seed=stage1",
+        "pageId": "C-04",
+        "stateId": "normal"
+      },
+      "after": {
+        "url": "http://127.0.0.1:4173/#/page/C-04?state=favorite-saved&seed=stage1",
+        "pageId": "C-04",
+        "stateId": "favorite-saved"
+      },
+      "expected": {
+        "pageId": "C-04",
+        "stateId": "favorite-saved",
+        "visibleText": "已收藏到商品",
+        "entityMutationText": "SKU-KT-L-NA-20"
+      },
+      "status": "pass",
+      "failures": []
+    },
+    {
+      "id": "GS01-QUANTITY-VALIDATION",
+      "startUrl": "http://127.0.0.1:4173/#/page/C-04?seed=stage1",
+      "startedAt": "2026-08-02T08:05:15.363Z",
+      "finishedAt": "2026-08-02T08:05:15.562Z",
+      "before": {
+        "url": "http://127.0.0.1:4173/#/page/C-04?seed=stage1",
+        "pageId": "C-04",
+        "stateId": "favorite-saved"
+      },
+      "after": {
+        "url": "http://127.0.0.1:4173/#/page/C-04?seed=stage1",
+        "pageId": "C-04",
+        "stateId": "favorite-saved"
+      },
+      "expected": {
+        "pageId": "C-04",
+        "visibleText": "数量必须为 1–9"
+      },
+      "status": "pass",
+      "failures": []
+    },
+    {
+      "id": "GS01-QUANTITY-RECOVERY",
+      "startUrl": "http://127.0.0.1:4173/#/page/C-04?seed=stage1",
+      "startedAt": "2026-08-02T08:05:15.562Z",
+      "finishedAt": "2026-08-02T08:05:15.766Z",
+      "before": {
+        "url": "http://127.0.0.1:4173/#/page/C-04?seed=stage1",
+        "pageId": "C-04",
+        "stateId": "favorite-saved"
+      },
+      "after": {
+        "url": "http://127.0.0.1:4173/#/page/C-04?seed=stage1",
+        "pageId": "C-04",
+        "stateId": "favorite-saved"
+      },
+      "expected": {
+        "pageId": "C-04",
+        "value": "1",
+        "visibleText": "购买数量已更新"
+      },
+      "status": "pass",
+      "failures": []
+    },
+    {
+      "id": "GS01-CREATE-SELECTION",
+      "startUrl": "http://127.0.0.1:4173/#/page/C-04?seed=stage1",
+      "startedAt": "2026-08-02T08:05:15.766Z",
+      "finishedAt": "2026-08-02T08:05:16.020Z",
+      "before": {
+        "url": "http://127.0.0.1:4173/#/page/C-04?seed=stage1",
+        "pageId": "C-04",
+        "stateId": "favorite-saved"
+      },
+      "after": {
+        "url": "http://127.0.0.1:4173/#/page/C-06?state=selection-created&entity=SI-0001&seed=stage1",
+        "pageId": "C-06",
+        "stateId": "selection-created"
+      },
+      "expected": {
+        "urlContains": "/page/C-06",
+        "pageId": "C-06",
+        "stateId": "selection-created",
+        "visibleText": "当前已选 1 项",
+        "entityMutationText": "SI-0001"
+      },
+      "status": "pass",
+      "failures": []
+    },
+    {
+      "id": "GS01-SAME-SKU-NEW-TASK",
+      "startUrl": "http://127.0.0.1:4173/#/page/C-06?seed=stage1",
+      "startedAt": "2026-08-02T08:05:16.020Z",
+      "finishedAt": "2026-08-02T08:05:16.262Z",
+      "before": {
+        "url": "http://127.0.0.1:4173/#/page/C-06?seed=stage1",
+        "pageId": "C-06",
+        "stateId": "selection-created"
+      },
+      "after": {
+        "url": "http://127.0.0.1:4173/#/page/C-06?state=same-sku-created&seed=stage1",
+        "pageId": "C-06",
+        "stateId": "same-sku-created"
+      },
+      "expected": {
+        "pageId": "C-06",
+        "stateId": "same-sku-created",
+        "visibleText": "同 SKU 新选品项",
+        "entityMutationText": "SI-0002 / MT-SELF-0002"
+      },
+      "status": "pass",
+      "failures": []
+    },
+    {
+      "id": "GS01-SELECT-FIRST-ITEM",
+      "startUrl": "http://127.0.0.1:4173/#/page/C-06?seed=stage1",
+      "startedAt": "2026-08-02T08:05:16.262Z",
+      "finishedAt": "2026-08-02T08:05:16.486Z",
+      "before": {
+        "url": "http://127.0.0.1:4173/#/page/C-06?seed=stage1",
+        "pageId": "C-06",
+        "stateId": "selection-created"
+      },
+      "after": {
+        "url": "http://127.0.0.1:4173/#/page/C-06?state=item-selected&seed=stage1",
+        "pageId": "C-06",
+        "stateId": "item-selected"
+      },
+      "expected": {
+        "pageId": "C-06",
+        "stateId": "item-selected",
+        "visibleText": "当前任务 MT-SELF-0001"
+      },
+      "status": "pass",
+      "failures": []
+    },
+    {
+      "id": "GS01-ENTER-SELF-MEASURE",
+      "startUrl": "http://127.0.0.1:4173/#/page/C-06?seed=stage1",
+      "startedAt": "2026-08-02T08:05:16.486Z",
+      "finishedAt": "2026-08-02T08:05:16.736Z",
+      "before": {
+        "url": "http://127.0.0.1:4173/#/page/C-06?seed=stage1",
+        "pageId": "C-06",
+        "stateId": "selection-created"
+      },
+      "after": {
+        "url": "http://127.0.0.1:4173/#/page/C-07-03?state=draft&entity=MT-SELF-0001&seed=stage1",
+        "pageId": "C-07-03",
+        "stateId": "draft"
+      },
+      "expected": {
+        "urlContains": "/page/C-07-03",
+        "pageId": "C-07-03",
+        "stateId": "draft",
+        "visibleText": "MT-SELF-0001"
+      },
+      "status": "pass",
+      "failures": []
+    },
+    {
+      "id": "GS01-ROOM-NAME-DRAFT",
+      "startUrl": "http://127.0.0.1:4173/#/page/C-07-03?seed=stage1",
+      "startedAt": "2026-08-02T08:05:16.736Z",
+      "finishedAt": "2026-08-02T08:05:16.942Z",
+      "before": {
+        "url": "http://127.0.0.1:4173/#/page/C-07-03?seed=stage1",
+        "pageId": "C-07-03",
+        "stateId": "whole-house-complex"
+      },
+      "after": {
+        "url": "http://127.0.0.1:4173/#/page/C-07-03?seed=stage1",
+        "pageId": "C-07-03",
+        "stateId": "whole-house-complex"
+      },
+      "expected": {
+        "pageId": "C-07-03",
+        "value": "主卧",
+        "entityMutationText": "草稿已保存"
+      },
+      "status": "pass",
+      "failures": []
+    },
+    {
+      "id": "GS01-ADD-ROOM",
+      "startUrl": "http://127.0.0.1:4173/#/page/C-07-03?seed=stage1",
+      "startedAt": "2026-08-02T08:05:16.942Z",
+      "finishedAt": "2026-08-02T08:05:17.228Z",
+      "before": {
+        "url": "http://127.0.0.1:4173/#/page/C-07-03?seed=stage1",
+        "pageId": "C-07-03",
+        "stateId": "whole-house-complex"
+      },
+      "after": {
+        "url": "http://127.0.0.1:4173/#/page/C-07-03?state=room-added&seed=stage1",
+        "pageId": "C-07-03",
+        "stateId": "room-added"
+      },
+      "expected": {
+        "pageId": "C-07-03",
+        "stateId": "room-added",
+        "visibleText": "主卧 · 0 堵墙",
+        "entityMutationText": "ROOM-0001"
+      },
+      "status": "pass",
+      "failures": []
+    },
+    {
+      "id": "GS01-INVALID-WALL",
+      "startUrl": "http://127.0.0.1:4173/#/page/C-07-03?seed=stage1",
+      "startedAt": "2026-08-02T08:05:17.228Z",
+      "finishedAt": "2026-08-02T08:05:17.441Z",
+      "before": {
+        "url": "http://127.0.0.1:4173/#/page/C-07-03?seed=stage1",
+        "pageId": "C-07-03",
+        "stateId": "whole-house-complex"
+      },
+      "after": {
+        "url": "http://127.0.0.1:4173/#/page/C-07-03?seed=stage1",
+        "pageId": "C-07-03",
+        "stateId": "whole-house-complex"
+      },
+      "expected": {
+        "pageId": "C-07-03",
+        "visibleText": "长度必须大于 0 且不超过 30 米"
+      },
+      "status": "pass",
+      "failures": []
+    },
+    {
+      "id": "GS01-WALL-LENGTH-RECOVERY",
+      "startUrl": "http://127.0.0.1:4173/#/page/C-07-03?seed=stage1",
+      "startedAt": "2026-08-02T08:05:17.441Z",
+      "finishedAt": "2026-08-02T08:05:17.655Z",
+      "before": {
+        "url": "http://127.0.0.1:4173/#/page/C-07-03?seed=stage1",
+        "pageId": "C-07-03",
+        "stateId": "whole-house-complex"
+      },
+      "after": {
+        "url": "http://127.0.0.1:4173/#/page/C-07-03?seed=stage1",
+        "pageId": "C-07-03",
+        "stateId": "whole-house-complex"
+      },
+      "expected": {
+        "pageId": "C-07-03",
+        "value": "4.2",
+        "hiddenText": "长度必须大于 0 且不超过 30 米"
+      },
+      "status": "pass",
+      "failures": []
+    },
+    {
+      "id": "GS01-WALL-HEIGHT",
+      "startUrl": "http://127.0.0.1:4173/#/page/C-07-03?seed=stage1",
+      "startedAt": "2026-08-02T08:05:17.655Z",
+      "finishedAt": "2026-08-02T08:05:17.861Z",
+      "before": {
+        "url": "http://127.0.0.1:4173/#/page/C-07-03?seed=stage1",
+        "pageId": "C-07-03",
+        "stateId": "whole-house-complex"
+      },
+      "after": {
+        "url": "http://127.0.0.1:4173/#/page/C-07-03?seed=stage1",
+        "pageId": "C-07-03",
+        "stateId": "whole-house-complex"
+      },
+      "expected": {
+        "pageId": "C-07-03",
+        "value": "2.8"
+      },
+      "status": "pass",
+      "failures": []
+    },
+    {
+      "id": "GS01-ADD-WALL",
+      "startUrl": "http://127.0.0.1:4173/#/page/C-07-03?seed=stage1",
+      "startedAt": "2026-08-02T08:05:17.861Z",
+      "finishedAt": "2026-08-02T08:05:18.130Z",
+      "before": {
+        "url": "http://127.0.0.1:4173/#/page/C-07-03?seed=stage1",
+        "pageId": "C-07-03",
+        "stateId": "whole-house-complex"
+      },
+      "after": {
+        "url": "http://127.0.0.1:4173/#/page/C-07-03?state=wall-added&seed=stage1",
+        "pageId": "C-07-03",
+        "stateId": "wall-added"
+      },
+      "expected": {
+        "pageId": "C-07-03",
+        "stateId": "wall-added",
+        "visibleText": "WALL-0001 · 4.20m × 2.80m",
+        "entityMutationText": "净面积 11.76㎡"
+      },
+      "status": "pass",
+      "failures": []
+    },
+    {
+      "id": "GS01-ADD-OPENING",
+      "startUrl": "http://127.0.0.1:4173/#/page/C-07-03?seed=stage1",
+      "startedAt": "2026-08-02T08:05:18.130Z",
+      "finishedAt": "2026-08-02T08:05:18.358Z",
+      "before": {
+        "url": "http://127.0.0.1:4173/#/page/C-07-03?seed=stage1",
+        "pageId": "C-07-03",
+        "stateId": "whole-house-complex"
+      },
+      "after": {
+        "url": "http://127.0.0.1:4173/#/page/C-07-03?seed=stage1",
+        "pageId": "C-07-03",
+        "stateId": "whole-house-complex"
+      },
+      "expected": {
+        "dialogText": "添加门窗/洞口扣减",
+        "visibleText": "门洞 1.80㎡"
+      },
+      "status": "pass",
+      "failures": []
+    },
+    {
+      "id": "GS01-SAVE-DRAFT",
+      "startUrl": "http://127.0.0.1:4173/#/page/C-07-03?seed=stage1",
+      "startedAt": "2026-08-02T08:05:18.358Z",
+      "finishedAt": "2026-08-02T08:05:18.604Z",
+      "before": {
+        "url": "http://127.0.0.1:4173/#/page/C-07-03?seed=stage1",
+        "pageId": "C-07-03",
+        "stateId": "whole-house-complex"
+      },
+      "after": {
+        "url": "http://127.0.0.1:4173/#/page/C-07-03?state=draft-saved&seed=stage1",
+        "pageId": "C-07-03",
+        "stateId": "draft-saved"
+      },
+      "expected": {
+        "pageId": "C-07-03",
+        "stateId": "draft-saved",
+        "visibleText": "草稿已持久化",
+        "entityMutationText": "MT-SELF-0001"
+      },
+      "status": "pass",
+      "failures": []
+    },
+    {
+      "id": "GS01-UPLOAD-PHOTO",
+      "startUrl": "http://127.0.0.1:4173/#/page/C-07-04?seed=stage1",
+      "startedAt": "2026-08-02T08:05:18.604Z",
+      "finishedAt": "2026-08-02T08:05:18.887Z",
+      "before": {
+        "url": "http://127.0.0.1:4173/#/page/C-07-04?seed=stage1",
+        "pageId": "C-07-04",
+        "stateId": "complete"
+      },
+      "after": {
+        "url": "http://127.0.0.1:4173/#/page/C-07-04?state=evidence-added&seed=stage1",
+        "pageId": "C-07-04",
+        "stateId": "evidence-added"
+      },
+      "expected": {
+        "pageId": "C-07-04",
+        "stateId": "evidence-added",
+        "visibleText": "WALL-0001 尺读照片",
+        "entityMutationText": "EVID-0001"
+      },
+      "status": "pass",
+      "failures": []
+    },
+    {
+      "id": "GS01-CONFIRM-RESPONSIBILITY",
+      "startUrl": "http://127.0.0.1:4173/#/page/C-07-05?seed=stage1",
+      "startedAt": "2026-08-02T08:05:18.888Z",
+      "finishedAt": "2026-08-02T08:05:19.147Z",
+      "before": {
+        "url": "http://127.0.0.1:4173/#/page/C-07-05?seed=stage1",
+        "pageId": "C-07-05",
+        "stateId": "ready"
+      },
+      "after": {
+        "url": "http://127.0.0.1:4173/#/page/C-07-05?state=responsibility-confirmed&seed=stage1",
+        "pageId": "C-07-05",
+        "stateId": "responsibility-confirmed"
+      },
+      "expected": {
+        "pageId": "C-07-05",
+        "stateId": "responsibility-confirmed",
+        "visibleText": "用户自测责任已确认",
+        "entityMutationText": "MT-SELF-0001"
+      },
+      "status": "pass",
+      "failures": []
+    },
+    {
+      "id": "GS01-SNAPSHOT",
+      "startUrl": "http://127.0.0.1:4173/#/page/C-07-05?seed=stage1",
+      "startedAt": "2026-08-02T08:05:19.147Z",
+      "finishedAt": "2026-08-02T08:05:19.416Z",
+      "before": {
+        "url": "http://127.0.0.1:4173/#/page/C-07-05?seed=stage1",
+        "pageId": "C-07-05",
+        "stateId": "ready"
+      },
+      "after": {
+        "url": "http://127.0.0.1:4173/#/page/C-09-01?state=snapshot-ready&entity=MS-SELF-0001&seed=stage1",
+        "pageId": "C-09-01",
+        "stateId": "snapshot-ready"
+      },
+      "expected": {
+        "urlContains": "/page/C-09-01",
+        "pageId": "C-09-01",
+        "stateId": "snapshot-ready",
+        "visibleText": "MS-SELF-0001",
+        "entityMutationText": "用户自测责任已冻结"
+      },
+      "status": "pass",
+      "failures": []
+    },
+    {
+      "id": "GS02-APPOINTMENT-BLANK",
+      "startUrl": "http://127.0.0.1:4173/#/page/C-08-01?seed=stage1",
+      "startedAt": "2026-08-02T08:05:19.416Z",
+      "finishedAt": "2026-08-02T08:05:19.677Z",
+      "before": {
+        "url": "http://127.0.0.1:4173/#/page/C-08-01?seed=stage1",
+        "pageId": "C-08-01",
+        "stateId": "available"
+      },
+      "after": {
+        "url": "http://127.0.0.1:4173/#/page/C-08-01?state=validation-error&seed=stage1",
+        "pageId": "C-08-01",
+        "stateId": "validation-error"
+      },
+      "expected": {
+        "pageId": "C-08-01",
+        "stateId": "validation-error",
+        "visibleText": "请选择服务地址和预约时段"
+      },
+      "status": "pass",
+      "failures": []
+    },
+    {
+      "id": "GS02-ADDRESS",
+      "startUrl": "http://127.0.0.1:4173/#/page/C-08-01?seed=stage1",
+      "startedAt": "2026-08-02T08:05:19.677Z",
+      "finishedAt": "2026-08-02T08:05:19.877Z",
+      "before": {
+        "url": "http://127.0.0.1:4173/#/page/C-08-01?seed=stage1",
+        "pageId": "C-08-01",
+        "stateId": "available"
+      },
+      "after": {
+        "url": "http://127.0.0.1:4173/#/page/C-08-01?seed=stage1",
+        "pageId": "C-08-01",
+        "stateId": "available"
+      },
+      "expected": {
+        "pageId": "C-08-01",
+        "value": "成都市锦江区锦官驿街道锦东路88号"
+      },
+      "status": "pass",
+      "failures": []
+    },
+    {
+      "id": "GS02-SLOT",
+      "startUrl": "http://127.0.0.1:4173/#/page/C-08-01?seed=stage1",
+      "startedAt": "2026-08-02T08:05:19.877Z",
+      "finishedAt": "2026-08-02T08:05:20.077Z",
+      "before": {
+        "url": "http://127.0.0.1:4173/#/page/C-08-01?seed=stage1",
+        "pageId": "C-08-01",
+        "stateId": "available"
+      },
+      "after": {
+        "url": "http://127.0.0.1:4173/#/page/C-08-01?seed=stage1",
+        "pageId": "C-08-01",
+        "stateId": "available"
+      },
+      "expected": {
+        "pageId": "C-08-01",
+        "value": "2026-08-04 09:00-11:00"
+      },
+      "status": "pass",
+      "failures": []
+    },
+    {
+      "id": "GS02-CREATE-MEASUREMENT-ORDER",
+      "startUrl": "http://127.0.0.1:4173/#/page/C-08-01?seed=stage1",
+      "startedAt": "2026-08-02T08:05:20.077Z",
+      "finishedAt": "2026-08-02T08:05:20.361Z",
+      "before": {
+        "url": "http://127.0.0.1:4173/#/page/C-08-01?seed=stage1",
+        "pageId": "C-08-01",
+        "stateId": "available"
+      },
+      "after": {
+        "url": "http://127.0.0.1:4173/#/page/A-05-10?state=dispatch-pending&entity=MO-9901&seed=stage1",
+        "pageId": "A-05-10",
+        "stateId": "dispatch-pending"
+      },
+      "expected": {
+        "urlContains": "/page/A-05-10",
+        "pageId": "A-05-10",
+        "stateId": "dispatch-pending",
+        "visibleText": "MO-9901 · ¥99.00 已支付",
+        "entityMutationText": "MT-PLATFORM-0001"
+      },
+      "status": "pass",
+      "failures": []
+    },
+    {
+      "id": "GS02-OPEN-DISPATCH",
+      "startUrl": "http://127.0.0.1:4173/#/page/A-05-10?seed=stage1",
+      "startedAt": "2026-08-02T08:05:20.361Z",
+      "finishedAt": "2026-08-02T08:05:20.629Z",
+      "before": {
+        "url": "http://127.0.0.1:4173/#/page/A-05-10?seed=stage1",
+        "pageId": "A-05-10",
+        "stateId": "waiting"
+      },
+      "after": {
+        "url": "http://127.0.0.1:4173/#/page/A-07-02?state=candidate-ready&entity=DT-MEASURE-0001&kind=measurement&seed=stage1",
+        "pageId": "A-07-02",
+        "stateId": "candidate-ready"
+      },
+      "expected": {
+        "urlContains": "/page/A-07-02",
+        "pageId": "A-07-02",
+        "visibleText": "MT-PLATFORM-0001"
+      },
+      "status": "pass",
+      "failures": []
+    },
+    {
+      "id": "GS02-ASSIGN-WORKER",
+      "startUrl": "http://127.0.0.1:4173/#/page/A-07-02?seed=stage1",
+      "startedAt": "2026-08-02T08:05:20.629Z",
+      "finishedAt": "2026-08-02T08:05:20.887Z",
+      "before": {
+        "url": "http://127.0.0.1:4173/#/page/A-07-02?seed=stage1",
+        "pageId": "A-07-02",
+        "stateId": "normal"
+      },
+      "after": {
+        "url": "http://127.0.0.1:4173/#/page/T-15-01?state=assigned&entity=DT-MEASURE-0001&kind=measurement&seed=stage1",
+        "pageId": "T-15-01",
+        "stateId": "assigned"
+      },
+      "expected": {
+        "urlContains": "/page/T-15-01",
+        "pageId": "T-15-01",
+        "stateId": "assigned",
+        "visibleText": "王师傅 · 量房任务已派发",
+        "entityMutationText": "DT-MEASURE-0001"
+      },
+      "status": "pass",
+      "failures": []
+    },
+    {
+      "id": "GS02-WORKER-START",
+      "startUrl": "http://127.0.0.1:4173/#/page/T-15-01?seed=stage1",
+      "startedAt": "2026-08-02T08:05:20.887Z",
+      "finishedAt": "2026-08-02T08:05:21.151Z",
+      "before": {
+        "url": "http://127.0.0.1:4173/#/page/T-15-01?seed=stage1",
+        "pageId": "T-15-01",
+        "stateId": "assigned"
+      },
+      "after": {
+        "url": "http://127.0.0.1:4173/#/page/T-15-02?state=draft&entity=MT-PLATFORM-0001&seed=stage1",
+        "pageId": "T-15-02",
+        "stateId": "draft"
+      },
+      "expected": {
+        "urlContains": "/page/T-15-02",
+        "pageId": "T-15-02",
+        "stateId": "draft",
+        "visibleText": "MT-PLATFORM-0001 · revision 1"
+      },
+      "status": "pass",
+      "failures": []
+    },
+    {
+      "id": "GS02-WORKER-SUBMIT",
+      "startUrl": "http://127.0.0.1:4173/#/page/T-15-02?seed=stage1&scenario=multi-room",
+      "startedAt": "2026-08-02T08:05:21.151Z",
+      "finishedAt": "2026-08-02T08:05:21.418Z",
+      "before": {
+        "url": "http://127.0.0.1:4173/#/page/T-15-02?seed=stage1&scenario=multi-room",
+        "pageId": "T-15-02",
+        "stateId": "multi-room"
+      },
+      "after": {
+        "url": "http://127.0.0.1:4173/#/page/A-05-11?state=reviewing&entity=MR-PLATFORM-0001&seed=stage1",
+        "pageId": "A-05-11",
+        "stateId": "reviewing"
+      },
+      "expected": {
+        "urlContains": "/page/A-05-11",
+        "pageId": "A-05-11",
+        "stateId": "reviewing",
+        "visibleText": "MR-PLATFORM-0001 · revision 1",
+        "entityMutationText": "待平台审核"
+      },
+      "status": "pass",
+      "failures": []
+    },
+    {
+      "id": "GS02-REPORT-RETURN",
+      "startUrl": "http://127.0.0.1:4173/#/page/A-05-11?seed=stage1",
+      "startedAt": "2026-08-02T08:05:21.418Z",
+      "finishedAt": "2026-08-02T08:05:21.684Z",
+      "before": {
+        "url": "http://127.0.0.1:4173/#/page/A-05-11?seed=stage1",
+        "pageId": "A-05-11",
+        "stateId": "normal"
+      },
+      "after": {
+        "url": "http://127.0.0.1:4173/#/page/T-15-02?state=returned&entity=MT-PLATFORM-0001&seed=stage1",
+        "pageId": "T-15-02",
+        "stateId": "returned"
+      },
+      "expected": {
+        "urlContains": "/page/T-15-02",
+        "pageId": "T-15-02",
+        "stateId": "returned",
+        "visibleText": "revision 2",
+        "entityMutationText": "同一 MeasurementTask 修订"
+      },
+      "status": "pass",
+      "failures": []
+    },
+    {
+      "id": "GS02-REPORT-RESUBMIT",
+      "startUrl": "http://127.0.0.1:4173/#/page/T-15-02?seed=stage1&scenario=returned",
+      "startedAt": "2026-08-02T08:05:21.684Z",
+      "finishedAt": "2026-08-02T08:05:21.930Z",
+      "before": {
+        "url": "http://127.0.0.1:4173/#/page/T-15-02?seed=stage1&scenario=returned",
+        "pageId": "T-15-02",
+        "stateId": "returned"
+      },
+      "after": {
+        "url": "http://127.0.0.1:4173/#/page/A-05-11?state=reviewing&entity=MR-PLATFORM-0001&seed=stage1",
+        "pageId": "A-05-11",
+        "stateId": "reviewing"
+      },
+      "expected": {
+        "urlContains": "/page/A-05-11",
+        "pageId": "A-05-11",
+        "stateId": "reviewing",
+        "visibleText": "MR-PLATFORM-0001 · revision 2"
+      },
+      "status": "pass",
+      "failures": []
+    },
+    {
+      "id": "GS02-REPORT-APPROVE",
+      "startUrl": "http://127.0.0.1:4173/#/page/A-05-11?seed=stage1",
+      "startedAt": "2026-08-02T08:05:21.930Z",
+      "finishedAt": "2026-08-02T08:05:22.198Z",
+      "before": {
+        "url": "http://127.0.0.1:4173/#/page/A-05-11?seed=stage1",
+        "pageId": "A-05-11",
+        "stateId": "normal"
+      },
+      "after": {
+        "url": "http://127.0.0.1:4173/#/page/C-08-03?state=published&entity=MR-PLATFORM-0001&seed=stage1",
+        "pageId": "C-08-03",
+        "stateId": "published"
+      },
+      "expected": {
+        "urlContains": "/page/C-08-03",
+        "pageId": "C-08-03",
+        "stateId": "published",
+        "visibleText": "平台量房责任已冻结",
+        "entityMutationText": "MR-PLATFORM-0001"
+      },
+      "status": "pass",
+      "failures": []
+    },
+    {
+      "id": "GS03-SOLUTION-ACCEPT",
+      "startUrl": "http://127.0.0.1:4173/#/page/C-09-01?seed=stage1",
+      "startedAt": "2026-08-02T08:05:22.198Z",
+      "finishedAt": "2026-08-02T08:05:22.461Z",
+      "before": {
+        "url": "http://127.0.0.1:4173/#/page/C-09-01?seed=stage1",
+        "pageId": "C-09-01",
+        "stateId": "ready"
+      },
+      "after": {
+        "url": "http://127.0.0.1:4173/#/page/A-05-13?state=merchant-pending&entity=PROP-0001&seed=stage1",
+        "pageId": "A-05-13",
+        "stateId": "merchant-pending"
+      },
+      "expected": {
+        "urlContains": "/page/A-05-13",
+        "pageId": "A-05-13",
+        "stateId": "merchant-pending",
+        "visibleText": "PROP-0001 已由用户确认"
+      },
+      "status": "pass",
+      "failures": []
+    },
+    {
+      "id": "GS03-MERCHANT-CONFIRM",
+      "startUrl": "http://127.0.0.1:4173/#/page/A-05-13?seed=stage1",
+      "startedAt": "2026-08-02T08:05:22.461Z",
+      "finishedAt": "2026-08-02T08:05:22.747Z",
+      "before": {
+        "url": "http://127.0.0.1:4173/#/page/A-05-13?seed=stage1",
+        "pageId": "A-05-13",
+        "stateId": "pending"
+      },
+      "after": {
+        "url": "http://127.0.0.1:4173/#/page/C-09-02?state=merchant-confirmed&entity=QV-0002&seed=stage1",
+        "pageId": "C-09-02",
+        "stateId": "merchant-confirmed"
+      },
+      "expected": {
+        "urlContains": "/page/C-09-02",
+        "pageId": "C-09-02",
+        "stateId": "merchant-confirmed",
+        "visibleText": "QV-0002 · 商家已确认"
+      },
+      "status": "pass",
+      "failures": []
+    },
+    {
+      "id": "GS03-QUOTE-TO-ORDER",
+      "startUrl": "http://127.0.0.1:4173/#/page/C-09-02?seed=stage1",
+      "startedAt": "2026-08-02T08:05:22.747Z",
+      "finishedAt": "2026-08-02T08:05:23.015Z",
+      "before": {
+        "url": "http://127.0.0.1:4173/#/page/C-09-02?seed=stage1",
+        "pageId": "C-09-02",
+        "stateId": "merchant-pending"
+      },
+      "after": {
+        "url": "http://127.0.0.1:4173/#/page/C-09-03?state=ready&entity=QV-0002&seed=stage1",
+        "pageId": "C-09-03",
+        "stateId": "ready"
+      },
+      "expected": {
+        "urlContains": "/page/C-09-03",
+        "pageId": "C-09-03",
+        "stateId": "ready",
+        "visibleText": "全部前置条件已满足"
+      },
+      "status": "pass",
+      "failures": []
+    },
+    {
+      "id": "GS03-CREATE-ORDER",
+      "startUrl": "http://127.0.0.1:4173/#/page/C-09-03?seed=stage1",
+      "startedAt": "2026-08-02T08:05:23.015Z",
+      "finishedAt": "2026-08-02T08:05:23.285Z",
+      "before": {
+        "url": "http://127.0.0.1:4173/#/page/C-09-03?seed=stage1",
+        "pageId": "C-09-03",
+        "stateId": "single-merchant-ready"
+      },
+      "after": {
+        "url": "http://127.0.0.1:4173/#/page/C-10-01?state=deposit-due&entity=PAY-30-0001&seed=stage1",
+        "pageId": "C-10-01",
+        "stateId": "deposit-due"
+      },
+      "expected": {
+        "urlContains": "/page/C-10-01",
+        "pageId": "C-10-01",
+        "stateId": "deposit-due",
+        "visibleText": "MO-20260802-001",
+        "entityMutationText": "30% ¥19,140.00"
+      },
+      "status": "pass",
+      "failures": []
+    },
+    {
+      "id": "GS03-OPEN-WECHAT-PAY",
+      "startUrl": "http://127.0.0.1:4173/#/page/C-10-01?seed=stage1",
+      "startedAt": "2026-08-02T08:05:23.285Z",
+      "finishedAt": "2026-08-02T08:05:23.521Z",
+      "before": {
+        "url": "http://127.0.0.1:4173/#/page/C-10-01?seed=stage1",
+        "pageId": "C-10-01",
+        "stateId": "deposit-due"
+      },
+      "after": {
+        "url": "http://127.0.0.1:4173/#/page/C-10-01?seed=stage1",
+        "pageId": "C-10-01",
+        "stateId": "deposit-due"
+      },
+      "expected": {
+        "dialogText": "微信支付确认",
+        "visibleText": "应付 ¥19,140.00"
+      },
+      "status": "pass",
+      "failures": []
+    },
+    {
+      "id": "GS03-PAY-FAIL",
+      "startUrl": "http://127.0.0.1:4173/#/page/C-10-01?seed=stage1",
+      "startedAt": "2026-08-02T08:05:23.521Z",
+      "finishedAt": "2026-08-02T08:05:23.763Z",
+      "before": {
+        "url": "http://127.0.0.1:4173/#/page/C-10-01?seed=stage1",
+        "pageId": "C-10-01",
+        "stateId": "deposit-due"
+      },
+      "after": {
+        "url": "http://127.0.0.1:4173/#/page/C-10-02?state=failed&entity=PAY-30-0001&seed=stage1",
+        "pageId": "C-10-02",
+        "stateId": "failed"
+      },
+      "expected": {
+        "urlContains": "/page/C-10-02",
+        "pageId": "C-10-02",
+        "stateId": "failed",
+        "visibleText": "支付失败 · 资金未扣除"
+      },
+      "status": "pass",
+      "failures": []
+    },
+    {
+      "id": "GS03-RETRY-PAY",
+      "startUrl": "http://127.0.0.1:4173/#/page/C-10-02?seed=stage1",
+      "startedAt": "2026-08-02T08:05:23.763Z",
+      "finishedAt": "2026-08-02T08:05:24.011Z",
+      "before": {
+        "url": "http://127.0.0.1:4173/#/page/C-10-02?seed=stage1",
+        "pageId": "C-10-02",
+        "stateId": "failed"
+      },
+      "after": {
+        "url": "http://127.0.0.1:4173/#/page/C-10-01?state=deposit-due&entity=PAY-30-0001&seed=stage1",
+        "pageId": "C-10-01",
+        "stateId": "deposit-due"
+      },
+      "expected": {
+        "urlContains": "/page/C-10-01",
+        "pageId": "C-10-01",
+        "stateId": "deposit-due",
+        "visibleText": "重试不会生成重复支付单"
+      },
+      "status": "pass",
+      "failures": []
+    },
+    {
+      "id": "GS03-PAY-SUCCESS",
+      "startUrl": "http://127.0.0.1:4173/#/page/C-10-01?seed=stage1",
+      "startedAt": "2026-08-02T08:05:24.011Z",
+      "finishedAt": "2026-08-02T08:05:24.249Z",
+      "before": {
+        "url": "http://127.0.0.1:4173/#/page/C-10-01?seed=stage1",
+        "pageId": "C-10-01",
+        "stateId": "deposit-due"
+      },
+      "after": {
+        "url": "http://127.0.0.1:4173/#/page/C-10-02?state=success&entity=PAY-30-0001&seed=stage1",
+        "pageId": "C-10-02",
+        "stateId": "success"
+      },
+      "expected": {
+        "urlContains": "/page/C-10-02",
+        "pageId": "C-10-02",
+        "stateId": "success",
+        "visibleText": "首款已支付",
+        "entityMutationText": "PAY-30-0001 · ¥19,140.00"
+      },
+      "status": "pass",
+      "failures": []
+    },
+    {
+      "id": "GS03-PAY-DUPLICATE-BLOCK",
+      "startUrl": "http://127.0.0.1:4173/#/page/C-10-02?seed=stage1",
+      "startedAt": "2026-08-02T08:05:24.249Z",
+      "finishedAt": "2026-08-02T08:05:24.496Z",
+      "before": {
+        "url": "http://127.0.0.1:4173/#/page/C-10-02?seed=stage1",
+        "pageId": "C-10-02",
+        "stateId": "paid"
+      },
+      "after": {
+        "url": "http://127.0.0.1:4173/#/page/C-10-02?state=duplicate-blocked&seed=stage1",
+        "pageId": "C-10-02",
+        "stateId": "duplicate-blocked"
+      },
+      "expected": {
+        "pageId": "C-10-02",
+        "stateId": "duplicate-blocked",
+        "visibleText": "该阶段款已支付，禁止重复扣款"
+      },
+      "status": "pass",
+      "failures": []
+    },
+    {
+      "id": "GS04-MAP-TO-DEMAND",
+      "startUrl": "http://127.0.0.1:4173/#/page/C-11-01?seed=stage1",
+      "startedAt": "2026-08-02T08:05:24.496Z",
+      "finishedAt": "2026-08-02T08:05:24.802Z",
+      "before": {
+        "url": "http://127.0.0.1:4173/#/page/C-11-01?seed=stage1",
+        "pageId": "C-11-01",
+        "stateId": "nearby-normal"
+      },
+      "after": {
+        "url": "http://127.0.0.1:4173/#/page/C-11-02?state=normal&seed=stage1",
+        "pageId": "C-11-02",
+        "stateId": "normal"
+      },
+      "expected": {
+        "urlContains": "/page/C-11-02",
+        "pageId": "C-11-02",
+        "visibleText": "平台派单，不支持直接雇佣",
+        "hiddenText": "13800138000"
+      },
+      "status": "pass",
+      "failures": []
+    },
+    {
+      "id": "GS04-DEMAND-BLANK",
+      "startUrl": "http://127.0.0.1:4173/#/page/C-11-02?seed=stage1",
+      "startedAt": "2026-08-02T08:05:24.802Z",
+      "finishedAt": "2026-08-02T08:05:25.123Z",
+      "before": {
+        "url": "http://127.0.0.1:4173/#/page/C-11-02?seed=stage1",
+        "pageId": "C-11-02",
+        "stateId": "standard-install"
+      },
+      "after": {
+        "url": "http://127.0.0.1:4173/#/page/C-11-02?state=validation-error&seed=stage1",
+        "pageId": "C-11-02",
+        "stateId": "validation-error"
+      },
+      "expected": {
+        "pageId": "C-11-02",
+        "stateId": "validation-error",
+        "visibleText": "请填写地址、问题描述和期望时间"
+      },
+      "status": "pass",
+      "failures": []
+    },
+    {
+      "id": "GS04-DEMAND-FILL",
+      "startUrl": "http://127.0.0.1:4173/#/page/C-11-02?seed=stage1",
+      "startedAt": "2026-08-02T08:05:25.123Z",
+      "finishedAt": "2026-08-02T08:05:25.322Z",
+      "before": {
+        "url": "http://127.0.0.1:4173/#/page/C-11-02?seed=stage1",
+        "pageId": "C-11-02",
+        "stateId": "standard-install"
+      },
+      "after": {
+        "url": "http://127.0.0.1:4173/#/page/C-11-02?seed=stage1",
+        "pageId": "C-11-02",
+        "stateId": "standard-install"
+      },
+      "expected": {
+        "pageId": "C-11-02",
+        "value": "厨房吊柜安装，需要平台统一定价"
+      },
+      "status": "pass",
+      "failures": []
+    },
+    {
+      "id": "GS04-CREATE-DEMAND",
+      "startUrl": "http://127.0.0.1:4173/#/page/C-11-02?seed=stage1&prefill=1",
+      "startedAt": "2026-08-02T08:05:25.322Z",
+      "finishedAt": "2026-08-02T08:05:25.662Z",
+      "before": {
+        "url": "http://127.0.0.1:4173/#/page/C-11-02?seed=stage1&prefill=1",
+        "pageId": "C-11-02",
+        "stateId": "standard-install"
+      },
+      "after": {
+        "url": "http://127.0.0.1:4173/#/page/A-07-01?state=demand-created&entity=DT-INSTALL-0001&seed=stage1",
+        "pageId": "A-07-01",
+        "stateId": "demand-created"
+      },
+      "expected": {
+        "urlContains": "/page/A-07-01",
+        "pageId": "A-07-01",
+        "stateId": "demand-created",
+        "visibleText": "ID-0001 / DT-INSTALL-0001",
+        "entityMutationText": "SR-0001"
+      },
+      "status": "pass",
+      "failures": []
+    },
+    {
+      "id": "GS04-DISPATCH-DETAIL",
+      "startUrl": "http://127.0.0.1:4173/#/page/A-07-01?seed=stage1",
+      "startedAt": "2026-08-02T08:05:25.662Z",
+      "finishedAt": "2026-08-02T08:05:25.917Z",
+      "before": {
+        "url": "http://127.0.0.1:4173/#/page/A-07-01?seed=stage1",
+        "pageId": "A-07-01",
+        "stateId": "normal"
+      },
+      "after": {
+        "url": "http://127.0.0.1:4173/#/page/A-07-02?state=candidate-ready&entity=DT-INSTALL-0001&kind=installation&seed=stage1",
+        "pageId": "A-07-02",
+        "stateId": "candidate-ready"
+      },
+      "expected": {
+        "urlContains": "/page/A-07-02",
+        "pageId": "A-07-02",
+        "visibleText": "候选已校验城市、1km、技能、档期和状态"
+      },
+      "status": "pass",
+      "failures": []
+    },
+    {
+      "id": "GS04-ASSIGN-INSTALLER",
+      "startUrl": "http://127.0.0.1:4173/#/page/A-07-02?seed=stage1&kind=installation",
+      "startedAt": "2026-08-02T08:05:25.917Z",
+      "finishedAt": "2026-08-02T08:05:26.182Z",
+      "before": {
+        "url": "http://127.0.0.1:4173/#/page/A-07-02?seed=stage1&kind=installation",
+        "pageId": "A-07-02",
+        "stateId": "normal"
+      },
+      "after": {
+        "url": "http://127.0.0.1:4173/#/page/T-03?state=pending&entity=DT-INSTALL-0001&kind=installation&seed=stage1",
+        "pageId": "T-03",
+        "stateId": "pending"
+      },
+      "expected": {
+        "urlContains": "/page/T-03",
+        "pageId": "T-03",
+        "stateId": "pending",
+        "visibleText": "DT-INSTALL-0001"
+      },
+      "status": "pass",
+      "failures": []
+    },
+    {
+      "id": "GS04-WORKER-ACCEPT",
+      "startUrl": "http://127.0.0.1:4173/#/page/T-03?seed=stage1&kind=installation",
+      "startedAt": "2026-08-02T08:05:26.182Z",
+      "finishedAt": "2026-08-02T08:05:26.458Z",
+      "before": {
+        "url": "http://127.0.0.1:4173/#/page/T-03?seed=stage1&kind=installation",
+        "pageId": "T-03",
+        "stateId": "pending"
+      },
+      "after": {
+        "url": "http://127.0.0.1:4173/#/page/T-05?state=accepted&entity=WO-0001&seed=stage1",
+        "pageId": "T-05",
+        "stateId": "accepted"
+      },
+      "expected": {
+        "urlContains": "/page/T-05",
+        "pageId": "T-05",
+        "stateId": "accepted",
+        "visibleText": "WO-0001 · 已接单",
+        "entityMutationText": "平台安装费 ¥1,280.00"
+      },
+      "status": "pass",
+      "failures": []
+    },
+    {
+      "id": "GS04-APPOINT",
+      "startUrl": "http://127.0.0.1:4173/#/page/T-05?seed=stage1",
+      "startedAt": "2026-08-02T08:05:26.458Z",
+      "finishedAt": "2026-08-02T08:05:26.731Z",
+      "before": {
+        "url": "http://127.0.0.1:4173/#/page/T-05?seed=stage1",
+        "pageId": "T-05",
+        "stateId": "appointment-pending"
+      },
+      "after": {
+        "url": "http://127.0.0.1:4173/#/page/T-06?state=arrival-ready&entity=WO-0001&seed=stage1",
+        "pageId": "T-06",
+        "stateId": "arrival-ready"
+      },
+      "expected": {
+        "urlContains": "/page/T-06",
+        "pageId": "T-06",
+        "stateId": "arrival-ready",
+        "visibleText": "预约 2026-08-06 14:00"
+      },
+      "status": "pass",
+      "failures": []
+    },
+    {
+      "id": "GS04-CHECKIN",
+      "startUrl": "http://127.0.0.1:4173/#/page/T-06?seed=stage1",
+      "startedAt": "2026-08-02T08:05:26.731Z",
+      "finishedAt": "2026-08-02T08:05:27.017Z",
+      "before": {
+        "url": "http://127.0.0.1:4173/#/page/T-06?seed=stage1",
+        "pageId": "T-06",
+        "stateId": "checkin-ready"
+      },
+      "after": {
+        "url": "http://127.0.0.1:4173/#/page/T-06?state=arrived&seed=stage1",
+        "pageId": "T-06",
+        "stateId": "arrived"
+      },
+      "expected": {
+        "pageId": "T-06",
+        "stateId": "arrived",
+        "visibleText": "已到场 · 模糊定位核验通过",
+        "entityMutationText": "WO-0001"
+      },
+      "status": "pass",
+      "failures": []
+    },
+    {
+      "id": "GS04-START-WORK",
+      "startUrl": "http://127.0.0.1:4173/#/page/T-06?seed=stage1",
+      "startedAt": "2026-08-02T08:05:27.017Z",
+      "finishedAt": "2026-08-02T08:05:27.261Z",
+      "before": {
+        "url": "http://127.0.0.1:4173/#/page/T-06?seed=stage1",
+        "pageId": "T-06",
+        "stateId": "checkin-ready"
+      },
+      "after": {
+        "url": "http://127.0.0.1:4173/#/page/T-06?state=in-progress&seed=stage1",
+        "pageId": "T-06",
+        "stateId": "in-progress"
+      },
+      "expected": {
+        "pageId": "T-06",
+        "stateId": "in-progress",
+        "visibleText": "施工日志 #1 已写入"
+      },
+      "status": "pass",
+      "failures": []
+    },
+    {
+      "id": "GS04-ADDITIONAL-WORK",
+      "startUrl": "http://127.0.0.1:4173/#/page/T-07?seed=stage1",
+      "startedAt": "2026-08-02T08:05:27.261Z",
+      "finishedAt": "2026-08-02T08:05:27.531Z",
+      "before": {
+        "url": "http://127.0.0.1:4173/#/page/T-07?seed=stage1",
+        "pageId": "T-07",
+        "stateId": "user-pending"
+      },
+      "after": {
+        "url": "http://127.0.0.1:4173/#/page/C-16-04?state=additional-pending&entity=AR-0001&seed=stage1",
+        "pageId": "C-16-04",
+        "stateId": "additional-pending"
+      },
+      "expected": {
+        "urlContains": "/page/C-16-04",
+        "pageId": "C-16-04",
+        "stateId": "additional-pending",
+        "visibleText": "AR-0001 · 必要增项 ¥320.00"
+      },
+      "status": "pass",
+      "failures": []
+    },
+    {
+      "id": "GS04-REJECT-ADDITIONAL",
+      "startUrl": "http://127.0.0.1:4173/#/page/C-16-04?seed=stage1&scenario=additional-pending",
+      "startedAt": "2026-08-02T08:05:27.531Z",
+      "finishedAt": "2026-08-02T08:05:27.764Z",
+      "before": {
+        "url": "http://127.0.0.1:4173/#/page/C-16-04?seed=stage1&scenario=additional-pending",
+        "pageId": "C-16-04",
+        "stateId": "additional-pending"
+      },
+      "after": {
+        "url": "http://127.0.0.1:4173/#/page/C-16-04?state=paused-review&seed=stage1",
+        "pageId": "C-16-04",
+        "stateId": "paused-review"
+      },
+      "expected": {
+        "pageId": "C-16-04",
+        "stateId": "paused-review",
+        "visibleText": "必要增项被拒绝，施工已暂停并升级平台复核"
+      },
+      "status": "pass",
+      "failures": []
+    },
+    {
+      "id": "GS04-ACCEPT-ADDITIONAL",
+      "startUrl": "http://127.0.0.1:4173/#/page/C-16-04?seed=stage1&scenario=paused-review",
+      "startedAt": "2026-08-02T08:05:27.764Z",
+      "finishedAt": "2026-08-02T08:05:27.996Z",
+      "before": {
+        "url": "http://127.0.0.1:4173/#/page/C-16-04?seed=stage1&scenario=paused-review",
+        "pageId": "C-16-04",
+        "stateId": "paused-review"
+      },
+      "after": {
+        "url": "http://127.0.0.1:4173/#/page/T-08?state=completion-ready&entity=WO-0001&seed=stage1",
+        "pageId": "T-08",
+        "stateId": "completion-ready"
+      },
+      "expected": {
+        "urlContains": "/page/T-08",
+        "pageId": "T-08",
+        "stateId": "completion-ready",
+        "visibleText": "增项已确认，平台内计费 ¥320.00"
+      },
+      "status": "pass",
+      "failures": []
+    },
+    {
+      "id": "GS04-SUBMIT-COMPLETION",
+      "startUrl": "http://127.0.0.1:4173/#/page/T-08?seed=stage1",
+      "startedAt": "2026-08-02T08:05:27.996Z",
+      "finishedAt": "2026-08-02T08:05:28.253Z",
+      "before": {
+        "url": "http://127.0.0.1:4173/#/page/T-08?seed=stage1",
+        "pageId": "T-08",
+        "stateId": "ready"
+      },
+      "after": {
+        "url": "http://127.0.0.1:4173/#/page/C-18?state=pending&entity=ACCEPT-0001&seed=stage1",
+        "pageId": "C-18",
+        "stateId": "pending"
+      },
+      "expected": {
+        "urlContains": "/page/C-18",
+        "pageId": "C-18",
+        "stateId": "pending",
+        "visibleText": "ACCEPT-0001 · 待用户验收"
+      },
+      "status": "pass",
+      "failures": []
+    },
+    {
+      "id": "GS04-REJECT-ACCEPTANCE",
+      "startUrl": "http://127.0.0.1:4173/#/page/C-18?seed=stage1",
+      "startedAt": "2026-08-02T08:05:28.253Z",
+      "finishedAt": "2026-08-02T08:05:28.497Z",
+      "before": {
+        "url": "http://127.0.0.1:4173/#/page/C-18?seed=stage1",
+        "pageId": "C-18",
+        "stateId": "pending"
+      },
+      "after": {
+        "url": "http://127.0.0.1:4173/#/page/T-05?state=remediation&entity=RR-0001&seed=stage1",
+        "pageId": "T-05",
+        "stateId": "remediation"
+      },
+      "expected": {
+        "urlContains": "/page/T-05",
+        "pageId": "T-05",
+        "stateId": "remediation",
+        "visibleText": "RR-0001 · 第 1 次整改"
+      },
+      "status": "pass",
+      "failures": []
+    },
+    {
+      "id": "GS04-REMEDIATION-COMPLETE",
+      "startUrl": "http://127.0.0.1:4173/#/page/T-05?seed=stage1&scenario=remediation",
+      "startedAt": "2026-08-02T08:05:28.497Z",
+      "finishedAt": "2026-08-02T08:05:28.798Z",
+      "before": {
+        "url": "http://127.0.0.1:4173/#/page/T-05?seed=stage1&scenario=remediation",
+        "pageId": "T-05",
+        "stateId": "remediation"
+      },
+      "after": {
+        "url": "http://127.0.0.1:4173/#/page/C-18?state=reacceptance&entity=ACCEPT-0001&seed=stage1",
+        "pageId": "C-18",
+        "stateId": "reacceptance"
+      },
+      "expected": {
+        "urlContains": "/page/C-18",
+        "pageId": "C-18",
+        "stateId": "reacceptance",
+        "visibleText": "整改证据已提交，等待再次验收"
+      },
+      "status": "pass",
+      "failures": []
+    },
+    {
+      "id": "GS04-ACCEPT",
+      "startUrl": "http://127.0.0.1:4173/#/page/C-18?seed=stage1&scenario=reacceptance",
+      "startedAt": "2026-08-02T08:05:28.798Z",
+      "finishedAt": "2026-08-02T08:05:29.055Z",
+      "before": {
+        "url": "http://127.0.0.1:4173/#/page/C-18?seed=stage1&scenario=reacceptance",
+        "pageId": "C-18",
+        "stateId": "reacceptance"
+      },
+      "after": {
+        "url": "http://127.0.0.1:4173/#/page/C-18?state=accepted-protection&seed=stage1",
+        "pageId": "C-18",
+        "stateId": "accepted-protection"
+      },
+      "expected": {
+        "pageId": "C-18",
+        "stateId": "accepted-protection",
+        "visibleText": "验收通过 · 30 天保护期进行中",
+        "entityMutationText": "ACCEPT-0001"
+      },
+      "status": "pass",
+      "failures": []
+    },
+    {
+      "id": "GS04-ADVANCE-30-DAYS",
+      "startUrl": "http://127.0.0.1:4173/#/page/C-18?seed=stage1&scenario=accepted-protection",
+      "startedAt": "2026-08-02T08:05:29.055Z",
+      "finishedAt": "2026-08-02T08:05:29.302Z",
+      "before": {
+        "url": "http://127.0.0.1:4173/#/page/C-18?seed=stage1&scenario=accepted-protection",
+        "pageId": "C-18",
+        "stateId": "accepted-protection"
+      },
+      "after": {
+        "url": "http://127.0.0.1:4173/#/page/C-18?state=auto-completed&seed=stage1",
+        "pageId": "C-18",
+        "stateId": "auto-completed"
+      },
+      "expected": {
+        "pageId": "C-18",
+        "stateId": "auto-completed",
+        "visibleText": "保护期已结束，订单自动确认完工",
+        "entityMutationText": "WO-0001 · completed"
+      },
+      "status": "pass",
+      "failures": []
+    }
+  ]
+}

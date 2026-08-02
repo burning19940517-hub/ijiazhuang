@@ -104,8 +104,8 @@ const homeStates = {
 };
 
 function homeHero(state, scenarioId) {
-  const hero = material("section", `ui6c-wallet-hero${state.limited ? " is-limited" : ""}`, "C-20-01-CTL-02", "CRS-260801-V1");
-  const intro = el("div", "ui6c-wallet-intro");
+  const hero = el("section", `ui6c-wallet-hero${state.limited ? " is-limited" : ""}`);
+  const intro = material("div", "ui6c-wallet-intro", "C-20-01-CTL-02", "CRS-260801-V1");
   append(intro, tag(state.limited ? "账户部分受限" : "推广员 · 正常", state.limited ? "danger" : "success"), el("h2", "", "林知夏的推广账户"), el("p", "", "推广员 P-0068 · 仅一级 / 二级关系 · 规则版本 V1.0"));
   const stats = material("div", "ui6c-metric-grid", "C-20-01-CTL-03", "CLE-SUMMARY-0068");
   append(stats, metric("累计佣金", state.total), metric("待结算", state.settling), metric("可提现", state.available, state.limited ? "暂不可提现" : "可进入账户"), metric("待追偿", state.clawback, state.limited ? "需人工处理" : "无追偿" , state.limited ? "danger" : ""));

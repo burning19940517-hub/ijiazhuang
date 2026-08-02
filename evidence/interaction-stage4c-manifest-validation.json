@@ -1,0 +1,19 @@
+{
+  "schemaVersion": "1.0",
+  "stage": "interaction-stage-4c-admin-finance-referral",
+  "candidateVersion": "2.4.0-interaction-stage4c-admin-candidate",
+  "generatedAt": "2026-08-03T00:58:00+08:00",
+  "nonStrict": {
+    "status": "pass",
+    "productPages": 203,
+    "pageStatus": { "implemented": 170, "incomplete": 33, "blocked": 0, "deferred": 0, "placeholder": 0 },
+    "scenarios": 1370,
+    "runtimeTests": { "pass": 3257, "not-run": 988, "fail": 0, "blocked": 0 }
+  },
+  "strict": {
+    "status": "expected-reject",
+    "reason": "A-10～A-12 共 33 个 P0 页面尚未进入交互阶段，988 个材料控件继续 interaction-pending / not-run。",
+    "incompletePageRange": ["A-10-01～A-10-17（现有耐久页）", "A-11-01～A-11-05", "A-12-01～A-12-12"]
+  },
+  "validator": "deliver-complete-interactive-prototype/scripts/validate_prototype_manifest.py"
+}

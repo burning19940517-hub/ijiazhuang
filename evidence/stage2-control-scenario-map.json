@@ -1,0 +1,2014 @@
+{
+  "generatedAt": "2026-08-02T03:26:51.038Z",
+  "mapped": {
+    "C-LOGIN-01-CTL-02": {
+      "pageId": "C-LOGIN-01",
+      "scenario": "normal"
+    },
+    "C-LOGIN-01-CTL-03": {
+      "pageId": "C-LOGIN-01",
+      "scenario": "normal"
+    },
+    "C-LOGIN-01-CTL-04": {
+      "pageId": "C-LOGIN-01",
+      "scenario": "normal"
+    },
+    "C-LOGIN-01-CTL-05": {
+      "pageId": "C-LOGIN-01",
+      "scenario": "normal"
+    },
+    "C-LOGIN-01-CTL-06": {
+      "pageId": "C-LOGIN-01",
+      "scenario": "normal"
+    },
+    "C-LOGIN-01-CTL-01": {
+      "pageId": "C-LOGIN-01",
+      "scenario": "normal"
+    },
+    "C-LOGIN-01-CTL-07": {
+      "pageId": "C-LOGIN-01",
+      "scenario": "normal"
+    },
+    "C-LOGIN-01-CTL-08": {
+      "pageId": "C-LOGIN-01",
+      "scenario": "wechat-denied"
+    },
+    "C-LOGIN-01-CTL-10": {
+      "pageId": "C-LOGIN-01",
+      "scenario": "phone-conflict"
+    },
+    "C-LOGIN-01-CTL-09": {
+      "pageId": "C-LOGIN-01",
+      "scenario": "login-failed"
+    },
+    "C-LOGIN-01-CTL-11": {
+      "pageId": "C-LOGIN-01",
+      "scenario": "account-limited"
+    },
+    "C-LOGIN-01-CTL-12": {
+      "pageId": "C-LOGIN-01",
+      "scenario": "account-limited"
+    },
+    "C-01-CTL-01": {
+      "pageId": "C-01",
+      "scenario": "normal"
+    },
+    "C-01-CTL-02": {
+      "pageId": "C-01",
+      "scenario": "normal"
+    },
+    "C-01-CTL-03": {
+      "pageId": "C-01",
+      "scenario": "normal"
+    },
+    "C-01-CTL-04": {
+      "pageId": "C-01",
+      "scenario": "normal"
+    },
+    "C-01-CAT-03": {
+      "pageId": "C-01",
+      "scenario": "normal"
+    },
+    "C-01-CAT-04": {
+      "pageId": "C-01",
+      "scenario": "normal"
+    },
+    "C-01-CAT-05": {
+      "pageId": "C-01",
+      "scenario": "normal"
+    },
+    "C-01-CAT-06": {
+      "pageId": "C-01",
+      "scenario": "normal"
+    },
+    "C-01-CAT-07": {
+      "pageId": "C-01",
+      "scenario": "normal"
+    },
+    "C-01-CAT-08": {
+      "pageId": "C-01",
+      "scenario": "normal"
+    },
+    "C-01-MORE-01": {
+      "pageId": "C-01",
+      "scenario": "normal"
+    },
+    "C-01-CTL-05": {
+      "pageId": "C-01",
+      "scenario": "normal"
+    },
+    "C-01-CTL-07": {
+      "pageId": "C-01",
+      "scenario": "normal"
+    },
+    "C-01-CTL-06": {
+      "pageId": "C-01",
+      "scenario": "normal"
+    },
+    "C-01-PROD-02": {
+      "pageId": "C-01",
+      "scenario": "normal"
+    },
+    "C-01-PROD-03": {
+      "pageId": "C-01",
+      "scenario": "normal"
+    },
+    "C-01-PROD-04": {
+      "pageId": "C-01",
+      "scenario": "normal"
+    },
+    "C-01-CTL-08": {
+      "pageId": "C-01",
+      "scenario": "normal"
+    },
+    "C-02-CTL-01": {
+      "pageId": "C-02",
+      "scenario": "normal"
+    },
+    "C-02-CTL-02": {
+      "pageId": "C-02",
+      "scenario": "normal"
+    },
+    "C-02-CTL-03": {
+      "pageId": "C-02",
+      "scenario": "normal"
+    },
+    "C-02-CTL-04": {
+      "pageId": "C-02",
+      "scenario": "normal"
+    },
+    "C-02-CTL-09": {
+      "pageId": "C-02",
+      "scenario": "normal"
+    },
+    "C-02-CTL-05": {
+      "pageId": "C-02",
+      "scenario": "normal"
+    },
+    "C-02-CTL-06": {
+      "pageId": "C-02",
+      "scenario": "normal"
+    },
+    "C-02-CTL-07": {
+      "pageId": "C-02",
+      "scenario": "normal"
+    },
+    "C-02-RES-02": {
+      "pageId": "C-02",
+      "scenario": "normal"
+    },
+    "C-02-RES-03": {
+      "pageId": "C-02",
+      "scenario": "normal"
+    },
+    "C-02-CTL-08": {
+      "pageId": "C-02",
+      "scenario": "no-results"
+    },
+    "C-03-CTL-01": {
+      "pageId": "C-03",
+      "scenario": "normal"
+    },
+    "C-03-CTL-02": {
+      "pageId": "C-03",
+      "scenario": "normal"
+    },
+    "C-03-CTL-03": {
+      "pageId": "C-03",
+      "scenario": "normal"
+    },
+    "C-03-CTL-04": {
+      "pageId": "C-03",
+      "scenario": "normal"
+    },
+    "C-03-CTL-05": {
+      "pageId": "C-03",
+      "scenario": "normal"
+    },
+    "C-03-CTL-06": {
+      "pageId": "C-03",
+      "scenario": "normal"
+    },
+    "C-03-CTL-09": {
+      "pageId": "C-03",
+      "scenario": "normal"
+    },
+    "C-03-CTL-08": {
+      "pageId": "C-03",
+      "scenario": "normal"
+    },
+    "C-03-CTL-07": {
+      "pageId": "C-03",
+      "scenario": "related-offline"
+    },
+    "C-03-CTL-10": {
+      "pageId": "C-03",
+      "scenario": "related-offline"
+    },
+    "C-04-CTL-01": {
+      "pageId": "C-04",
+      "scenario": "normal"
+    },
+    "C-04-CTL-02": {
+      "pageId": "C-04",
+      "scenario": "normal"
+    },
+    "C-04-CTL-03": {
+      "pageId": "C-04",
+      "scenario": "normal"
+    },
+    "C-04-CTL-04": {
+      "pageId": "C-04",
+      "scenario": "normal"
+    },
+    "C-04-CTL-05": {
+      "pageId": "C-04",
+      "scenario": "normal"
+    },
+    "C-04-CTL-06": {
+      "pageId": "C-04",
+      "scenario": "normal"
+    },
+    "C-04-CTL-09": {
+      "pageId": "C-04",
+      "scenario": "normal"
+    },
+    "C-04-CTL-07": {
+      "pageId": "C-04",
+      "scenario": "normal"
+    },
+    "C-04-CTL-08": {
+      "pageId": "C-04",
+      "scenario": "normal"
+    },
+    "S1-C04-QTY": {
+      "pageId": "C-04",
+      "scenario": "normal"
+    },
+    "C-05-CTL-01": {
+      "pageId": "C-05",
+      "scenario": "normal"
+    },
+    "C-05-CTL-02": {
+      "pageId": "C-05",
+      "scenario": "normal"
+    },
+    "C-05-CTL-03": {
+      "pageId": "C-05",
+      "scenario": "normal"
+    },
+    "C-05-CTL-04": {
+      "pageId": "C-05",
+      "scenario": "normal"
+    },
+    "C-05-CTL-08": {
+      "pageId": "C-05",
+      "scenario": "normal"
+    },
+    "C-05-CTL-05": {
+      "pageId": "C-05",
+      "scenario": "normal"
+    },
+    "C-05-CASE-02": {
+      "pageId": "C-05",
+      "scenario": "normal"
+    },
+    "C-05-CASE-03": {
+      "pageId": "C-05",
+      "scenario": "normal"
+    },
+    "C-05-CTL-09": {
+      "pageId": "C-05",
+      "scenario": "normal"
+    },
+    "C-05-CTL-06": {
+      "pageId": "C-05",
+      "scenario": "invalid-items"
+    },
+    "C-05-CTL-07": {
+      "pageId": "C-05",
+      "scenario": "invalid-items"
+    },
+    "C-05-PROD-03": {
+      "pageId": "C-05",
+      "scenario": "invalid-items"
+    },
+    "C-06-CTL-01": {
+      "pageId": "C-06",
+      "scenario": "normal"
+    },
+    "C-06-CTL-02": {
+      "pageId": "C-06",
+      "scenario": "normal"
+    },
+    "C-06-CTL-03": {
+      "pageId": "C-06",
+      "scenario": "normal"
+    },
+    "C-06-CTL-04": {
+      "pageId": "C-06",
+      "scenario": "normal"
+    },
+    "C-06-CTL-05": {
+      "pageId": "C-06",
+      "scenario": "normal"
+    },
+    "C-06-CTL-06": {
+      "pageId": "C-06",
+      "scenario": "normal"
+    },
+    "C-06-CTL-08": {
+      "pageId": "C-06",
+      "scenario": "normal"
+    },
+    "C-06-CTL-07": {
+      "pageId": "C-06",
+      "scenario": "inventory-changed"
+    },
+    "C-07-01-CTL-01": {
+      "pageId": "C-07-01",
+      "scenario": "normal"
+    },
+    "C-07-01-CTL-02": {
+      "pageId": "C-07-01",
+      "scenario": "normal"
+    },
+    "C-07-01-CTL-03": {
+      "pageId": "C-07-01",
+      "scenario": "normal"
+    },
+    "C-07-01-CTL-04": {
+      "pageId": "C-07-01",
+      "scenario": "normal"
+    },
+    "C-07-01-CTL-05": {
+      "pageId": "C-07-01",
+      "scenario": "normal"
+    },
+    "C-07-01-CTL-06": {
+      "pageId": "C-07-01",
+      "scenario": "normal"
+    },
+    "C-07-01-CTL-08": {
+      "pageId": "C-07-01",
+      "scenario": "normal"
+    },
+    "C-07-01-CTL-07": {
+      "pageId": "C-07-01",
+      "scenario": "same-sku-repeat"
+    },
+    "C-07-02-CTL-01": {
+      "pageId": "C-07-02",
+      "scenario": "normal"
+    },
+    "C-07-02-CTL-02": {
+      "pageId": "C-07-02",
+      "scenario": "normal"
+    },
+    "C-07-02-CTL-03": {
+      "pageId": "C-07-02",
+      "scenario": "normal"
+    },
+    "C-07-02-CTL-04": {
+      "pageId": "C-07-02",
+      "scenario": "normal"
+    },
+    "C-07-02-CTL-08": {
+      "pageId": "C-07-02",
+      "scenario": "normal"
+    },
+    "C-07-02-CTL-05": {
+      "pageId": "C-07-02",
+      "scenario": "partial-renovation"
+    },
+    "C-07-02-CTL-06": {
+      "pageId": "C-07-02",
+      "scenario": "partial-renovation"
+    },
+    "C-07-02-CTL-07": {
+      "pageId": "C-07-02",
+      "scenario": "component-template"
+    },
+    "C-07-03-CTL-01": {
+      "pageId": "C-07-03",
+      "scenario": "normal"
+    },
+    "C-07-03-CTL-02": {
+      "pageId": "C-07-03",
+      "scenario": "normal"
+    },
+    "C-07-03-CTL-03": {
+      "pageId": "C-07-03",
+      "scenario": "normal"
+    },
+    "C-07-03-CTL-04": {
+      "pageId": "C-07-03",
+      "scenario": "normal"
+    },
+    "C-07-03-CTL-05": {
+      "pageId": "C-07-03",
+      "scenario": "normal"
+    },
+    "C-07-03-CTL-06": {
+      "pageId": "C-07-03",
+      "scenario": "normal"
+    },
+    "C-07-03-CTL-07": {
+      "pageId": "C-07-03",
+      "scenario": "normal"
+    },
+    "C-07-03-CTL-08": {
+      "pageId": "C-07-03",
+      "scenario": "normal"
+    },
+    "C-07-03-CTL-09": {
+      "pageId": "C-07-03",
+      "scenario": "normal"
+    },
+    "S1-C07-ROOM-NAME": {
+      "pageId": "C-07-03",
+      "scenario": "normal"
+    },
+    "S1-C07-WALL-LENGTH": {
+      "pageId": "C-07-03",
+      "scenario": "normal"
+    },
+    "S1-C07-WALL-HEIGHT": {
+      "pageId": "C-07-03",
+      "scenario": "normal"
+    },
+    "C-07-04-CTL-01": {
+      "pageId": "C-07-04",
+      "scenario": "normal"
+    },
+    "C-07-04-CTL-02": {
+      "pageId": "C-07-04",
+      "scenario": "normal"
+    },
+    "C-07-04-CTL-03": {
+      "pageId": "C-07-04",
+      "scenario": "normal"
+    },
+    "C-07-04-CTL-07": {
+      "pageId": "C-07-04",
+      "scenario": "normal"
+    },
+    "C-07-04-CTL-04": {
+      "pageId": "C-07-04",
+      "scenario": "normal"
+    },
+    "C-07-04-CTL-05": {
+      "pageId": "C-07-04",
+      "scenario": "normal"
+    },
+    "C-07-04-CTL-08": {
+      "pageId": "C-07-04",
+      "scenario": "normal"
+    },
+    "C-07-04-CTL-06": {
+      "pageId": "C-07-04",
+      "scenario": "upload-failed"
+    },
+    "C-07-05-CTL-01": {
+      "pageId": "C-07-05",
+      "scenario": "normal"
+    },
+    "C-07-05-CTL-02": {
+      "pageId": "C-07-05",
+      "scenario": "normal"
+    },
+    "C-07-05-CTL-03": {
+      "pageId": "C-07-05",
+      "scenario": "normal"
+    },
+    "C-07-05-CTL-06": {
+      "pageId": "C-07-05",
+      "scenario": "normal"
+    },
+    "C-07-05-CTL-07": {
+      "pageId": "C-07-05",
+      "scenario": "normal"
+    },
+    "C-07-05-CTL-05": {
+      "pageId": "C-07-05",
+      "scenario": "blocked"
+    },
+    "C-07-05-CTL-08": {
+      "pageId": "C-07-05",
+      "scenario": "snapshot-readonly"
+    },
+    "C-07-05-CTL-04": {
+      "pageId": "C-07-05",
+      "scenario": "snapshot-readonly"
+    },
+    "C-07-05-CTL-09": {
+      "pageId": "C-07-05",
+      "scenario": "snapshot-readonly"
+    },
+    "C-08-01-CTL-01": {
+      "pageId": "C-08-01",
+      "scenario": "normal"
+    },
+    "C-08-01-CTL-02": {
+      "pageId": "C-08-01",
+      "scenario": "normal"
+    },
+    "C-08-01-CTL-03": {
+      "pageId": "C-08-01",
+      "scenario": "normal"
+    },
+    "C-08-01-CTL-04": {
+      "pageId": "C-08-01",
+      "scenario": "normal"
+    },
+    "C-08-01-CTL-06": {
+      "pageId": "C-08-01",
+      "scenario": "normal"
+    },
+    "C-08-01-CTL-05": {
+      "pageId": "C-08-01",
+      "scenario": "normal"
+    },
+    "C-08-01-CTL-07": {
+      "pageId": "C-08-01",
+      "scenario": "normal"
+    },
+    "S1-C08-ADDRESS": {
+      "pageId": "C-08-01",
+      "scenario": "normal"
+    },
+    "S1-C08-SLOT": {
+      "pageId": "C-08-01",
+      "scenario": "normal"
+    },
+    "C-08-01-CTL-08": {
+      "pageId": "C-08-01",
+      "scenario": "normal"
+    },
+    "C-08-01-CTL-09": {
+      "pageId": "C-08-01",
+      "scenario": "no-slots"
+    },
+    "C-08-02-CTL-01": {
+      "pageId": "C-08-02",
+      "scenario": "normal"
+    },
+    "C-08-02-CTL-02": {
+      "pageId": "C-08-02",
+      "scenario": "normal"
+    },
+    "C-08-02-CTL-03": {
+      "pageId": "C-08-02",
+      "scenario": "normal"
+    },
+    "C-08-02-CTL-04": {
+      "pageId": "C-08-02",
+      "scenario": "normal"
+    },
+    "C-08-02-CTL-05": {
+      "pageId": "C-08-02",
+      "scenario": "normal"
+    },
+    "C-08-02-CTL-06": {
+      "pageId": "C-08-02",
+      "scenario": "normal"
+    },
+    "C-08-02-CTL-07": {
+      "pageId": "C-08-02",
+      "scenario": "normal"
+    },
+    "C-08-02-CTL-09": {
+      "pageId": "C-08-02",
+      "scenario": "arrived"
+    },
+    "C-08-02-CTL-08": {
+      "pageId": "C-08-02",
+      "scenario": "completed"
+    },
+    "C-08-03-CTL-01": {
+      "pageId": "C-08-03",
+      "scenario": "normal"
+    },
+    "C-08-03-CTL-02": {
+      "pageId": "C-08-03",
+      "scenario": "normal"
+    },
+    "C-08-03-CTL-03": {
+      "pageId": "C-08-03",
+      "scenario": "normal"
+    },
+    "C-08-03-CTL-04": {
+      "pageId": "C-08-03",
+      "scenario": "normal"
+    },
+    "C-08-03-CTL-05": {
+      "pageId": "C-08-03",
+      "scenario": "normal"
+    },
+    "C-08-03-CTL-06": {
+      "pageId": "C-08-03",
+      "scenario": "normal"
+    },
+    "C-08-03-CTL-07": {
+      "pageId": "C-08-03",
+      "scenario": "normal"
+    },
+    "C-08-03-CTL-08": {
+      "pageId": "C-08-03",
+      "scenario": "normal"
+    },
+    "C-08-03-CTL-09": {
+      "pageId": "C-08-03",
+      "scenario": "normal"
+    },
+    "C-08-03-CTL-10": {
+      "pageId": "C-08-03",
+      "scenario": "normal"
+    },
+    "C-08-03-CTL-12": {
+      "pageId": "C-08-03",
+      "scenario": "normal"
+    },
+    "C-08-03-CTL-11": {
+      "pageId": "C-08-03",
+      "scenario": "normal"
+    },
+    "C-09-01-CTL-01": {
+      "pageId": "C-09-01",
+      "scenario": "normal"
+    },
+    "C-09-01-CTL-02": {
+      "pageId": "C-09-01",
+      "scenario": "normal"
+    },
+    "C-09-01-CTL-04": {
+      "pageId": "C-09-01",
+      "scenario": "normal"
+    },
+    "C-09-01-CTL-03": {
+      "pageId": "C-09-01",
+      "scenario": "normal"
+    },
+    "C-09-01-CTL-05": {
+      "pageId": "C-09-01",
+      "scenario": "normal"
+    },
+    "C-09-01-CTL-06": {
+      "pageId": "C-09-01",
+      "scenario": "normal"
+    },
+    "C-09-01-CTL-08": {
+      "pageId": "C-09-01",
+      "scenario": "normal"
+    },
+    "C-09-01-CTL-09": {
+      "pageId": "C-09-01",
+      "scenario": "normal"
+    },
+    "C-09-01-CTL-07": {
+      "pageId": "C-09-01",
+      "scenario": "version-updated"
+    },
+    "C-09-02-CTL-01": {
+      "pageId": "C-09-02",
+      "scenario": "normal"
+    },
+    "C-09-02-CTL-02": {
+      "pageId": "C-09-02",
+      "scenario": "normal"
+    },
+    "C-09-02-CTL-03": {
+      "pageId": "C-09-02",
+      "scenario": "normal"
+    },
+    "C-09-02-CTL-04": {
+      "pageId": "C-09-02",
+      "scenario": "normal"
+    },
+    "C-09-02-CTL-05": {
+      "pageId": "C-09-02",
+      "scenario": "normal"
+    },
+    "C-09-02-CTL-06": {
+      "pageId": "C-09-02",
+      "scenario": "normal"
+    },
+    "C-09-02-CTL-09": {
+      "pageId": "C-09-02",
+      "scenario": "normal"
+    },
+    "C-09-02-CTL-07": {
+      "pageId": "C-09-02",
+      "scenario": "merchant-rejected"
+    },
+    "C-09-02-CTL-08": {
+      "pageId": "C-09-02",
+      "scenario": "merchant-counteroffer"
+    },
+    "C-09-03-CTL-01": {
+      "pageId": "C-09-03",
+      "scenario": "normal"
+    },
+    "C-09-03-CTL-02": {
+      "pageId": "C-09-03",
+      "scenario": "normal"
+    },
+    "C-09-03-CTL-03": {
+      "pageId": "C-09-03",
+      "scenario": "normal"
+    },
+    "C-09-03-CTL-04": {
+      "pageId": "C-09-03",
+      "scenario": "normal"
+    },
+    "C-09-03-CTL-05": {
+      "pageId": "C-09-03",
+      "scenario": "normal"
+    },
+    "C-09-03-CTL-06": {
+      "pageId": "C-09-03",
+      "scenario": "normal"
+    },
+    "C-09-03-CTL-07": {
+      "pageId": "C-09-03",
+      "scenario": "normal"
+    },
+    "C-09-03-CTL-08": {
+      "pageId": "C-09-03",
+      "scenario": "normal"
+    },
+    "C-09-03-CTL-09": {
+      "pageId": "C-09-03",
+      "scenario": "normal"
+    },
+    "C-09-03-CTL-10": {
+      "pageId": "C-09-03",
+      "scenario": "normal"
+    },
+    "C-10-01-CTL-01": {
+      "pageId": "C-10-01",
+      "scenario": "normal"
+    },
+    "C-10-01-CTL-02": {
+      "pageId": "C-10-01",
+      "scenario": "normal"
+    },
+    "C-10-01-CTL-06": {
+      "pageId": "C-10-01",
+      "scenario": "normal"
+    },
+    "C-10-01-CTL-04": {
+      "pageId": "C-10-01",
+      "scenario": "normal"
+    },
+    "C-10-01-CTL-03": {
+      "pageId": "C-10-01",
+      "scenario": "normal"
+    },
+    "C-10-01-CTL-05": {
+      "pageId": "C-10-01",
+      "scenario": "normal"
+    },
+    "C-10-01-CTL-08": {
+      "pageId": "C-10-01",
+      "scenario": "normal"
+    },
+    "C-10-01-CTL-10": {
+      "pageId": "C-10-01",
+      "scenario": "normal"
+    },
+    "S1-PAY-SUCCESS": {
+      "pageId": "C-10-01",
+      "scenario": "normal"
+    },
+    "S1-PAY-FAIL": {
+      "pageId": "C-10-01",
+      "scenario": "normal"
+    },
+    "S1-PAY-UNKNOWN": {
+      "pageId": "C-10-01",
+      "scenario": "normal"
+    },
+    "C-10-01-CTL-09": {
+      "pageId": "C-10-01",
+      "scenario": "normal"
+    },
+    "C-10-01-CTL-07": {
+      "pageId": "C-10-01",
+      "scenario": "payment-overdue"
+    },
+    "C-10-02-CTL-01": {
+      "pageId": "C-10-02",
+      "scenario": "normal"
+    },
+    "C-10-02-CTL-02": {
+      "pageId": "C-10-02",
+      "scenario": "normal"
+    },
+    "C-10-02-CTL-03": {
+      "pageId": "C-10-02",
+      "scenario": "normal"
+    },
+    "C-10-02-CTL-04": {
+      "pageId": "C-10-02",
+      "scenario": "normal"
+    },
+    "C-10-02-CTL-06": {
+      "pageId": "C-10-02",
+      "scenario": "normal"
+    },
+    "C-10-02-CTL-08": {
+      "pageId": "C-10-02",
+      "scenario": "normal"
+    },
+    "C-10-02-CTL-05": {
+      "pageId": "C-10-02",
+      "scenario": "normal"
+    },
+    "C-10-02-CTL-07": {
+      "pageId": "C-10-02",
+      "scenario": "normal"
+    },
+    "C-11-01-CTL-02": {
+      "pageId": "C-11-01",
+      "scenario": "normal"
+    },
+    "C-11-01-CTL-03": {
+      "pageId": "C-11-01",
+      "scenario": "normal"
+    },
+    "C-11-01-CTL-04": {
+      "pageId": "C-11-01",
+      "scenario": "normal"
+    },
+    "C-11-01-CTL-05": {
+      "pageId": "C-11-01",
+      "scenario": "normal"
+    },
+    "C-11-01-CTL-06": {
+      "pageId": "C-11-01",
+      "scenario": "normal"
+    },
+    "C-11-01-CTL-07": {
+      "pageId": "C-11-01",
+      "scenario": "normal"
+    },
+    "C-11-01-CTL-08": {
+      "pageId": "C-11-01",
+      "scenario": "normal"
+    },
+    "C-11-01-CTL-09": {
+      "pageId": "C-11-01",
+      "scenario": "normal"
+    },
+    "C-11-01-CTL-10": {
+      "pageId": "C-11-01",
+      "scenario": "normal"
+    },
+    "C-11-01-CTL-01": {
+      "pageId": "C-11-01",
+      "scenario": "normal"
+    },
+    "C-11-02-CTL-01": {
+      "pageId": "C-11-02",
+      "scenario": "normal"
+    },
+    "C-11-02-CTL-02": {
+      "pageId": "C-11-02",
+      "scenario": "normal"
+    },
+    "C-11-02-CTL-03": {
+      "pageId": "C-11-02",
+      "scenario": "normal"
+    },
+    "C-11-02-CTL-04": {
+      "pageId": "C-11-02",
+      "scenario": "normal"
+    },
+    "C-11-02-CTL-05": {
+      "pageId": "C-11-02",
+      "scenario": "normal"
+    },
+    "C-11-02-CTL-06": {
+      "pageId": "C-11-02",
+      "scenario": "normal"
+    },
+    "C-11-02-CTL-07": {
+      "pageId": "C-11-02",
+      "scenario": "normal"
+    },
+    "C-11-02-CTL-08": {
+      "pageId": "C-11-02",
+      "scenario": "normal"
+    },
+    "C-11-02-CTL-09": {
+      "pageId": "C-11-02",
+      "scenario": "normal"
+    },
+    "C-11-02-CTL-10": {
+      "pageId": "C-11-02",
+      "scenario": "normal"
+    },
+    "C-11-02-CTL-11": {
+      "pageId": "C-11-02",
+      "scenario": "normal"
+    },
+    "C-11-02-CTL-12": {
+      "pageId": "C-11-02",
+      "scenario": "normal"
+    },
+    "S1-C1102-ADDRESS": {
+      "pageId": "C-11-02",
+      "scenario": "normal"
+    },
+    "S1-C1102-DESCRIPTION": {
+      "pageId": "C-11-02",
+      "scenario": "normal"
+    },
+    "S1-C1102-TIME": {
+      "pageId": "C-11-02",
+      "scenario": "normal"
+    },
+    "C-11-03-CTL-01": {
+      "pageId": "C-11-03",
+      "scenario": "normal"
+    },
+    "C-11-03-CTL-02": {
+      "pageId": "C-11-03",
+      "scenario": "normal"
+    },
+    "C-11-03-CTL-03": {
+      "pageId": "C-11-03",
+      "scenario": "normal"
+    },
+    "C-11-03-CTL-04": {
+      "pageId": "C-11-03",
+      "scenario": "normal"
+    },
+    "C-11-03-CTL-05": {
+      "pageId": "C-11-03",
+      "scenario": "normal"
+    },
+    "C-11-03-CTL-06": {
+      "pageId": "C-11-03",
+      "scenario": "normal"
+    },
+    "C-11-03-CTL-07": {
+      "pageId": "C-11-03",
+      "scenario": "normal"
+    },
+    "C-11-03-CTL-08": {
+      "pageId": "C-11-03",
+      "scenario": "normal"
+    },
+    "C-11-03-CTL-09": {
+      "pageId": "C-11-03",
+      "scenario": "normal"
+    },
+    "C-12-CTL-01": {
+      "pageId": "C-12",
+      "scenario": "normal"
+    },
+    "C-12-CTL-02": {
+      "pageId": "C-12",
+      "scenario": "normal"
+    },
+    "C-12-CTL-03": {
+      "pageId": "C-12",
+      "scenario": "normal"
+    },
+    "C-12-CTL-04": {
+      "pageId": "C-12",
+      "scenario": "normal"
+    },
+    "C-12-CTL-05": {
+      "pageId": "C-12",
+      "scenario": "normal"
+    },
+    "C-12-CTL-06": {
+      "pageId": "C-12",
+      "scenario": "normal"
+    },
+    "C-12-CTL-07": {
+      "pageId": "C-12",
+      "scenario": "normal"
+    },
+    "C-12-CTL-08": {
+      "pageId": "C-12",
+      "scenario": "normal"
+    },
+    "C-12-CTL-09": {
+      "pageId": "C-12",
+      "scenario": "normal"
+    },
+    "C-13-CTL-02": {
+      "pageId": "C-13",
+      "scenario": "normal"
+    },
+    "C-13-CTL-01": {
+      "pageId": "C-13",
+      "scenario": "normal"
+    },
+    "C-13-CTL-03": {
+      "pageId": "C-13",
+      "scenario": "normal"
+    },
+    "C-13-CTL-04": {
+      "pageId": "C-13",
+      "scenario": "normal"
+    },
+    "C-13-CTL-05": {
+      "pageId": "C-13",
+      "scenario": "normal"
+    },
+    "C-13-CTL-06": {
+      "pageId": "C-13",
+      "scenario": "normal"
+    },
+    "C-13-CTL-07": {
+      "pageId": "C-13",
+      "scenario": "normal"
+    },
+    "C-13-CTL-08": {
+      "pageId": "C-13",
+      "scenario": "normal"
+    },
+    "C-13-CTL-10": {
+      "pageId": "C-13",
+      "scenario": "normal"
+    },
+    "C-13-CTL-09": {
+      "pageId": "C-13",
+      "scenario": "conversation-closed"
+    },
+    "C-14-CTL-01": {
+      "pageId": "C-14",
+      "scenario": "normal"
+    },
+    "C-14-CTL-02": {
+      "pageId": "C-14",
+      "scenario": "normal"
+    },
+    "C-14-CTL-03": {
+      "pageId": "C-14",
+      "scenario": "normal"
+    },
+    "C-14-CTL-04": {
+      "pageId": "C-14",
+      "scenario": "normal"
+    },
+    "C-14-CTL-05": {
+      "pageId": "C-14",
+      "scenario": "normal"
+    },
+    "C-14-CTL-10": {
+      "pageId": "C-14",
+      "scenario": "normal"
+    },
+    "C-14-CTL-09": {
+      "pageId": "C-14",
+      "scenario": "normal"
+    },
+    "C-14-CTL-11": {
+      "pageId": "C-14",
+      "scenario": "normal"
+    },
+    "C-14-CTL-12": {
+      "pageId": "C-14",
+      "scenario": "normal"
+    },
+    "C-14-CTL-13": {
+      "pageId": "C-14",
+      "scenario": "normal"
+    },
+    "C-14-CTL-14": {
+      "pageId": "C-14",
+      "scenario": "worker-normal"
+    },
+    "C-14-CTL-16": {
+      "pageId": "C-14",
+      "scenario": "support-complaint"
+    },
+    "C-14-CTL-06": {
+      "pageId": "C-14",
+      "scenario": "contact-safety"
+    },
+    "C-14-CTL-15": {
+      "pageId": "C-14",
+      "scenario": "offline-surcharge"
+    },
+    "C-14-CTL-08": {
+      "pageId": "C-14",
+      "scenario": "upload-failed"
+    },
+    "C-14-CTL-07": {
+      "pageId": "C-14",
+      "scenario": "send-failed"
+    },
+    "C-15-CTL-01": {
+      "pageId": "C-15",
+      "scenario": "normal"
+    },
+    "C-15-CTL-02": {
+      "pageId": "C-15",
+      "scenario": "normal"
+    },
+    "C-15-CTL-03": {
+      "pageId": "C-15",
+      "scenario": "normal"
+    },
+    "C-15-CTL-04": {
+      "pageId": "C-15",
+      "scenario": "normal"
+    },
+    "C-15-CTL-05": {
+      "pageId": "C-15",
+      "scenario": "normal"
+    },
+    "C-15-CTL-06": {
+      "pageId": "C-15",
+      "scenario": "normal"
+    },
+    "C-15-CTL-07": {
+      "pageId": "C-15",
+      "scenario": "normal"
+    },
+    "C-15-CTL-08": {
+      "pageId": "C-15",
+      "scenario": "normal"
+    },
+    "C-15-CTL-11": {
+      "pageId": "C-15",
+      "scenario": "normal"
+    },
+    "C-15-CTL-09": {
+      "pageId": "C-15",
+      "scenario": "normal"
+    },
+    "C-15-CTL-10": {
+      "pageId": "C-15",
+      "scenario": "normal"
+    },
+    "C-15-CTL-13": {
+      "pageId": "C-15",
+      "scenario": "normal"
+    },
+    "C-15-CTL-14": {
+      "pageId": "C-15",
+      "scenario": "normal"
+    },
+    "C-15-CTL-15": {
+      "pageId": "C-15",
+      "scenario": "normal"
+    },
+    "C-15-CTL-16": {
+      "pageId": "C-15",
+      "scenario": "normal"
+    },
+    "C-15-CTL-12": {
+      "pageId": "C-15",
+      "scenario": "normal"
+    },
+    "C-16-01-CTL-01": {
+      "pageId": "C-16-01",
+      "scenario": "normal"
+    },
+    "C-16-01-CTL-02": {
+      "pageId": "C-16-01",
+      "scenario": "normal"
+    },
+    "C-16-01-CTL-03": {
+      "pageId": "C-16-01",
+      "scenario": "normal"
+    },
+    "C-16-01-CTL-04": {
+      "pageId": "C-16-01",
+      "scenario": "normal"
+    },
+    "C-16-01-CTL-06": {
+      "pageId": "C-16-01",
+      "scenario": "normal"
+    },
+    "C-16-01-CTL-07": {
+      "pageId": "C-16-01",
+      "scenario": "normal"
+    },
+    "C-16-01-CTL-10": {
+      "pageId": "C-16-01",
+      "scenario": "filter-empty"
+    },
+    "C-16-01-CTL-09": {
+      "pageId": "C-16-01",
+      "scenario": "load-failed"
+    },
+    "C-16-01-CTL-05": {
+      "pageId": "C-16-01",
+      "scenario": "multi-merchant-partial"
+    },
+    "C-16-01-CTL-08": {
+      "pageId": "C-16-01",
+      "scenario": "refund-after-sale"
+    },
+    "C-16-02-CTL-01": {
+      "pageId": "C-16-02",
+      "scenario": "await-first-payment"
+    },
+    "C-16-02-CTL-02": {
+      "pageId": "C-16-02",
+      "scenario": "await-first-payment"
+    },
+    "C-16-02-CTL-03": {
+      "pageId": "C-16-02",
+      "scenario": "await-first-payment"
+    },
+    "C-16-02-CTL-06": {
+      "pageId": "C-16-02",
+      "scenario": "await-first-payment"
+    },
+    "C-16-02-CTL-07": {
+      "pageId": "C-16-02",
+      "scenario": "await-first-payment"
+    },
+    "C-16-02-CTL-08": {
+      "pageId": "C-16-02",
+      "scenario": "await-first-payment"
+    },
+    "C-16-02-CTL-09": {
+      "pageId": "C-16-02",
+      "scenario": "await-first-payment"
+    },
+    "C-16-02-CTL-04": {
+      "pageId": "C-16-02",
+      "scenario": "await-first-payment"
+    },
+    "C-16-02-CTL-05": {
+      "pageId": "C-16-02",
+      "scenario": "await-first-payment"
+    },
+    "C-16-02-CTL-16": {
+      "pageId": "C-16-02",
+      "scenario": "await-first-payment"
+    },
+    "C-16-02-CTL-10": {
+      "pageId": "C-16-02",
+      "scenario": "await-first-payment"
+    },
+    "C-16-02-CTL-11": {
+      "pageId": "C-16-02",
+      "scenario": "await-first-payment"
+    },
+    "C-16-02-CTL-13": {
+      "pageId": "C-16-02",
+      "scenario": "partial-shipped"
+    },
+    "C-16-02-CTL-12": {
+      "pageId": "C-16-02",
+      "scenario": "partial-shipped"
+    },
+    "C-16-02-CTL-14": {
+      "pageId": "C-16-02",
+      "scenario": "await-install"
+    },
+    "C-16-02-CTL-15": {
+      "pageId": "C-16-02",
+      "scenario": "await-acceptance"
+    },
+    "C-16-03-CTL-01": {
+      "pageId": "C-16-03",
+      "scenario": "normal"
+    },
+    "C-16-03-CTL-02": {
+      "pageId": "C-16-03",
+      "scenario": "normal"
+    },
+    "C-16-03-CTL-03": {
+      "pageId": "C-16-03",
+      "scenario": "normal"
+    },
+    "C-16-03-CTL-04": {
+      "pageId": "C-16-03",
+      "scenario": "normal"
+    },
+    "C-16-03-CTL-05": {
+      "pageId": "C-16-03",
+      "scenario": "normal"
+    },
+    "C-16-03-CTL-06": {
+      "pageId": "C-16-03",
+      "scenario": "normal"
+    },
+    "C-16-03-CTL-07": {
+      "pageId": "C-16-03",
+      "scenario": "normal"
+    },
+    "C-16-03-CTL-08": {
+      "pageId": "C-16-03",
+      "scenario": "normal"
+    },
+    "C-16-03-CTL-09": {
+      "pageId": "C-16-03",
+      "scenario": "normal"
+    },
+    "C-16-03-CTL-10": {
+      "pageId": "C-16-03",
+      "scenario": "load-failed"
+    },
+    "C-16-04-CTL-01": {
+      "pageId": "C-16-04",
+      "scenario": "normal"
+    },
+    "C-16-04-CTL-02": {
+      "pageId": "C-16-04",
+      "scenario": "normal"
+    },
+    "C-16-04-CTL-03": {
+      "pageId": "C-16-04",
+      "scenario": "normal"
+    },
+    "C-16-04-CTL-04": {
+      "pageId": "C-16-04",
+      "scenario": "normal"
+    },
+    "C-16-04-CTL-05": {
+      "pageId": "C-16-04",
+      "scenario": "normal"
+    },
+    "C-16-04-CTL-06": {
+      "pageId": "C-16-04",
+      "scenario": "normal"
+    },
+    "C-16-04-CTL-07": {
+      "pageId": "C-16-04",
+      "scenario": "normal"
+    },
+    "C-16-04-CTL-08": {
+      "pageId": "C-16-04",
+      "scenario": "normal"
+    },
+    "C-16-04-CTL-09": {
+      "pageId": "C-16-04",
+      "scenario": "normal"
+    },
+    "C-16-04-CTL-10": {
+      "pageId": "C-16-04",
+      "scenario": "normal"
+    },
+    "C-16-04-CTL-11": {
+      "pageId": "C-16-04",
+      "scenario": "normal"
+    },
+    "C-16-04-CTL-12": {
+      "pageId": "C-16-04",
+      "scenario": "normal"
+    },
+    "C-17-CTL-01": {
+      "pageId": "C-17",
+      "scenario": "normal"
+    },
+    "C-17-CTL-11": {
+      "pageId": "C-17",
+      "scenario": "normal"
+    },
+    "C-17-CTL-02": {
+      "pageId": "C-17",
+      "scenario": "normal"
+    },
+    "C-17-CTL-03": {
+      "pageId": "C-17",
+      "scenario": "normal"
+    },
+    "C-17-CTL-04": {
+      "pageId": "C-17",
+      "scenario": "normal"
+    },
+    "C-17-CTL-06": {
+      "pageId": "C-17",
+      "scenario": "normal"
+    },
+    "C-17-CTL-05": {
+      "pageId": "C-17",
+      "scenario": "normal"
+    },
+    "C-17-CTL-07": {
+      "pageId": "C-17",
+      "scenario": "normal"
+    },
+    "C-17-CTL-08": {
+      "pageId": "C-17",
+      "scenario": "normal"
+    },
+    "C-17-CTL-09": {
+      "pageId": "C-17",
+      "scenario": "normal"
+    },
+    "C-17-CTL-12": {
+      "pageId": "C-17",
+      "scenario": "nothing-due"
+    },
+    "C-17-CTL-10": {
+      "pageId": "C-17",
+      "scenario": "refund-processing"
+    },
+    "C-18-CTL-01": {
+      "pageId": "C-18",
+      "scenario": "normal"
+    },
+    "C-18-CTL-12": {
+      "pageId": "C-18",
+      "scenario": "normal"
+    },
+    "C-18-CTL-02": {
+      "pageId": "C-18",
+      "scenario": "normal"
+    },
+    "C-18-CTL-03": {
+      "pageId": "C-18",
+      "scenario": "normal"
+    },
+    "C-18-CTL-04": {
+      "pageId": "C-18",
+      "scenario": "normal"
+    },
+    "C-18-CTL-05": {
+      "pageId": "C-18",
+      "scenario": "normal"
+    },
+    "C-18-CTL-06": {
+      "pageId": "C-18",
+      "scenario": "normal"
+    },
+    "C-18-CTL-07": {
+      "pageId": "C-18",
+      "scenario": "normal"
+    },
+    "C-18-CTL-08": {
+      "pageId": "C-18",
+      "scenario": "normal"
+    },
+    "C-18-CTL-09": {
+      "pageId": "C-18",
+      "scenario": "normal"
+    },
+    "C-18-CTL-13": {
+      "pageId": "C-18",
+      "scenario": "reinspection"
+    },
+    "C-18-CTL-14": {
+      "pageId": "C-18",
+      "scenario": "dispute-paused"
+    },
+    "C-18-CTL-10": {
+      "pageId": "C-18",
+      "scenario": "completed-rated"
+    },
+    "C-18-CTL-11": {
+      "pageId": "C-18",
+      "scenario": "completed-rated"
+    },
+    "C-19-01-CTL-01": {
+      "pageId": "C-19-01",
+      "scenario": "normal"
+    },
+    "C-19-01-CTL-02": {
+      "pageId": "C-19-01",
+      "scenario": "normal"
+    },
+    "C-19-01-CTL-03": {
+      "pageId": "C-19-01",
+      "scenario": "normal"
+    },
+    "C-19-01-CTL-04": {
+      "pageId": "C-19-01",
+      "scenario": "normal"
+    },
+    "C-19-01-CTL-05": {
+      "pageId": "C-19-01",
+      "scenario": "normal"
+    },
+    "C-19-01-CTL-06": {
+      "pageId": "C-19-01",
+      "scenario": "normal"
+    },
+    "C-19-01-CTL-07": {
+      "pageId": "C-19-01",
+      "scenario": "normal"
+    },
+    "C-19-01-CTL-08": {
+      "pageId": "C-19-01",
+      "scenario": "normal"
+    },
+    "C-19-01-CTL-09": {
+      "pageId": "C-19-01",
+      "scenario": "normal"
+    },
+    "C-19-01-CTL-10": {
+      "pageId": "C-19-01",
+      "scenario": "normal"
+    },
+    "C-19-01-CTL-11": {
+      "pageId": "C-19-01",
+      "scenario": "normal"
+    },
+    "C-19-01-CTL-12": {
+      "pageId": "C-19-01",
+      "scenario": "normal"
+    },
+    "C-19-01-CTL-13": {
+      "pageId": "C-19-01",
+      "scenario": "normal"
+    },
+    "C-19-02-CTL-01": {
+      "pageId": "C-19-02",
+      "scenario": "normal"
+    },
+    "C-19-02-CTL-02": {
+      "pageId": "C-19-02",
+      "scenario": "normal"
+    },
+    "C-19-02-CTL-03": {
+      "pageId": "C-19-02",
+      "scenario": "normal"
+    },
+    "C-19-02-CTL-04": {
+      "pageId": "C-19-02",
+      "scenario": "normal"
+    },
+    "C-19-02-CTL-05": {
+      "pageId": "C-19-02",
+      "scenario": "normal"
+    },
+    "C-19-02-CTL-06": {
+      "pageId": "C-19-02",
+      "scenario": "normal"
+    },
+    "C-19-02-CTL-14": {
+      "pageId": "C-19-02",
+      "scenario": "normal"
+    },
+    "C-19-02-CTL-08": {
+      "pageId": "C-19-02",
+      "scenario": "responsible-pending"
+    },
+    "C-19-02-CTL-07": {
+      "pageId": "C-19-02",
+      "scenario": "evidence-needed"
+    },
+    "C-19-02-CTL-09": {
+      "pageId": "C-19-02",
+      "scenario": "remediation"
+    },
+    "C-19-02-CTL-10": {
+      "pageId": "C-19-02",
+      "scenario": "remediation"
+    },
+    "C-19-02-CTL-11": {
+      "pageId": "C-19-02",
+      "scenario": "reinspection"
+    },
+    "C-19-02-CTL-13": {
+      "pageId": "C-19-02",
+      "scenario": "dispute-escalated"
+    },
+    "C-19-02-CTL-12": {
+      "pageId": "C-19-02",
+      "scenario": "dispute-escalated"
+    },
+    "C-20-01-CTL-01": {
+      "pageId": "C-20-01",
+      "scenario": "normal"
+    },
+    "C-20-01-CTL-02": {
+      "pageId": "C-20-01",
+      "scenario": "normal"
+    },
+    "C-20-01-CTL-03": {
+      "pageId": "C-20-01",
+      "scenario": "normal"
+    },
+    "C-20-01-CTL-04": {
+      "pageId": "C-20-01",
+      "scenario": "normal"
+    },
+    "C-20-01-CTL-05": {
+      "pageId": "C-20-01",
+      "scenario": "normal"
+    },
+    "C-20-01-CTL-06": {
+      "pageId": "C-20-01",
+      "scenario": "normal"
+    },
+    "C-20-01-CTL-07": {
+      "pageId": "C-20-01",
+      "scenario": "normal"
+    },
+    "C-20-01-CTL-08": {
+      "pageId": "C-20-01",
+      "scenario": "normal"
+    },
+    "C-20-01-CTL-09": {
+      "pageId": "C-20-01",
+      "scenario": "clawback-limited"
+    },
+    "C-20-01-CTL-10": {
+      "pageId": "C-20-01",
+      "scenario": "clawback-limited"
+    },
+    "C-20-02-CTL-01": {
+      "pageId": "C-20-02",
+      "scenario": "normal"
+    },
+    "C-20-02-CTL-02": {
+      "pageId": "C-20-02",
+      "scenario": "normal"
+    },
+    "C-20-02-CTL-03": {
+      "pageId": "C-20-02",
+      "scenario": "normal"
+    },
+    "C-20-02-CTL-04": {
+      "pageId": "C-20-02",
+      "scenario": "normal"
+    },
+    "C-20-02-CTL-05": {
+      "pageId": "C-20-02",
+      "scenario": "normal"
+    },
+    "C-20-02-CTL-06": {
+      "pageId": "C-20-02",
+      "scenario": "normal"
+    },
+    "C-20-02-CTL-08": {
+      "pageId": "C-20-02",
+      "scenario": "normal"
+    },
+    "C-20-02-CTL-07": {
+      "pageId": "C-20-02",
+      "scenario": "normal"
+    },
+    "C-20-02-CTL-09": {
+      "pageId": "C-20-02",
+      "scenario": "normal"
+    },
+    "C-20-02-CTL-11": {
+      "pageId": "C-20-02",
+      "scenario": "generation-failed"
+    },
+    "C-20-02-CTL-10": {
+      "pageId": "C-20-02",
+      "scenario": "compliance-updated"
+    },
+    "C-20-03-CTL-01": {
+      "pageId": "C-20-03",
+      "scenario": "normal"
+    },
+    "C-20-03-CTL-04": {
+      "pageId": "C-20-03",
+      "scenario": "normal"
+    },
+    "C-20-03-CTL-02": {
+      "pageId": "C-20-03",
+      "scenario": "normal"
+    },
+    "C-20-03-CTL-03": {
+      "pageId": "C-20-03",
+      "scenario": "normal"
+    },
+    "C-20-03-CTL-05": {
+      "pageId": "C-20-03",
+      "scenario": "normal"
+    },
+    "C-20-03-CTL-06": {
+      "pageId": "C-20-03",
+      "scenario": "normal"
+    },
+    "C-20-03-CTL-07": {
+      "pageId": "C-20-03",
+      "scenario": "normal"
+    },
+    "C-20-03-CTL-08": {
+      "pageId": "C-20-03",
+      "scenario": "normal"
+    },
+    "C-20-03-CTL-10": {
+      "pageId": "C-20-03",
+      "scenario": "normal"
+    },
+    "C-20-03-CTL-09": {
+      "pageId": "C-20-03",
+      "scenario": "empty-team"
+    },
+    "C-20-04-CTL-01": {
+      "pageId": "C-20-04",
+      "scenario": "normal"
+    },
+    "C-20-04-CTL-02": {
+      "pageId": "C-20-04",
+      "scenario": "normal"
+    },
+    "C-20-04-CTL-03": {
+      "pageId": "C-20-04",
+      "scenario": "normal"
+    },
+    "C-20-04-CTL-04": {
+      "pageId": "C-20-04",
+      "scenario": "normal"
+    },
+    "C-20-04-CTL-05": {
+      "pageId": "C-20-04",
+      "scenario": "normal"
+    },
+    "C-20-04-CTL-06": {
+      "pageId": "C-20-04",
+      "scenario": "normal"
+    },
+    "C-20-04-CTL-07": {
+      "pageId": "C-20-04",
+      "scenario": "normal"
+    },
+    "C-20-04-CTL-08": {
+      "pageId": "C-20-04",
+      "scenario": "normal"
+    },
+    "C-20-04-CTL-10": {
+      "pageId": "C-20-04",
+      "scenario": "normal"
+    },
+    "C-20-04-CTL-12": {
+      "pageId": "C-20-04",
+      "scenario": "settleable"
+    },
+    "C-20-04-CTL-09": {
+      "pageId": "C-20-04",
+      "scenario": "refund-deduction"
+    },
+    "C-20-04-CTL-11": {
+      "pageId": "C-20-04",
+      "scenario": "load-failed"
+    },
+    "C-20-05-CTL-01": {
+      "pageId": "C-20-05",
+      "scenario": "normal"
+    },
+    "C-20-05-CTL-02": {
+      "pageId": "C-20-05",
+      "scenario": "normal"
+    },
+    "C-20-05-CTL-03": {
+      "pageId": "C-20-05",
+      "scenario": "normal"
+    },
+    "C-20-05-CTL-04": {
+      "pageId": "C-20-05",
+      "scenario": "normal"
+    },
+    "C-20-05-CTL-05": {
+      "pageId": "C-20-05",
+      "scenario": "normal"
+    },
+    "C-20-05-CTL-06": {
+      "pageId": "C-20-05",
+      "scenario": "normal"
+    },
+    "C-20-05-CTL-07": {
+      "pageId": "C-20-05",
+      "scenario": "normal"
+    },
+    "C-20-05-CTL-08": {
+      "pageId": "C-20-05",
+      "scenario": "normal"
+    },
+    "C-20-05-CTL-13": {
+      "pageId": "C-20-05",
+      "scenario": "normal"
+    },
+    "C-20-05-CTL-09": {
+      "pageId": "C-20-05",
+      "scenario": "normal"
+    },
+    "C-20-05-CTL-14": {
+      "pageId": "C-20-05",
+      "scenario": "normal"
+    },
+    "C-20-05-CTL-10": {
+      "pageId": "C-20-05",
+      "scenario": "arrival-failed"
+    },
+    "C-20-05-CTL-11": {
+      "pageId": "C-20-05",
+      "scenario": "account-abnormal"
+    },
+    "C-20-05-CTL-12": {
+      "pageId": "C-20-05",
+      "scenario": "clawback-shortfall"
+    },
+    "C-21-01-CTL-01": {
+      "pageId": "C-21-01",
+      "scenario": "normal"
+    },
+    "C-21-01-CTL-02": {
+      "pageId": "C-21-01",
+      "scenario": "normal"
+    },
+    "C-21-01-CTL-03": {
+      "pageId": "C-21-01",
+      "scenario": "normal"
+    },
+    "C-21-01-CTL-04": {
+      "pageId": "C-21-01",
+      "scenario": "normal"
+    },
+    "C-21-01-CTL-05": {
+      "pageId": "C-21-01",
+      "scenario": "normal"
+    },
+    "C-21-01-CTL-06": {
+      "pageId": "C-21-01",
+      "scenario": "normal"
+    },
+    "C-21-01-CTL-07": {
+      "pageId": "C-21-01",
+      "scenario": "normal"
+    },
+    "C-21-01-CTL-08": {
+      "pageId": "C-21-01",
+      "scenario": "normal"
+    },
+    "C-21-01-CTL-09": {
+      "pageId": "C-21-01",
+      "scenario": "normal"
+    },
+    "C-21-01-CTL-10": {
+      "pageId": "C-21-01",
+      "scenario": "normal"
+    },
+    "C-21-01-CTL-11": {
+      "pageId": "C-21-01",
+      "scenario": "avatar-failed"
+    },
+    "C-21-01-CTL-12": {
+      "pageId": "C-21-01",
+      "scenario": "save-failed"
+    },
+    "C-21-02-CTL-01": {
+      "pageId": "C-21-02",
+      "scenario": "normal"
+    },
+    "C-21-02-CTL-13": {
+      "pageId": "C-21-02",
+      "scenario": "normal"
+    },
+    "C-21-02-CTL-02": {
+      "pageId": "C-21-02",
+      "scenario": "normal"
+    },
+    "C-21-02-CTL-03": {
+      "pageId": "C-21-02",
+      "scenario": "normal"
+    },
+    "C-21-02-CTL-04": {
+      "pageId": "C-21-02",
+      "scenario": "normal"
+    },
+    "C-21-02-CTL-06": {
+      "pageId": "C-21-02",
+      "scenario": "normal"
+    },
+    "C-21-02-CTL-11": {
+      "pageId": "C-21-02",
+      "scenario": "normal"
+    },
+    "C-21-02-CTL-07": {
+      "pageId": "C-21-02",
+      "scenario": "normal"
+    },
+    "C-21-02-CTL-08": {
+      "pageId": "C-21-02",
+      "scenario": "normal"
+    },
+    "C-21-02-CTL-09": {
+      "pageId": "C-21-02",
+      "scenario": "normal"
+    },
+    "C-21-02-CTL-10": {
+      "pageId": "C-21-02",
+      "scenario": "normal"
+    },
+    "C-21-02-CTL-05": {
+      "pageId": "C-21-02",
+      "scenario": "empty"
+    },
+    "C-21-02-CTL-12": {
+      "pageId": "C-21-02",
+      "scenario": "default-confirm"
+    },
+    "C-21-03-CTL-01": {
+      "pageId": "C-21-03",
+      "scenario": "normal"
+    },
+    "C-21-03-CTL-02": {
+      "pageId": "C-21-03",
+      "scenario": "normal"
+    },
+    "C-21-03-CTL-04": {
+      "pageId": "C-21-03",
+      "scenario": "normal"
+    },
+    "C-21-03-CTL-05": {
+      "pageId": "C-21-03",
+      "scenario": "normal"
+    },
+    "C-21-03-CTL-06": {
+      "pageId": "C-21-03",
+      "scenario": "normal"
+    },
+    "C-21-03-CTL-11": {
+      "pageId": "C-21-03",
+      "scenario": "normal"
+    },
+    "C-21-03-CTL-07": {
+      "pageId": "C-21-03",
+      "scenario": "normal"
+    },
+    "C-21-03-CTL-08": {
+      "pageId": "C-21-03",
+      "scenario": "normal"
+    },
+    "C-21-03-CTL-09": {
+      "pageId": "C-21-03",
+      "scenario": "normal"
+    },
+    "C-21-03-CTL-10": {
+      "pageId": "C-21-03",
+      "scenario": "normal"
+    },
+    "C-21-03-CTL-12": {
+      "pageId": "C-21-03",
+      "scenario": "normal"
+    },
+    "C-21-03-CTL-03": {
+      "pageId": "C-21-03",
+      "scenario": "new-empty"
+    },
+    "C-21-03-CTL-13": {
+      "pageId": "C-21-03",
+      "scenario": "address-change"
+    },
+    "C-21-04-CTL-01": {
+      "pageId": "C-21-04",
+      "scenario": "normal"
+    },
+    "C-21-04-CTL-02": {
+      "pageId": "C-21-04",
+      "scenario": "normal"
+    },
+    "C-21-04-CTL-03": {
+      "pageId": "C-21-04",
+      "scenario": "normal"
+    },
+    "C-21-04-CTL-04": {
+      "pageId": "C-21-04",
+      "scenario": "normal"
+    },
+    "C-21-04-CTL-06": {
+      "pageId": "C-21-04",
+      "scenario": "normal"
+    },
+    "C-21-04-CTL-08": {
+      "pageId": "C-21-04",
+      "scenario": "normal"
+    },
+    "C-21-04-CTL-09": {
+      "pageId": "C-21-04",
+      "scenario": "normal"
+    },
+    "C-21-04-CTL-10": {
+      "pageId": "C-21-04",
+      "scenario": "normal"
+    },
+    "C-21-04-CTL-11": {
+      "pageId": "C-21-04",
+      "scenario": "normal"
+    },
+    "C-21-04-CTL-12": {
+      "pageId": "C-21-04",
+      "scenario": "normal"
+    },
+    "C-21-04-CTL-13": {
+      "pageId": "C-21-04",
+      "scenario": "normal"
+    },
+    "C-21-04-CTL-05": {
+      "pageId": "C-21-04",
+      "scenario": "security-risk"
+    },
+    "C-21-04-CTL-07": {
+      "pageId": "C-21-04",
+      "scenario": "permissions-off"
+    },
+    "C-21-04-CTL-14": {
+      "pageId": "C-21-04",
+      "scenario": "closure-blocked"
+    }
+  },
+  "missing": []
+}

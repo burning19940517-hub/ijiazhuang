@@ -156,6 +156,21 @@ function myPage(scenarioId) {
     block.items.forEach(([glyph,title,meta,id,tone]) => { const row=material("article","ui6-function-row",id); append(row,icon(glyph,tone),el("div","",null),el("span","ui6-chev","›")); append(row.children[1],el("strong","",title),el("small","",meta)); section.append(row); });
     groups.append(section);
   });
+  const assetRoutes = el("div", "ui6-function-block ui6-iafix-routes");
+  assetRoutes.append(el("h2", "", "资料与资产设置"));
+  [
+    ["人", "个人资料", "头像、昵称与签名", "C-15-CTL-13", "clay"],
+    ["址", "地址管理", "收货与服务地址", "C-15-CTL-14", "blue"],
+    ["房", "房屋档案", "户型与测量历史", "C-15-CTL-15", "sage"],
+    ["安", "账户与安全", "授权、设备与注销", "C-15-CTL-16", "gold"]
+  ].forEach(([glyph, title, meta, id, tone]) => {
+    const row = material("article", "ui6-function-row", id);
+    const copy = el("div");
+    append(copy, el("strong", "", title), el("small", "", meta));
+    append(row, icon(glyph, tone), copy, el("span", "ui6-chev", "›"));
+    assetRoutes.append(row);
+  });
+  groups.append(assetRoutes);
   scroll.append(groups);
   page.append(bottomNav());
   return page;

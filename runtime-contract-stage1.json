@@ -1,0 +1,610 @@
+{
+  "schemaVersion": "1.0",
+  "stage": "interaction-stage-1-kernel-and-golden-slices",
+  "baseUrl": "http://127.0.0.1:4173",
+  "resetPath": "/#/page/C-01?seed=stage1&reset=1",
+  "tests": [
+    {
+      "id": "S1-RESET",
+      "flowId": "KERNEL",
+      "startPath": "/#/page/C-01?seed=stage1",
+      "scenario": "normal",
+      "controlId": "RUNTIME-RESET",
+      "action": "click",
+      "expect": { "pageId": "C-01", "stateId": "normal", "visibleText": "Stage 1 数据已重置", "entityMutationText": "SEED-STAGE1-001" },
+      "forbid": { "genericSuccessToastOnly": true }
+    },
+    {
+      "id": "GS01-DISCOVERY-SEARCH",
+      "flowId": "GS-01",
+      "startPath": "/#/page/C-01?seed=stage1",
+      "scenario": "normal",
+      "controlId": "C-01-CTL-02",
+      "action": "click",
+      "expect": { "urlContains": "/page/C-02", "pageId": "C-02", "stateId": "normal", "visibleText": "原木厨房" },
+      "forbid": { "genericSuccessToastOnly": true }
+    },
+    {
+      "id": "GS01-RESULT-DETAIL",
+      "flowId": "GS-01",
+      "startPath": "/#/page/C-02?seed=stage1",
+      "scenario": "normal",
+      "controlId": "C-02-CTL-07",
+      "action": "click",
+      "expect": { "urlContains": "/page/C-04", "pageId": "C-04", "visibleText": "L型模块化厨房" },
+      "forbid": { "genericSuccessToastOnly": true }
+    },
+    {
+      "id": "GS01-FAVORITE-MUTATION",
+      "flowId": "GS-01",
+      "startPath": "/#/page/C-04?seed=stage1",
+      "scenario": "normal",
+      "controlId": "C-04-CTL-02",
+      "action": "click",
+      "expect": { "pageId": "C-04", "stateId": "favorite-saved", "visibleText": "已收藏到商品", "entityMutationText": "SKU-KT-L-NA-20" },
+      "forbid": { "genericSuccessToastOnly": true }
+    },
+    {
+      "id": "GS01-QUANTITY-VALIDATION",
+      "flowId": "GS-01",
+      "startPath": "/#/page/C-04?seed=stage1",
+      "scenario": "normal",
+      "controlId": "S1-C04-QTY",
+      "action": "fill",
+      "value": "0",
+      "expect": { "pageId": "C-04", "visibleText": "数量必须为 1–9" },
+      "forbid": { "genericSuccessToastOnly": true }
+    },
+    {
+      "id": "GS01-QUANTITY-RECOVERY",
+      "flowId": "GS-01",
+      "startPath": "/#/page/C-04?seed=stage1",
+      "scenario": "normal",
+      "controlId": "S1-C04-QTY",
+      "action": "fill",
+      "value": "1",
+      "expect": { "pageId": "C-04", "value": "1", "visibleText": "购买数量已更新" },
+      "forbid": { "genericSuccessToastOnly": true }
+    },
+    {
+      "id": "GS01-CREATE-SELECTION",
+      "flowId": "GS-01",
+      "startPath": "/#/page/C-04?seed=stage1",
+      "scenario": "normal",
+      "controlId": "C-04-CTL-09",
+      "action": "click",
+      "expect": { "urlContains": "/page/C-06", "pageId": "C-06", "stateId": "selection-created", "visibleText": "当前已选 1 项", "entityMutationText": "SI-0001" },
+      "forbid": { "genericSuccessToastOnly": true }
+    },
+    {
+      "id": "GS01-SAME-SKU-NEW-TASK",
+      "flowId": "GS-01",
+      "startPath": "/#/page/C-06?seed=stage1",
+      "scenario": "normal",
+      "controlId": "C-06-CTL-06",
+      "action": "click",
+      "expect": { "pageId": "C-06", "stateId": "same-sku-created", "visibleText": "同 SKU 新选品项", "entityMutationText": "SI-0002 / MT-SELF-0002" },
+      "forbid": { "genericSuccessToastOnly": true }
+    },
+    {
+      "id": "GS01-SELECT-FIRST-ITEM",
+      "flowId": "GS-01",
+      "startPath": "/#/page/C-06?seed=stage1",
+      "scenario": "normal",
+      "controlId": "S1-C06-SELECT-SI-0001",
+      "action": "click",
+      "expect": { "pageId": "C-06", "stateId": "item-selected", "visibleText": "当前任务 MT-SELF-0001" },
+      "forbid": { "genericSuccessToastOnly": true }
+    },
+    {
+      "id": "GS01-ENTER-SELF-MEASURE",
+      "flowId": "GS-01",
+      "startPath": "/#/page/C-06?seed=stage1",
+      "scenario": "normal",
+      "controlId": "C-06-CTL-08",
+      "action": "click",
+      "expect": { "urlContains": "/page/C-07-03", "pageId": "C-07-03", "stateId": "draft", "visibleText": "MT-SELF-0001" },
+      "forbid": { "genericSuccessToastOnly": true }
+    },
+    {
+      "id": "GS01-ROOM-NAME-DRAFT",
+      "flowId": "GS-01",
+      "startPath": "/#/page/C-07-03?seed=stage1",
+      "scenario": "draft",
+      "controlId": "S1-C07-ROOM-NAME",
+      "action": "fill",
+      "value": "主卧",
+      "expect": { "pageId": "C-07-03", "value": "主卧", "entityMutationText": "草稿已保存" },
+      "forbid": { "genericSuccessToastOnly": true }
+    },
+    {
+      "id": "GS01-ADD-ROOM",
+      "flowId": "GS-01",
+      "startPath": "/#/page/C-07-03?seed=stage1",
+      "scenario": "draft",
+      "controlId": "C-07-03-CTL-04",
+      "action": "click",
+      "expect": { "pageId": "C-07-03", "stateId": "room-added", "visibleText": "主卧 · 0 堵墙", "entityMutationText": "ROOM-0001" },
+      "forbid": { "genericSuccessToastOnly": true }
+    },
+    {
+      "id": "GS01-INVALID-WALL",
+      "flowId": "GS-01",
+      "startPath": "/#/page/C-07-03?seed=stage1",
+      "scenario": "draft",
+      "controlId": "S1-C07-WALL-LENGTH",
+      "action": "fill",
+      "value": "-1",
+      "expect": { "pageId": "C-07-03", "visibleText": "长度必须大于 0 且不超过 30 米" },
+      "forbid": { "genericSuccessToastOnly": true }
+    },
+    {
+      "id": "GS01-WALL-LENGTH-RECOVERY",
+      "flowId": "GS-01",
+      "startPath": "/#/page/C-07-03?seed=stage1",
+      "scenario": "draft",
+      "controlId": "S1-C07-WALL-LENGTH",
+      "action": "fill",
+      "value": "4.2",
+      "expect": { "pageId": "C-07-03", "value": "4.2", "hiddenText": "长度必须大于 0 且不超过 30 米" },
+      "forbid": { "genericSuccessToastOnly": true }
+    },
+    {
+      "id": "GS01-WALL-HEIGHT",
+      "flowId": "GS-01",
+      "startPath": "/#/page/C-07-03?seed=stage1",
+      "scenario": "draft",
+      "controlId": "S1-C07-WALL-HEIGHT",
+      "action": "fill",
+      "value": "2.8",
+      "expect": { "pageId": "C-07-03", "value": "2.8" },
+      "forbid": { "genericSuccessToastOnly": true }
+    },
+    {
+      "id": "GS01-ADD-WALL",
+      "flowId": "GS-01",
+      "startPath": "/#/page/C-07-03?seed=stage1",
+      "scenario": "draft",
+      "controlId": "C-07-03-CTL-05",
+      "action": "click",
+      "expect": { "pageId": "C-07-03", "stateId": "wall-added", "visibleText": "WALL-0001 · 4.20m × 2.80m", "entityMutationText": "净面积 11.76㎡" },
+      "forbid": { "genericSuccessToastOnly": true }
+    },
+    {
+      "id": "GS01-ADD-OPENING",
+      "flowId": "GS-01",
+      "startPath": "/#/page/C-07-03?seed=stage1",
+      "scenario": "draft",
+      "controlId": "C-07-03-CTL-07",
+      "action": "click",
+      "expect": { "dialogText": "添加门窗/洞口扣减", "visibleText": "门洞 1.80㎡" },
+      "forbid": { "genericSuccessToastOnly": true }
+    },
+    {
+      "id": "GS01-SAVE-DRAFT",
+      "flowId": "GS-01",
+      "startPath": "/#/page/C-07-03?seed=stage1",
+      "scenario": "draft",
+      "controlId": "C-07-03-CTL-08",
+      "action": "click",
+      "expect": { "pageId": "C-07-03", "stateId": "draft-saved", "visibleText": "草稿已持久化", "entityMutationText": "MT-SELF-0001" },
+      "forbid": { "genericSuccessToastOnly": true }
+    },
+    {
+      "id": "GS01-UPLOAD-PHOTO",
+      "flowId": "GS-01",
+      "startPath": "/#/page/C-07-04?seed=stage1",
+      "scenario": "complete",
+      "controlId": "C-07-04-CTL-04",
+      "action": "click",
+      "expect": { "pageId": "C-07-04", "stateId": "evidence-added", "visibleText": "WALL-0001 尺读照片", "entityMutationText": "EVID-0001" },
+      "forbid": { "genericSuccessToastOnly": true }
+    },
+    {
+      "id": "GS01-CONFIRM-RESPONSIBILITY",
+      "flowId": "GS-01",
+      "startPath": "/#/page/C-07-05?seed=stage1",
+      "scenario": "ready",
+      "controlId": "C-07-05-CTL-06",
+      "action": "click",
+      "expect": { "pageId": "C-07-05", "stateId": "responsibility-confirmed", "visibleText": "用户自测责任已确认", "entityMutationText": "MT-SELF-0001" },
+      "forbid": { "genericSuccessToastOnly": true }
+    },
+    {
+      "id": "GS01-SNAPSHOT",
+      "flowId": "GS-01",
+      "startPath": "/#/page/C-07-05?seed=stage1",
+      "scenario": "ready",
+      "controlId": "C-07-05-CTL-07",
+      "action": "click",
+      "expect": { "urlContains": "/page/C-09-01", "pageId": "C-09-01", "stateId": "snapshot-ready", "visibleText": "MS-SELF-0001", "entityMutationText": "用户自测责任已冻结" },
+      "forbid": { "genericSuccessToastOnly": true }
+    },
+
+    {
+      "id": "GS02-APPOINTMENT-BLANK",
+      "flowId": "GS-02",
+      "startPath": "/#/page/C-08-01?seed=stage1",
+      "scenario": "available",
+      "controlId": "C-08-01-CTL-08",
+      "action": "click",
+      "expect": { "pageId": "C-08-01", "stateId": "validation-error", "visibleText": "请选择服务地址和预约时段" },
+      "forbid": { "genericSuccessToastOnly": true }
+    },
+    {
+      "id": "GS02-ADDRESS",
+      "flowId": "GS-02",
+      "startPath": "/#/page/C-08-01?seed=stage1",
+      "scenario": "available",
+      "controlId": "S1-C08-ADDRESS",
+      "action": "fill",
+      "value": "成都市锦江区锦官驿街道锦东路88号",
+      "expect": { "pageId": "C-08-01", "value": "成都市锦江区锦官驿街道锦东路88号" },
+      "forbid": { "genericSuccessToastOnly": true }
+    },
+    {
+      "id": "GS02-SLOT",
+      "flowId": "GS-02",
+      "startPath": "/#/page/C-08-01?seed=stage1",
+      "scenario": "available",
+      "controlId": "S1-C08-SLOT",
+      "action": "select",
+      "value": "2026-08-04 09:00-11:00",
+      "expect": { "pageId": "C-08-01", "value": "2026-08-04 09:00-11:00" },
+      "forbid": { "genericSuccessToastOnly": true }
+    },
+    {
+      "id": "GS02-CREATE-MEASUREMENT-ORDER",
+      "flowId": "GS-02",
+      "startPath": "/#/page/C-08-01?seed=stage1",
+      "scenario": "available",
+      "controlId": "C-08-01-CTL-08",
+      "action": "click",
+      "expect": { "urlContains": "/page/A-05-10", "pageId": "A-05-10", "stateId": "dispatch-pending", "visibleText": "MO-9901 · ¥99.00 已支付", "entityMutationText": "MT-PLATFORM-0001" },
+      "forbid": { "genericSuccessToastOnly": true }
+    },
+    {
+      "id": "GS02-OPEN-DISPATCH",
+      "flowId": "GS-02",
+      "startPath": "/#/page/A-05-10?seed=stage1",
+      "scenario": "normal",
+      "controlId": "A-05-10-CTL-12",
+      "action": "click",
+      "expect": { "urlContains": "/page/A-07-02", "pageId": "A-07-02", "visibleText": "MT-PLATFORM-0001" },
+      "forbid": { "genericSuccessToastOnly": true }
+    },
+    {
+      "id": "GS02-ASSIGN-WORKER",
+      "flowId": "GS-02",
+      "startPath": "/#/page/A-07-02?seed=stage1",
+      "scenario": "normal",
+      "controlId": "A-07-02-CTL-28",
+      "action": "click",
+      "expect": { "urlContains": "/page/T-15-01", "pageId": "T-15-01", "stateId": "assigned", "visibleText": "王师傅 · 量房任务已派发", "entityMutationText": "DT-MEASURE-0001" },
+      "forbid": { "genericSuccessToastOnly": true }
+    },
+    {
+      "id": "GS02-WORKER-START",
+      "flowId": "GS-02",
+      "startPath": "/#/page/T-15-01?seed=stage1",
+      "scenario": "assigned",
+      "controlId": "T-15-01-CTL-10",
+      "action": "click",
+      "expect": { "urlContains": "/page/T-15-02", "pageId": "T-15-02", "stateId": "draft", "visibleText": "MT-PLATFORM-0001 · revision 1" },
+      "forbid": { "genericSuccessToastOnly": true }
+    },
+    {
+      "id": "GS02-WORKER-SUBMIT",
+      "flowId": "GS-02",
+      "startPath": "/#/page/T-15-02?seed=stage1&scenario=multi-room",
+      "scenario": "multi-room",
+      "controlId": "T-15-02-CTL-14",
+      "action": "click",
+      "expect": { "urlContains": "/page/A-05-11", "pageId": "A-05-11", "stateId": "reviewing", "visibleText": "MR-PLATFORM-0001 · revision 1", "entityMutationText": "待平台审核" },
+      "forbid": { "genericSuccessToastOnly": true }
+    },
+    {
+      "id": "GS02-REPORT-RETURN",
+      "flowId": "GS-02",
+      "startPath": "/#/page/A-05-11?seed=stage1",
+      "scenario": "normal",
+      "controlId": "S1-A0511-RETURN",
+      "action": "click",
+      "expect": { "urlContains": "/page/T-15-02", "pageId": "T-15-02", "stateId": "returned", "visibleText": "revision 2", "entityMutationText": "同一 MeasurementTask 修订" },
+      "forbid": { "genericSuccessToastOnly": true }
+    },
+    {
+      "id": "GS02-REPORT-RESUBMIT",
+      "flowId": "GS-02",
+      "startPath": "/#/page/T-15-02?seed=stage1&scenario=returned",
+      "scenario": "returned",
+      "controlId": "T-15-02-CTL-14",
+      "action": "click",
+      "expect": { "urlContains": "/page/A-05-11", "pageId": "A-05-11", "stateId": "reviewing", "visibleText": "MR-PLATFORM-0001 · revision 2" },
+      "forbid": { "genericSuccessToastOnly": true }
+    },
+    {
+      "id": "GS02-REPORT-APPROVE",
+      "flowId": "GS-02",
+      "startPath": "/#/page/A-05-11?seed=stage1",
+      "scenario": "normal",
+      "controlId": "A-05-11-CTL-20",
+      "action": "click",
+      "expect": { "urlContains": "/page/C-08-03", "pageId": "C-08-03", "stateId": "published", "visibleText": "平台量房责任已冻结", "entityMutationText": "MR-PLATFORM-0001" },
+      "forbid": { "genericSuccessToastOnly": true }
+    },
+
+    {
+      "id": "GS03-SOLUTION-ACCEPT",
+      "flowId": "GS-03",
+      "startPath": "/#/page/C-09-01?seed=stage1",
+      "scenario": "ready",
+      "controlId": "C-09-01-CTL-09",
+      "action": "click",
+      "expect": { "urlContains": "/page/A-05-13", "pageId": "A-05-13", "stateId": "merchant-pending", "visibleText": "PROP-0001 已由用户确认" },
+      "forbid": { "genericSuccessToastOnly": true }
+    },
+    {
+      "id": "GS03-MERCHANT-CONFIRM",
+      "flowId": "GS-03",
+      "startPath": "/#/page/A-05-13?seed=stage1",
+      "scenario": "normal",
+      "controlId": "A-05-13-CTL-17",
+      "action": "click",
+      "expect": { "urlContains": "/page/C-09-02", "pageId": "C-09-02", "stateId": "merchant-confirmed", "visibleText": "QV-0002 · 商家已确认" },
+      "forbid": { "genericSuccessToastOnly": true }
+    },
+    {
+      "id": "GS03-QUOTE-TO-ORDER",
+      "flowId": "GS-03",
+      "startPath": "/#/page/C-09-02?seed=stage1",
+      "scenario": "confirmed",
+      "controlId": "C-09-02-CTL-09",
+      "action": "click",
+      "expect": { "urlContains": "/page/C-09-03", "pageId": "C-09-03", "stateId": "ready", "visibleText": "全部前置条件已满足" },
+      "forbid": { "genericSuccessToastOnly": true }
+    },
+    {
+      "id": "GS03-CREATE-ORDER",
+      "flowId": "GS-03",
+      "startPath": "/#/page/C-09-03?seed=stage1",
+      "scenario": "single-merchant-ready",
+      "controlId": "C-09-03-CTL-10",
+      "action": "click",
+      "expect": { "urlContains": "/page/C-10-01", "pageId": "C-10-01", "stateId": "deposit-due", "visibleText": "MO-20260802-001", "entityMutationText": "30% ¥19,140.00" },
+      "forbid": { "genericSuccessToastOnly": true }
+    },
+    {
+      "id": "GS03-OPEN-WECHAT-PAY",
+      "flowId": "GS-03",
+      "startPath": "/#/page/C-10-01?seed=stage1",
+      "scenario": "deposit-due",
+      "controlId": "C-10-01-CTL-09",
+      "action": "click",
+      "expect": { "dialogText": "微信支付确认", "visibleText": "应付 ¥19,140.00" },
+      "forbid": { "genericSuccessToastOnly": true }
+    },
+    {
+      "id": "GS03-PAY-FAIL",
+      "flowId": "GS-03",
+      "startPath": "/#/page/C-10-01?seed=stage1",
+      "scenario": "deposit-due",
+      "controlId": "S1-PAY-FAIL",
+      "action": "click",
+      "expect": { "urlContains": "/page/C-10-02", "pageId": "C-10-02", "stateId": "failed", "visibleText": "支付失败 · 资金未扣除" },
+      "forbid": { "genericSuccessToastOnly": true }
+    },
+    {
+      "id": "GS03-RETRY-PAY",
+      "flowId": "GS-03",
+      "startPath": "/#/page/C-10-02?seed=stage1",
+      "scenario": "failed",
+      "controlId": "C-10-02-CTL-05",
+      "action": "click",
+      "expect": { "urlContains": "/page/C-10-01", "pageId": "C-10-01", "stateId": "deposit-due", "visibleText": "重试不会生成重复支付单" },
+      "forbid": { "genericSuccessToastOnly": true }
+    },
+    {
+      "id": "GS03-PAY-SUCCESS",
+      "flowId": "GS-03",
+      "startPath": "/#/page/C-10-01?seed=stage1",
+      "scenario": "deposit-due",
+      "controlId": "S1-PAY-SUCCESS",
+      "action": "click",
+      "expect": { "urlContains": "/page/C-10-02", "pageId": "C-10-02", "stateId": "success", "visibleText": "首款已支付", "entityMutationText": "PAY-30-0001 · ¥19,140.00" },
+      "forbid": { "genericSuccessToastOnly": true }
+    },
+    {
+      "id": "GS03-PAY-DUPLICATE-BLOCK",
+      "flowId": "GS-03",
+      "startPath": "/#/page/C-10-02?seed=stage1",
+      "scenario": "success",
+      "controlId": "C-10-02-CTL-05",
+      "action": "click",
+      "expect": { "pageId": "C-10-02", "stateId": "duplicate-blocked", "visibleText": "该阶段款已支付，禁止重复扣款" },
+      "forbid": { "genericSuccessToastOnly": true }
+    },
+
+    {
+      "id": "GS04-MAP-TO-DEMAND",
+      "flowId": "GS-04",
+      "startPath": "/#/page/C-11-01?seed=stage1",
+      "scenario": "normal",
+      "controlId": "C-11-01-CTL-10",
+      "action": "click",
+      "expect": { "urlContains": "/page/C-11-02", "pageId": "C-11-02", "visibleText": "平台派单，不支持直接雇佣" , "hiddenText": "13800138000" },
+      "forbid": { "genericSuccessToastOnly": true }
+    },
+    {
+      "id": "GS04-DEMAND-BLANK",
+      "flowId": "GS-04",
+      "startPath": "/#/page/C-11-02?seed=stage1",
+      "scenario": "normal",
+      "controlId": "C-11-02-CTL-12",
+      "action": "click",
+      "expect": { "pageId": "C-11-02", "stateId": "validation-error", "visibleText": "请填写地址、问题描述和期望时间" },
+      "forbid": { "genericSuccessToastOnly": true }
+    },
+    {
+      "id": "GS04-DEMAND-FILL",
+      "flowId": "GS-04",
+      "startPath": "/#/page/C-11-02?seed=stage1",
+      "scenario": "normal",
+      "controlId": "S1-C1102-DESCRIPTION",
+      "action": "fill",
+      "value": "厨房吊柜安装，需要平台统一定价",
+      "expect": { "pageId": "C-11-02", "value": "厨房吊柜安装，需要平台统一定价" },
+      "forbid": { "genericSuccessToastOnly": true }
+    },
+    {
+      "id": "GS04-CREATE-DEMAND",
+      "flowId": "GS-04",
+      "startPath": "/#/page/C-11-02?seed=stage1&prefill=1",
+      "scenario": "normal",
+      "controlId": "C-11-02-CTL-12",
+      "action": "click",
+      "expect": { "urlContains": "/page/A-07-01", "pageId": "A-07-01", "stateId": "demand-created", "visibleText": "ID-0001 / DT-INSTALL-0001", "entityMutationText": "SR-0001" },
+      "forbid": { "genericSuccessToastOnly": true }
+    },
+    {
+      "id": "GS04-DISPATCH-DETAIL",
+      "flowId": "GS-04",
+      "startPath": "/#/page/A-07-01?seed=stage1",
+      "scenario": "normal",
+      "controlId": "A-07-01-CTL-23",
+      "action": "click",
+      "expect": { "urlContains": "/page/A-07-02", "pageId": "A-07-02", "visibleText": "候选已校验城市、1km、技能、档期和状态" },
+      "forbid": { "genericSuccessToastOnly": true }
+    },
+    {
+      "id": "GS04-ASSIGN-INSTALLER",
+      "flowId": "GS-04",
+      "startPath": "/#/page/A-07-02?seed=stage1&kind=installation",
+      "scenario": "normal",
+      "controlId": "A-07-02-CTL-28",
+      "action": "click",
+      "expect": { "urlContains": "/page/T-03", "pageId": "T-03", "stateId": "pending", "visibleText": "DT-INSTALL-0001" },
+      "forbid": { "genericSuccessToastOnly": true }
+    },
+    {
+      "id": "GS04-WORKER-ACCEPT",
+      "flowId": "GS-04",
+      "startPath": "/#/page/T-03?seed=stage1&kind=installation",
+      "scenario": "pending",
+      "controlId": "T-03-CTL-10",
+      "action": "click",
+      "expect": { "urlContains": "/page/T-05", "pageId": "T-05", "stateId": "accepted", "visibleText": "WO-0001 · 已接单", "entityMutationText": "平台安装费 ¥1,280.00" },
+      "forbid": { "genericSuccessToastOnly": true }
+    },
+    {
+      "id": "GS04-APPOINT",
+      "flowId": "GS-04",
+      "startPath": "/#/page/T-05?seed=stage1",
+      "scenario": "awaiting-appointment",
+      "controlId": "T-05-CTL-17",
+      "action": "click",
+      "expect": { "urlContains": "/page/T-06", "pageId": "T-06", "stateId": "arrival-ready", "visibleText": "预约 2026-08-06 14:00" },
+      "forbid": { "genericSuccessToastOnly": true }
+    },
+    {
+      "id": "GS04-CHECKIN",
+      "flowId": "GS-04",
+      "startPath": "/#/page/T-06?seed=stage1",
+      "scenario": "normal-checkin",
+      "controlId": "T-06-CTL-03",
+      "action": "click",
+      "expect": { "pageId": "T-06", "stateId": "arrived", "visibleText": "已到场 · 模糊定位核验通过", "entityMutationText": "WO-0001" },
+      "forbid": { "genericSuccessToastOnly": true }
+    },
+    {
+      "id": "GS04-START-WORK",
+      "flowId": "GS-04",
+      "startPath": "/#/page/T-06?seed=stage1",
+      "scenario": "normal-checkin",
+      "controlId": "T-06-CTL-10",
+      "action": "click",
+      "expect": { "pageId": "T-06", "stateId": "in-progress", "visibleText": "施工日志 #1 已写入" },
+      "forbid": { "genericSuccessToastOnly": true }
+    },
+    {
+      "id": "GS04-ADDITIONAL-WORK",
+      "flowId": "GS-04",
+      "startPath": "/#/page/T-07?seed=stage1",
+      "scenario": "pending-user",
+      "controlId": "T-07-CTL-08",
+      "action": "click",
+      "expect": { "urlContains": "/page/C-16-04", "pageId": "C-16-04", "stateId": "additional-pending", "visibleText": "AR-0001 · 必要增项 ¥320.00" },
+      "forbid": { "genericSuccessToastOnly": true }
+    },
+    {
+      "id": "GS04-REJECT-ADDITIONAL",
+      "flowId": "GS-04",
+      "startPath": "/#/page/C-16-04?seed=stage1&scenario=additional-pending",
+      "scenario": "additional-pending",
+      "controlId": "S1-C1604-REJECT-ADDITIONAL",
+      "action": "click",
+      "expect": { "pageId": "C-16-04", "stateId": "paused-review", "visibleText": "必要增项被拒绝，施工已暂停并升级平台复核" },
+      "forbid": { "genericSuccessToastOnly": true }
+    },
+    {
+      "id": "GS04-ACCEPT-ADDITIONAL",
+      "flowId": "GS-04",
+      "startPath": "/#/page/C-16-04?seed=stage1&scenario=paused-review",
+      "scenario": "paused-review",
+      "controlId": "S1-C1604-ACCEPT-ADDITIONAL",
+      "action": "click",
+      "expect": { "urlContains": "/page/T-08", "pageId": "T-08", "stateId": "completion-ready", "visibleText": "增项已确认，平台内计费 ¥320.00" },
+      "forbid": { "genericSuccessToastOnly": true }
+    },
+    {
+      "id": "GS04-SUBMIT-COMPLETION",
+      "flowId": "GS-04",
+      "startPath": "/#/page/T-08?seed=stage1",
+      "scenario": "ready",
+      "controlId": "T-08-CTL-11",
+      "action": "click",
+      "expect": { "urlContains": "/page/C-18", "pageId": "C-18", "stateId": "pending", "visibleText": "ACCEPT-0001 · 待用户验收" },
+      "forbid": { "genericSuccessToastOnly": true }
+    },
+    {
+      "id": "GS04-REJECT-ACCEPTANCE",
+      "flowId": "GS-04",
+      "startPath": "/#/page/C-18?seed=stage1",
+      "scenario": "pending",
+      "controlId": "C-18-CTL-09",
+      "action": "click",
+      "expect": { "urlContains": "/page/T-05", "pageId": "T-05", "stateId": "remediation", "visibleText": "RR-0001 · 第 1 次整改" },
+      "forbid": { "genericSuccessToastOnly": true }
+    },
+    {
+      "id": "GS04-REMEDIATION-COMPLETE",
+      "flowId": "GS-04",
+      "startPath": "/#/page/T-05?seed=stage1&scenario=remediation",
+      "scenario": "remediation",
+      "controlId": "T-05-CTL-17",
+      "action": "click",
+      "expect": { "urlContains": "/page/C-18", "pageId": "C-18", "stateId": "reacceptance", "visibleText": "整改证据已提交，等待再次验收" },
+      "forbid": { "genericSuccessToastOnly": true }
+    },
+    {
+      "id": "GS04-ACCEPT",
+      "flowId": "GS-04",
+      "startPath": "/#/page/C-18?seed=stage1&scenario=reacceptance",
+      "scenario": "reacceptance",
+      "controlId": "C-18-CTL-08",
+      "action": "click",
+      "expect": { "pageId": "C-18", "stateId": "accepted-protection", "visibleText": "验收通过 · 30 天保护期进行中", "entityMutationText": "ACCEPT-0001" },
+      "forbid": { "genericSuccessToastOnly": true }
+    },
+    {
+      "id": "GS04-ADVANCE-30-DAYS",
+      "flowId": "GS-04",
+      "startPath": "/#/page/C-18?seed=stage1&scenario=accepted-protection",
+      "scenario": "accepted-protection",
+      "controlId": "S1-C18-ADVANCE-30D",
+      "action": "click",
+      "expect": { "pageId": "C-18", "stateId": "auto-completed", "visibleText": "保护期已结束，订单自动确认完工", "entityMutationText": "WO-0001 · completed" },
+      "forbid": { "genericSuccessToastOnly": true }
+    }
+  ]
+}

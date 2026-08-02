@@ -1,3 +1,4 @@
+import { stage1ImplementedControlIdSet } from "./stage1-evidence.js";
 import {
   ui2ControlAnnotations,
   ui2Entities,
@@ -138,20 +139,29 @@ import {
   aui9PageDefinitions,
   aui9ScenarioSeeds
 } from "./aui9-data.js";
+import {
+  applyIaFixes,
+  iaFixEntities,
+  iaFixHandoffs,
+  iaFixIdMigrations,
+  iaFixPageDefinitions,
+  iaFixScenarioSeeds
+} from "./iafix-data.js";
+import { stage1ControlAnnotations, stage1FlowDefinitions, stage1StateMachines } from "./stage1-data.js";
 
 export const implementedPageIds = [
   "C-01", "C-02", "C-03", "C-04", "C-05",
-  "C-06", "C-07-01", "C-07-02", "C-07-03", "C-07-04", "C-07-05", "C-08-01", "C-08-02",
+  "C-06", "C-07-01", "C-07-02", "C-07-03", "C-07-04", "C-07-05", "C-08-01", "C-08-02", "C-08-03",
   "C-09-01", "C-09-02", "C-09-03", "C-10-01", "C-10-02",
   "C-11-01", "C-11-02", "C-11-03", "C-12",
   "C-13", "C-14",
-  "C-15", "C-16-01", "C-16-02", "C-17",
+  "C-15", "C-16-01", "C-16-02", "C-16-03", "C-16-04", "C-17",
   "C-18", "C-19-01", "C-19-02",
   "C-20-01", "C-20-02", "C-20-03", "C-20-04", "C-20-05",
   "C-LOGIN-01", "C-21-01", "C-21-02", "C-21-03", "C-21-04",
   "T-01-01", "T-01-02", "T-01-03", "T-02", "T-03",
   "T-04", "T-05", "T-06", "T-07", "T-08",
-  "T-09-01", "T-09-02", "T-10", "T-11", "T-12", "T-13", "T-14",
+  "T-09-01", "T-09-02", "T-10", "T-11", "T-11-01", "T-12", "T-13", "T-14", "T-15-01", "T-15-02",
   "A-00-01", "A-01-01", "A-01-02", "A-01-05", "A-12-01", "A-12-06",
   "A-02-01", "A-02-02", "A-02-03", "A-02-04", "A-02-05",
   "A-04-01", "A-04-02", "A-04-03", "A-04-04", "A-04-05", "A-04-06",
@@ -432,6 +442,10 @@ Object.assign(pageDefinitions, aui8PageDefinitions);
 Object.assign(controlAnnotations, aui8ControlAnnotations);
 Object.assign(pageDefinitions, aui9PageDefinitions);
 Object.assign(controlAnnotations, aui9ControlAnnotations);
+applyIaFixes(pageDefinitions, controlAnnotations);
+Object.entries(stage1ControlAnnotations).forEach(([pageId, controls]) => {
+  controlAnnotations[pageId] = [...(controlAnnotations[pageId] || []), ...controls];
+});
 
 const customerModules = [
   ["启动与授权", [["C-LOGIN-01", "启动、登录与微信授权"]]],
@@ -468,6 +482,19 @@ const workerModules = [
   ["消息", [["T-09-01", "消息中心/会话列表"], ["T-09-02", "会话详情"]]],
   ["我的与经营", [["T-10", "我的"], ["T-11", "收入与结算"], ["T-12", "个人资料、公开主页与资质"], ["T-13", "服务区域、技能与接单设置"], ["T-14", "评价、投诉/违规与申诉"]]]
 ];
+
+const insertAfterStablePage = (modules, afterPageId, pageTuple) => {
+  const module = modules.find(([, pages]) => pages.some(([id]) => id === afterPageId));
+  if (!module || module[1].some(([id]) => id === pageTuple[0])) return;
+  const index = module[1].findIndex(([id]) => id === afterPageId);
+  module[1].splice(index + 1, 0, pageTuple);
+};
+
+insertAfterStablePage(customerModules, "C-08-02", ["C-08-03", "量房报告详情"]);
+insertAfterStablePage(customerModules, "C-16-02", ["C-16-03", "物流包裹详情"]);
+insertAfterStablePage(customerModules, "C-16-03", ["C-16-04", "安装服务详情与施工进度"]);
+insertAfterStablePage(workerModules, "T-11", ["T-11-01", "师傅提现申请与记录"]);
+workerModules.push(["量房服务", [["T-15-01", "平台量房任务详情"], ["T-15-02", "现场量房数据与报告提交"]]]);
 
 const adminModules = [
   ["A-00", "安全入口", ["后台登录与安全验证"]],
@@ -552,6 +579,7 @@ const scenarioSeeds = {
   ,...aui7ScenarioSeeds
   ,...aui8ScenarioSeeds
   ,...aui9ScenarioSeeds
+  ,...iaFixScenarioSeeds
 };
 
 export function buildManifest() {
@@ -594,32 +622,55 @@ export function buildManifest() {
           ruleIds: (definition?.rules || []).map((_, index) => `RULE-${page.id}-${index + 1}`),
           permissionIds: [],
           crossSystemEffects: [],
+          handoffIds: iaFixHandoffs.filter((handoff) =>
+            [
+              ...handoff.source.map((item) => item.pageId),
+              ...handoff.receiveQueue.map((item) => item.pageId),
+              ...handoff.detailProcessing.map((item) => item.pageId),
+              ...handoff.resultReview.map((item) => item.pageId)
+            ].includes(page.id)
+          ).map((handoff) => handoff.id),
           runtimeTestIds: (controlAnnotations[page.id] || []).map((control) => `RT-${control.id}`),
           acceptanceIds: [],
-          limitations: complete ? ["页面视觉已完成；业务交互待第二阶段统一串联。"] : ["尚未进入页面绘制阶段。"]
+          limitations: complete ? ["页面与材料业务控件已完成分阶段真实浏览器验收；外部渠道仍为本地模拟。"] : ["尚未进入页面绘制阶段。"]
         });
       });
     });
   }
 
-  const controls = Object.values(controlAnnotations).flat().map((control) => ({
+  const controls = Object.values(controlAnnotations).flat().map((control) => {
+    const stage1Implemented = stage1ImplementedControlIdSet.has(control.id);
+    return ({
     id: control.id,
     pageId: control.pageId,
     label: control.label,
     controlType: "material-control",
     trigger: control.userAction,
     guard: control.validation,
-    disabledReason: "页面绘制阶段暂不执行产品业务交互。",
-    feedback: "仅提供视觉按压、焦点与禁用语义。",
+    disabledReason: stage1Implemented ? null : "尚未进入对应交互实现批次。",
+    feedback: stage1Implemented ? "已由 Stage 1 runtime contract 在真实浏览器中验证。" : "仅提供视觉按压、焦点与禁用语义。",
     expectedResult: {
       documentedResult: control.expectedResult,
-      runtimeStatus: "interaction-pending"
+      runtimeStatus: stage1Implemented ? "implemented-evidence-derived" : "interaction-pending",
+      targetKind: control.expectedPageId
+        ? "page"
+        : Object.keys(control).some((key) => key.startsWith("expectedPageIdBy"))
+          ? "page-resolver"
+          : control.surface
+            ? "surface"
+            : "state",
+      expectedPageId: control.expectedPageId || null,
+      expectedRoute: control.expectedRoute || (control.expectedPageId ? `/#/page/${control.expectedPageId}` : null),
+      expectedState: control.expectedState || control.state || null,
+      surface: control.surface || null,
+      resolver: Object.fromEntries(Object.entries(control).filter(([key]) => key.startsWith("expectedPageIdBy") || key === "defaultPageId"))
     },
     failure: control.recovery,
     recovery: control.recovery,
     futureInterface: control.futureInterface,
-    currentStatus: control.currentStatus
-  }));
+    currentStatus: stage1Implemented ? "implemented-evidence-derived" : control.currentStatus
+  });
+  });
 
   const scenarios = Object.entries(scenarioSeeds).flatMap(([pageId, seeds]) => {
     const platformId = pageId.startsWith("A-") ? "admin" : pageId.startsWith("T-") ? "worker" : "customer";
@@ -672,12 +723,12 @@ export function buildManifest() {
     schemaVersion: "2.0",
     project: {
       name: "爱家装",
-      version: "1.8.0-a-ui-9-admin-stage-gate",
+      version: "1.9.0-interaction-stage1-candidate",
       projectType: "multi-role marketplace + field service",
       sourceOfTruth: "爱家装 V1.1 PRD + 本轮已确定业务基线",
-      simulationBoundary: "本轮无业务模拟；仅页面、场景与审查工作台",
-      updatedTime: "2026-08-06T20:00:00+08:00",
-      activeStage: "后台 V1 页面绘制阶段总验收完成候选；正式业务交互仍待用户确认后统一串联",
+      simulationBoundary: "Stage 1 仅对公共运行内核与 GS-01～GS-04 使用显式本地模拟实体；不调用真实支付、地图、上传、消息或后端服务。",
+      updatedTime: "2026-08-02T23:00:00+08:00",
+      activeStage: "交互阶段 1：公共运行内核与四条跨角色黄金链；其余页面与控件保持 interaction-pending/not-run",
       lastAcceptedProductionVersion: "Version 12（只读参考，不修改）",
       deploymentPolicy: "local-only; no Sites; no deployment"
     },
@@ -759,8 +810,8 @@ export function buildManifest() {
       { id: "invalid-availability", kind: "disabled", requiredOverrides: ["affectedObject", "alternativeAction"] }
     ],
     controls,
-    flows: [],
-    stateMachines: [],
+    flows: stage1FlowDefinitions.map((flow) => ({ ...flow, status: "candidate-pending-runtime-evidence", stepIds: [] })),
+    stateMachines: stage1StateMachines,
     entities: [
       { id: "CASE-CD-0089", type: "Case", name: "成都锦江区89㎡原木奶油家" },
       { id: "SKU-KT-L-NA-20", type: "ProductSKU", name: "L型模块化厨房套装" },
@@ -784,8 +835,10 @@ export function buildManifest() {
       ,...aui7Entities
       ,...aui8Entities
       ,...aui9Entities
+      ,...iaFixEntities
     ],
-    idMigrations: [...ui2IdMigrations, ...ui3IdMigrations, ...ui4IdMigrations, ...ui6aIdMigrations, ...ui6b1IdMigrations, ...ui6b2IdMigrations, ...ui6b3IdMigrations, ...tui1IdMigrations, ...tui2IdMigrations, ...tui3IdMigrations, ...aui1IdMigrations, ...aui2IdMigrations, ...aui3IdMigrations, ...aui4IdMigrations, ...aui5IdMigrations, ...aui6IdMigrations, ...aui7IdMigrations, ...aui8IdMigrations, ...aui9IdMigrations],
+    idMigrations: [...ui2IdMigrations, ...ui3IdMigrations, ...ui4IdMigrations, ...ui6aIdMigrations, ...ui6b1IdMigrations, ...ui6b2IdMigrations, ...ui6b3IdMigrations, ...tui1IdMigrations, ...tui2IdMigrations, ...tui3IdMigrations, ...aui1IdMigrations, ...aui2IdMigrations, ...aui3IdMigrations, ...aui4IdMigrations, ...aui5IdMigrations, ...aui6IdMigrations, ...aui7IdMigrations, ...aui8IdMigrations, ...aui9IdMigrations, ...iaFixIdMigrations],
+    handoffs: iaFixHandoffs,
     deferredScopes: aui9DeferredScopes,
     integrations: [
       { id: "wechat-payment", status: "deferred", note: "本轮不开发真实或模拟支付" },
@@ -841,6 +894,14 @@ export function buildManifest() {
       { id: "AC-T-STAGE-GATE", objective: "师傅端17个持久页面、100个同页场景与253个控件合同通过页面绘制阶段总验收，并与C端关键业务口径一致", stage: "师傅端页面绘制总验收", runtimeTestIds: runtimeTests.filter((test) => test.pageId.startsWith("T-")).map((test) => test.id), runtimeStatus: "not-run-by-stage", evidence: ["evidence/师傅端页面绘制阶段验收报告.md", "evidence/师傅端页面绘制阶段验收报告.json", "docs/师傅端跨角色覆盖矩阵.md"] }
       ,{ id: "AC-A-UI-9", objective: "后台剩余V1任务、内容运营与系统配置12页达到ui-complete，重复退款页退场，正式交互保持待串联", stage: "A-UI-9", runtimeTestIds: runtimeTests.filter((test) => Object.keys(aui9PageDefinitions).includes(test.pageId)).map((test) => test.id), runtimeStatus: "not-run-by-stage", evidence: ["evidence/A-UI-9验收报告.md", "evidence/A-UI-9-static-qa.json"] }
       ,{ id: "AC-A-STAGE-GATE", objective: "后台139个V1持久页面全部完成绘制，重复真源退场、未来知识内容明确延期，业务控件保持待串联", stage: "后台页面绘制总验收", runtimeTestIds: runtimeTests.filter((test) => test.pageId.startsWith("A-")).map((test) => test.id), runtimeStatus: "not-run-by-stage", evidence: ["evidence/后台页面绘制阶段验收报告.md", "evidence/后台页面绘制阶段验收报告.json", "docs/后台全模块覆盖矩阵.md"] }
+      ,{
+        id: "AC-IA-FIX",
+        objective: "补齐用户量房报告、物流、安装服务及师傅量房、提现耐久页面，并关闭三端 P0/P1/P2 页面路径治理项",
+        stage: "IA-FIX",
+        runtimeTestIds: runtimeTests.filter((test) => Object.keys(iaFixPageDefinitions).includes(test.pageId)).map((test) => test.id),
+        runtimeStatus: "not-run-by-stage",
+        evidence: ["evidence/IA-FIX页面补齐验收报告.md", "evidence/IA-FIX-static-qa.json", "docs/IA-FIX页面路径治理矩阵.md"]
+      }
     ],
     releases: []
   };

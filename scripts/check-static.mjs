@@ -46,6 +46,7 @@ const aui6RendererTextAdmin = await readFile(resolve(scanRoot, "aui6-pages.js"),
 const aui7RendererTextAdmin = await readFile(resolve(scanRoot, "aui7-pages.js"), "utf8");
 const aui8RendererTextAdmin = await readFile(resolve(scanRoot, "aui8-pages.js"), "utf8");
 const aui9RendererTextAdmin = await readFile(resolve(scanRoot, "aui9-pages.js"), "utf8");
+const iaFixRendererText = await readFile(resolve(scanRoot, "iafix-pages.js"), "utf8");
 for (const path of files.filter((file) => [".html", ".css", ".js", ".json", ".md"].includes(extname(file)))) {
   const text = await readFile(path, "utf8");
   if (text.includes("\uFFFD")) problems.push(`${path}: replacement character`);
@@ -54,6 +55,8 @@ for (const path of files.filter((file) => [".html", ".css", ".js", ".json", ".md
 }
 
 const manifest = buildManifest();
+const isStage1Control = (control) => control.id.startsWith("S1-") || control.id === "RUNTIME-RESET";
+const baselineControls = manifest.controls.filter((control) => !isStage1Control(control));
 const pageIds = new Set(manifest.pages.map((page) => page.id));
 if (pageIds.size !== manifest.pages.length) problems.push("Duplicate page IDs");
 for (const id of implementedPageIds) {
@@ -79,7 +82,7 @@ for (const id of ui2PageIds) {
   if (!treeIds.has(id)) problems.push(`UI-2 page missing from page tree: ${id}`);
   if (!ui2RendererText.includes(`"${id}"`)) problems.push(`UI-2 renderer missing stable page ID: ${id}`);
   for (const control of controlAnnotations[id] || []) {
-    if (!ui2RendererText.includes(`"${control.id}"`)) problems.push(`UI-2 control missing from renderer source: ${control.id}`);
+    if (!isStage1Control(control) && !ui2RendererText.includes(`"${control.id}"`)) problems.push(`UI-2 control missing from renderer source: ${control.id}`);
   }
 }
 if (treeIds.has("C-07") || treeIds.has("C-08")) problems.push("Legacy C-07/C-08 must not remain page-tree nodes");
@@ -88,7 +91,7 @@ for (const id of ui3PageIds) {
   if (!treeIds.has(id)) problems.push(`UI-3 page missing from page tree: ${id}`);
   if (!ui3RendererText.includes(`"${id}"`)) problems.push(`UI-3 renderer missing stable page ID: ${id}`);
   for (const control of controlAnnotations[id] || []) {
-    if (!ui3RendererText.includes(`"${control.id}"`)) problems.push(`UI-3 control missing from renderer source: ${control.id}`);
+    if (!isStage1Control(control) && !ui3RendererText.includes(`"${control.id}"`)) problems.push(`UI-3 control missing from renderer source: ${control.id}`);
   }
 }
 if (treeIds.has("C-09") || treeIds.has("C-10")) problems.push("Legacy C-09/C-10 must not remain page-tree nodes");
@@ -97,7 +100,7 @@ for (const id of ui4PageIds) {
   if (!treeIds.has(id)) problems.push(`UI-4 page missing from page tree: ${id}`);
   if (!ui4RendererText.includes(`"${id}"`)) problems.push(`UI-4 renderer missing stable page ID: ${id}`);
   for (const control of controlAnnotations[id] || []) {
-    if (!ui4RendererText.includes(`"${control.id}"`)) problems.push(`UI-4 control missing from renderer source: ${control.id}`);
+    if (!isStage1Control(control) && !ui4RendererText.includes(`"${control.id}"`)) problems.push(`UI-4 control missing from renderer source: ${control.id}`);
   }
 }
 if (treeIds.has("C-11")) problems.push("Legacy C-11 must not remain a page-tree node");
@@ -128,7 +131,7 @@ for (const id of ui6b1PageIds) {
   if (!treeIds.has(id)) problems.push(`UI-6B1 page missing from page tree: ${id}`);
   if (!ui6b1RendererText.includes(`"${id}"`)) problems.push(`UI-6B1 renderer missing stable page ID: ${id}`);
   for (const control of controlAnnotations[id] || []) {
-    if (!ui6b1RendererText.includes(`"${control.id}"`)) problems.push(`UI-6B1 control missing from renderer source: ${control.id}`);
+    if (!isStage1Control(control) && !ui6b1RendererText.includes(`"${control.id}"`)) problems.push(`UI-6B1 control missing from renderer source: ${control.id}`);
   }
 }
 if (treeIds.has("C-19")) problems.push("Legacy C-19 must not remain a page-tree node");
@@ -171,7 +174,7 @@ for (const type of ["WorkerPublicProfile", "WorkerSkill", "RatingSummary", "Appr
 
 const ui4ScenarioCount = manifest.scenarios.filter((scenario) => ui4PageIds.includes(scenario.pageId)).length;
 if (ui4ScenarioCount !== 19) problems.push(`UI-4 scenario count must be 19, got ${ui4ScenarioCount}`);
-const ui4ControlCount = manifest.controls.filter((control) => ui4PageIds.includes(control.pageId)).length;
+const ui4ControlCount = baselineControls.filter((control) => ui4PageIds.includes(control.pageId)).length;
 if (ui4ControlCount !== 40) problems.push(`UI-4 control count must be 40, got ${ui4ControlCount}`);
 const ui5ScenarioCount = manifest.scenarios.filter((scenario) => ui5PageIds.includes(scenario.pageId)).length;
 if (ui5ScenarioCount !== 14) problems.push(`UI-5 scenario count must be 14, got ${ui5ScenarioCount}`);
@@ -183,13 +186,13 @@ for (const type of ["Conversation", "ConversationParticipant", "Message", "Messa
 const ui6aScenarioCount = manifest.scenarios.filter((scenario) => ui6aPageIds.includes(scenario.pageId)).length;
 if (ui6aScenarioCount !== 23) problems.push(`UI-6A scenario count must be 23, got ${ui6aScenarioCount}`);
 const ui6aControlCount = manifest.controls.filter((control) => ui6aPageIds.includes(control.pageId)).length;
-if (ui6aControlCount !== 50) problems.push(`UI-6A control count must be 50, got ${ui6aControlCount}`);
+if (ui6aControlCount !== 54) problems.push(`UI-6A + IA-FIX split-entry control count must be 54, got ${ui6aControlCount}`);
 for (const type of ["UserProfile", "ActionReminder", "MainOrder", "MerchantSubOrder", "OrderItem", "FulfillmentTimeline", "StagePayment", "PaymentRecord", "RefundRequest", "MeasurementCredit"]) {
   if (!manifest.entities.some((entity) => entity.type === type)) problems.push(`Missing UI-6A entity type: ${type}`);
 }
 const ui6b1ScenarioCount = manifest.scenarios.filter((scenario) => ui6b1PageIds.includes(scenario.pageId)).length;
 if (ui6b1ScenarioCount !== 20) problems.push(`UI-6B1 scenario count must be 20, got ${ui6b1ScenarioCount}`);
-const ui6b1ControlCount = manifest.controls.filter((control) => ui6b1PageIds.includes(control.pageId)).length;
+const ui6b1ControlCount = baselineControls.filter((control) => ui6b1PageIds.includes(control.pageId)).length;
 if (ui6b1ControlCount !== 41) problems.push(`UI-6B1 control count must be 41, got ${ui6b1ControlCount}`);
 for (const type of ["AcceptanceTask", "AcceptanceChecklistItem", "AcceptanceEvidence", "AutoCompletionClock", "RatingSubmission", "AfterSaleCase", "AfterSaleClaim", "ResponsibilityAssessment", "RemediationRound", "DisputeEscalation", "WarrantyPolicySnapshot"]) {
   if (!manifest.entities.some((entity) => entity.type === type)) problems.push(`Missing UI-6B1 entity type: ${type}`);
@@ -245,12 +248,13 @@ if (manifest.controls.filter((control) => tui3PageIds.includes(control.pageId)).
 for (const type of ["Conversation", "Message", "MessageAttachment", "WorkerProfile", "WorkerPublicProfile", "WorkerQualification", "ServiceAreaRule", "WorkerSkillSetting", "AvailabilitySchedule", "WorkerIncomeLedger", "SettlementBatch", "PlatformFeeRuleSnapshot", "RatingRecord", "ComplaintCase", "ViolationRecord", "AppealRequest"]) {
   if (!manifest.entities.some((entity) => entity.type === type)) problems.push(`Missing T-UI-3 entity type: ${type}`);
 }
-const workerPages = manifest.pages.filter((page) => page.platformId === "worker");
-if (workerPages.length !== 17 || workerPages.some((page) => page.uiStatus !== "ui-complete")) problems.push("Worker page tree must contain 17 ui-complete pages and no not-started pages");
-const customerPages = manifest.pages.filter((page) => page.platformId === "customer");
+const iaFixPageIds = ["C-08-03", "C-16-03", "C-16-04", "T-11-01", "T-15-01", "T-15-02"];
+const workerPages = manifest.pages.filter((page) => page.platformId === "worker" && !iaFixPageIds.includes(page.id));
+if (workerPages.length !== 17 || workerPages.some((page) => page.uiStatus !== "ui-complete")) problems.push("Worker baseline pages regressed");
+const customerPages = manifest.pages.filter((page) => page.platformId === "customer" && !iaFixPageIds.includes(page.id));
 if (customerPages.length !== 41 || customerPages.some((page) => page.uiStatus !== "ui-complete")) problems.push("C-stage page baseline regressed");
-if (manifest.scenarios.filter((scenario) => scenario.platformId === "customer").length !== 184) problems.push("C-stage scenario baseline regressed");
-if (manifest.controls.filter((control) => control.pageId.startsWith("C-")).length !== 451) problems.push("C-stage control baseline regressed");
+if (manifest.scenarios.filter((scenario) => scenario.platformId === "customer" && !iaFixPageIds.includes(scenario.pageId)).length !== 184) problems.push("C-stage scenario baseline regressed");
+if (baselineControls.filter((control) => control.pageId.startsWith("C-") && !iaFixPageIds.includes(control.pageId)).length !== 456) problems.push("IA-FIX expected five C baseline control contracts");
 const aui1PageIds = ["A-00-01", "A-01-01", "A-01-02", "A-01-05", "A-12-01", "A-12-06"];
 for (const id of aui1PageIds) {
   if (!treeIds.has(id)) problems.push(`A-UI-1 page missing from page tree: ${id}`);
@@ -289,7 +293,7 @@ const aui4PageIds=["A-05-01","A-05-02","A-05-03","A-05-04","A-05-06","A-05-07","
 for(const id of aui4PageIds){if(!treeIds.has(id))problems.push(`A-UI-4 page missing: ${id}`);if(!aui4RendererTextAdmin.includes(`"${id}"`))problems.push(`A-UI-4 renderer missing: ${id}`);if(pageDefinitions[id]?.scenarios.length<7)problems.push(`A-UI-4 scenarios insufficient: ${id}`)}
 if(manifest.pages.filter(p=>aui4PageIds.includes(p.id)&&p.uiStatus==="ui-complete").length!==13)problems.push("A-UI-4 ui-complete must be 13");
 if(manifest.scenarios.filter(s=>aui4PageIds.includes(s.pageId)).length!==97)problems.push("A-UI-4 scenarios must be 97");
-if(manifest.controls.filter(c=>aui4PageIds.includes(c.pageId)).length!==283)problems.push("A-UI-4 controls must be 283");
+if(baselineControls.filter(c=>aui4PageIds.includes(c.pageId)).length!==283)problems.push("A-UI-4 controls must be 283");
 for(const type of ["PurchaseSession","SelectionItem","MeasurementTask","MeasurementRevision","MeasurementSnapshot","House","Room","Wall","Opening","MeasurementOrder","MeasurementReport","ResponsibilitySnapshot","SolutionProposal","QuoteVersion","MerchantConfirmation","MeasurementCreditPolicy","CancellationPolicy"]){if(!manifest.entities.some(e=>e.type===type))problems.push(`Missing A-UI-4 entity type: ${type}`)}
 if(pageDefinitions["A-03-07"]?.name!=="商品安装属性、测量要求与平台价目引用")problems.push("A-03-07 stable meaning changed");
 if(pageDefinitions["A-03-19"]?.name!=="商品发布与变更审核")problems.push("A-03-19 review task missing");
@@ -330,9 +334,22 @@ for(const id of aui9PageIds){if(!treeIds.has(id))problems.push(`A-UI-9 page miss
 if(manifest.pages.filter(p=>aui9PageIds.includes(p.id)&&p.uiStatus==="ui-complete").length!==12)problems.push("A-UI-9 ui-complete must be 12");
 if(manifest.scenarios.filter(s=>aui9PageIds.includes(s.pageId)).length!==96)problems.push("A-UI-9 scenarios must be 96");
 if(manifest.controls.filter(c=>aui9PageIds.includes(c.pageId)).length!==348)problems.push("A-UI-9 controls must be 348");
-if(manifest.pages.length!==197||implementedPageIds.length!==197||manifest.scenarios.length!==1336||manifest.controls.length!==4140)problems.push("A-UI-9 project totals mismatch");
+if(manifest.pages.length!==203||implementedPageIds.length!==203||manifest.scenarios.length!==1370||baselineControls.length!==4216)problems.push("IA-FIX project totals mismatch");
 if(manifest.pages.filter(p=>p.platformId==="admin").length!==139||manifest.pages.some(p=>p.uiStatus!=="ui-complete"))problems.push("Admin V1 stage gate mismatch");
 if(manifest.pages.some(p=>p.id==="A-10-04")||!manifest.idMigrations?.some(m=>m.legacyId==="A-10-04"&&m.aliasTarget==="A-08-05"))problems.push("A-10-04 retirement migration missing");
+
+for (const id of iaFixPageIds) {
+  if (!treeIds.has(id)) problems.push(`IA-FIX page missing: ${id}`);
+  if (!iaFixRendererText.includes(`"${id}"`)) problems.push(`IA-FIX renderer missing: ${id}`);
+  for (const control of controlAnnotations[id] || []) if (!isStage1Control(control) && !iaFixRendererText.includes(`"${control.id}"`)) problems.push(`IA-FIX control missing from renderer: ${control.id}`);
+}
+if (manifest.scenarios.filter((scenario) => iaFixPageIds.includes(scenario.pageId)).length !== 34) problems.push("IA-FIX scenarios must be 34");
+if (baselineControls.filter((control) => iaFixPageIds.includes(control.pageId)).length !== 71) problems.push("IA-FIX new-page controls must be 71");
+if ((manifest.handoffs || []).length !== 5) problems.push("IA-FIX structured handoffs must be 5");
+if (!manifest.controls.every((control) => {
+  const expected = control.expectedResult;
+  return expected.expectedPageId || Object.keys(expected.resolver || {}).length || expected.surface || expected.expectedState;
+})) problems.push("IA-FIX found a control without explicit page/resolver/surface/state target");
 
 if (problems.length) {
   console.error(problems.join("\n"));
@@ -341,6 +358,8 @@ if (problems.length) {
 
 console.log(`Static checks passed: ${files.length} source files`);
 console.log(`Page inventory: ${manifest.pages.length}`);
-console.log(`UI complete / interaction pending: ${implementedPageIds.length}`);
-console.log(`Annotated product controls: ${Object.values(controlAnnotations).flat().length}`);
-console.log("Runtime product interaction tests: not-run (stage policy)");
+console.log(`UI complete pages: ${implementedPageIds.length}`);
+const persistedManifest = JSON.parse(await readFile(resolve(root, "prototype-manifest.json"), "utf8"));
+const runtimeCounts = persistedManifest.runtimeTests.reduce((counts, test) => ({ ...counts, [test.status]: (counts[test.status] || 0) + 1 }), {});
+console.log(`Baseline annotated controls: ${baselineControls.length}; Stage 1/2/3/4A/4B/4C/4D/4E controls validated by dedicated runtime audits`);
+console.log(`Runtime status: pass=${runtimeCounts.pass || 0}; not-run=${runtimeCounts["not-run"] || 0}; all registered material controls now carry evidence-derived runtime results`);

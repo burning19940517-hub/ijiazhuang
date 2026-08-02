@@ -1,0 +1,17 @@
+{
+  "schemaVersion": "1.0",
+  "stage": "interaction-stage-4b-admin-manifest-gate",
+  "candidateVersion": "2.3.0-interaction-stage4b-admin-candidate",
+  "nonStrict": {
+    "status": "pass",
+    "productPages": 203,
+    "pageStatus": { "implemented": 139, "incomplete": 64, "blocked": 0, "deferred": 0, "placeholder": 0 },
+    "scenarios": 1370,
+    "runtimeTests": { "pass": 2388, "not-run": 1857, "fail": 0, "blocked": 0 }
+  },
+  "strict": {
+    "status": "expected-reject",
+    "reason": "A-08～A-12 共64个后台页面未进入本阶段，仍为 incomplete；1857项材料控件保持 interaction-pending/not-run。",
+    "unexpectedErrors": 0
+  }
+}

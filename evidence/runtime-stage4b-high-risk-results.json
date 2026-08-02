@@ -1,0 +1,186 @@
+{
+  "schemaVersion": "1.0",
+  "stage": "interaction-stage-4b-admin-high-risk",
+  "generatedAt": "2026-08-02T08:12:33.000Z",
+  "passed": 12,
+  "failed": 0,
+  "results": [
+    {
+      "id": "S4B-HR-01-MEASUREMENT-REVISION-ISOLATION",
+      "status": "pass",
+      "expected": "耐久实体变化、守卫、幂等、通知与审计均可由浏览器动作观察",
+      "actual": {
+        "taskId": "MT-PLATFORM-0001",
+        "revisionNo": 3,
+        "otherTaskUnchanged": true,
+        "responsibility": "platform"
+      },
+      "startedAt": "2026-08-02T08:12:26.315Z",
+      "finishedAt": "2026-08-02T08:12:27.423Z",
+      "validator": "Playwright Stage 4B high-risk semantic sequence"
+    },
+    {
+      "id": "S4B-HR-02-MERCHANT-REJECT-REPLACEMENT",
+      "status": "pass",
+      "expected": "耐久实体变化、守卫、幂等、通知与审计均可由浏览器动作观察",
+      "actual": {
+        "confirmationId": "MC-CD-0008",
+        "replacementId": "REPL-CD-0001",
+        "userReconfirmationRequired": true,
+        "formalOrderUntouched": true
+      },
+      "startedAt": "2026-08-02T08:12:27.423Z",
+      "finishedAt": "2026-08-02T08:12:28.062Z",
+      "validator": "Playwright Stage 4B high-risk semantic sequence"
+    },
+    {
+      "id": "S4B-HR-03-PREORDER-GUARD-IDEMPOTENCY",
+      "status": "pass",
+      "expected": "耐久实体变化、守卫、幂等、通知与审计均可由浏览器动作观察",
+      "actual": {
+        "mainOrderId": "MO-CD-260802-01",
+        "subOrders": [
+          "MSO-CD-01",
+          "MSO-CD-02"
+        ],
+        "duplicateBlocked": true
+      },
+      "startedAt": "2026-08-02T08:12:28.062Z",
+      "finishedAt": "2026-08-02T08:12:28.828Z",
+      "validator": "Playwright Stage 4B high-risk semantic sequence"
+    },
+    {
+      "id": "S4B-HR-04-MULTI-MERCHANT-AMOUNT-CONSERVATION",
+      "status": "pass",
+      "expected": "耐久实体变化、守卫、幂等、通知与审计均可由浏览器动作观察",
+      "actual": {
+        "mainOrderCents": 12886000,
+        "subOrderCents": [
+          9050000,
+          3836000
+        ],
+        "conserved": true
+      },
+      "startedAt": "2026-08-02T08:12:28.829Z",
+      "finishedAt": "2026-08-02T08:12:29.319Z",
+      "validator": "Playwright Stage 4B high-risk semantic sequence"
+    },
+    {
+      "id": "S4B-HR-05-STAGE-PAYMENT-OVERDUE-EXTENSION",
+      "status": "pass",
+      "expected": "耐久实体变化、守卫、幂等、通知与审计均可由浏览器动作观察",
+      "actual": {
+        "stagePaymentId": "SP-CD-30",
+        "overdueThenExtended": true,
+        "deadline": "2026-08-05 16:20"
+      },
+      "startedAt": "2026-08-02T08:12:29.319Z",
+      "finishedAt": "2026-08-02T08:12:29.860Z",
+      "validator": "Playwright Stage 4B high-risk semantic sequence"
+    },
+    {
+      "id": "S4B-HR-06-SHIPPED-REFUND-BACKEND-PERMISSION",
+      "status": "pass",
+      "expected": "耐久实体变化、守卫、幂等、通知与审计均可由浏览器动作观察",
+      "actual": {
+        "shipmentStatus": "shipped",
+        "userDirectBlocked": true,
+        "refundCaseId": "RF-S4B-0001"
+      },
+      "startedAt": "2026-08-02T08:12:29.860Z",
+      "finishedAt": "2026-08-02T08:12:30.659Z",
+      "validator": "Playwright Stage 4B high-risk semantic sequence"
+    },
+    {
+      "id": "S4B-HR-07-INSTALLATION-DEMAND-WORKORDER-GATE",
+      "status": "pass",
+      "expected": "耐久实体变化、守卫、幂等、通知与审计均可由浏览器动作观察",
+      "actual": {
+        "demandId": "ID-CD-0001",
+        "workOrderId": "WO-0001",
+        "distinct": true
+      },
+      "startedAt": "2026-08-02T08:12:30.659Z",
+      "finishedAt": "2026-08-02T08:12:31.157Z",
+      "validator": "Playwright Stage 4B high-risk semantic sequence"
+    },
+    {
+      "id": "S4B-HR-08-NECESSARY-VARIATION-REJECT-PAUSE",
+      "status": "pass",
+      "expected": "耐久实体变化、守卫、幂等、通知与审计均可由浏览器动作观察",
+      "actual": {
+        "variationId": "VAR-CD-0001",
+        "workOrderStatus": "paused-platform-review",
+        "platformReview": true
+      },
+      "startedAt": "2026-08-02T08:12:31.157Z",
+      "finishedAt": "2026-08-02T08:12:31.421Z",
+      "validator": "Playwright Stage 4B high-risk semantic sequence"
+    },
+    {
+      "id": "S4B-HR-09-COMPLETION-REJECT-REMEDIATION",
+      "status": "pass",
+      "expected": "耐久实体变化、守卫、幂等、通知与审计均可由浏览器动作观察",
+      "actual": {
+        "acceptanceId": "ACC-CD-0001",
+        "remediationRound": 2,
+        "autoCompletionBlocked": true
+      },
+      "startedAt": "2026-08-02T08:12:31.421Z",
+      "finishedAt": "2026-08-02T08:12:31.942Z",
+      "validator": "Playwright Stage 4B high-risk semantic sequence"
+    },
+    {
+      "id": "S4B-HR-10-DISPATCH-CANDIDATE-PRIVACY-QUALIFICATION",
+      "status": "pass",
+      "expected": "耐久实体变化、守卫、幂等、通知与审计均可由浏览器动作观察",
+      "actual": {
+        "eligibleWorkerIds": [
+          "WRK-CD-0207"
+        ],
+        "publicResultContainsPhone": false
+      },
+      "startedAt": "2026-08-02T08:12:31.942Z",
+      "finishedAt": "2026-08-02T08:12:32.235Z",
+      "validator": "Playwright Stage 4B high-risk semantic sequence"
+    },
+    {
+      "id": "S4B-HR-11-DISPATCH-CONCURRENCY-DUPLICATE",
+      "status": "pass",
+      "expected": "耐久实体变化、守卫、幂等、通知与审计均可由浏览器动作观察",
+      "actual": {
+        "dispatchTaskId": "DT-INSTALL-001",
+        "assignmentId": "ASN-S4B-0001",
+        "duplicateBlocked": true
+      },
+      "startedAt": "2026-08-02T08:12:32.235Z",
+      "finishedAt": "2026-08-02T08:12:32.749Z",
+      "validator": "Playwright Stage 4B high-risk semantic sequence"
+    },
+    {
+      "id": "S4B-HR-12-BULK-PARTIAL-PERMISSION",
+      "status": "pass",
+      "expected": "耐久实体变化、守卫、幂等、通知与审计均可由浏览器动作观察",
+      "actual": {
+        "id": "BULK-S4B-0001",
+        "selected": 3,
+        "eligible": 2,
+        "succeeded": 1,
+        "failed": 2,
+        "failures": [
+          {
+            "objectId": "DT-INSTALL-001",
+            "reason": "对象版本变化"
+          },
+          {
+            "objectId": "MT-SKU-0002",
+            "reason": "缺少权限或前置资料"
+          }
+        ]
+      },
+      "startedAt": "2026-08-02T08:12:32.749Z",
+      "finishedAt": "2026-08-02T08:12:33.000Z",
+      "validator": "Playwright Stage 4B high-risk semantic sequence"
+    }
+  ]
+}

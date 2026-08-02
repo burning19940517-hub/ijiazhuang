@@ -43,8 +43,9 @@ function loginPage(scenarioId) {
   if (scenarioId === "login-failed") scroll.append(notice("网络连接异常 · AUTH-NET-503", "刚才从“收藏奶油胡桃厨房”触发登录，来源商品和操作草稿已保留。", "danger"));
   if (scenarioId === "account-limited") scroll.append(notice("账号下单与推广功能暂不可用", "浏览、查看订单和联系客服仍可用。限制编号 SEC-260801-118。", "danger"));
   const card = el("section", "ui6d-card ui6d-login-card"); card.append(sectionHead("登录爱家装", "登录后跨设备同步资产"));
-  const consent = material("label", "ui6d-consent", "C-LOGIN-01-CTL-04", "CONSENT-260801-V12"); append(consent, el("i", "", "✓"), el("span", "", "我已阅读并同意"), button("《服务协议》", "C-LOGIN-01-CTL-05", "ui6d-link"), el("span", "", "和"), button("《隐私政策》", "C-LOGIN-01-CTL-06", "ui6d-link"));
-  append(card, button(scenarioId === "wechat-denied" ? "重新授权微信" : "微信一键登录", scenarioId === "wechat-denied" ? "C-LOGIN-01-CTL-08" : "C-LOGIN-01-CTL-02", "ui6d-wechat"), button("手机号登录 / 绑定", "C-LOGIN-01-CTL-03", "ui6d-secondary"), consent);
+  const consent = material("label", "ui6d-consent", "C-LOGIN-01-CTL-04", "CONSENT-260801-V12"); append(consent, el("i", "", "✓"), el("span", "", "我已阅读并同意服务协议与隐私政策"));
+  const policyLinks = el("div", "ui6d-inline-actions"); append(policyLinks, button("《服务协议》", "C-LOGIN-01-CTL-05", "ui6d-link"), button("《隐私政策》", "C-LOGIN-01-CTL-06", "ui6d-link"));
+  append(card, button(scenarioId === "wechat-denied" ? "重新授权微信" : "微信一键登录", scenarioId === "wechat-denied" ? "C-LOGIN-01-CTL-08" : "C-LOGIN-01-CTL-02", "ui6d-wechat"), button("手机号登录 / 绑定", "C-LOGIN-01-CTL-03", "ui6d-secondary"), consent, policyLinks);
   if (scenarioId === "login-failed") card.append(button("保留来源任务并重试", "C-LOGIN-01-CTL-09", "ui6d-primary"));
   if (scenarioId === "phone-conflict") card.append(button("核对账号归属", "C-LOGIN-01-CTL-10", "ui6d-outline-danger"));
   if (scenarioId === "account-limited") { card.append(button("查看受限范围与原因", "C-LOGIN-01-CTL-11", "ui6d-outline-danger"), button("联系平台客服", "C-LOGIN-01-CTL-12", "ui6d-secondary")); }
@@ -112,7 +113,7 @@ function measurementHistory(){
 
 function housePage(scenarioId){
   const state=houseStates[scenarioId]||houseStates["multiple-houses"];const page=root("C-21-03",scenarioId,"HOUSE-0068-JJ");const scroll=el("div","ui6-scroll ui6d-scroll");page.append(scroll);append(scroll,header("房屋 / 户型档案","资产容器不等于全局测量任务","C-21-03-CTL-01","房屋资产"));
-  const switcher=material("div","ui6d-house-switcher","C-21-03-CTL-02");append(switcher,tag("锦江原木家","active"),tag("天府公园旧居","soft"),tag("+ 新房屋","soft"));scroll.append(switcher,houseHero(state,scenarioId));
+  const switcher=material("button","ui6d-house-switcher","C-21-03-CTL-02");switcher.type="button";append(switcher,tag("锦江原木家","active"),tag("天府公园旧居","soft"),tag("+ 新房屋","soft"));scroll.append(switcher,houseHero(state,scenarioId));
   if(scenarioId==="address-change")scroll.append(notice("地址从晶融汇 2栋变更为 3栋", "2 个未完成测量任务需重新校验服务范围；历史快照和订单地址不会被改写。", "danger"));
   if(scenarioId==="archived")scroll.append(notice("房屋已于 2026年5月归档", "历史订单、测量快照和售后记录继续保留，可恢复档案后创建新任务。", "info"));
   const layout=el("div","ui6d-two-column");const details=el("section","ui6d-card ui6d-house-detail");details.append(sectionHead("房屋资料",scenarioId==="new-empty"?"最小必要信息":"更新于 7月28日"));

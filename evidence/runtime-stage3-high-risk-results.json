@@ -1,0 +1,128 @@
+{
+  "schemaVersion": "1.0",
+  "stage": "interaction-stage-3-worker-high-risk",
+  "generatedAt": "2026-08-02T08:12:35.595Z",
+  "passed": 10,
+  "failed": 0,
+  "results": [
+    {
+      "id": "S3-HR-LOGIN-AGREEMENT-AND-REFRESH",
+      "status": "pass",
+      "actual": {
+        "before": "signed-in",
+        "after": "signed-in",
+        "sessionId": "AUTH-WRK-0001"
+      },
+      "startedAt": "2026-08-02T08:12:32.500Z",
+      "finishedAt": "2026-08-02T08:12:32.985Z",
+      "validator": "Playwright Stage 3 high-risk semantic sequence"
+    },
+    {
+      "id": "S3-HR-APPLICATION-VALIDATION-IDEMPOTENCY",
+      "status": "pass",
+      "actual": {
+        "applicationId": "WAPP-CD-260802-001",
+        "status": "reviewing",
+        "submittedAt": "2026-08-02T10:00:00+08:00"
+      },
+      "startedAt": "2026-08-02T08:12:32.985Z",
+      "finishedAt": "2026-08-02T08:12:33.470Z",
+      "validator": "Playwright Stage 3 high-risk semantic sequence"
+    },
+    {
+      "id": "S3-HR-DISPATCH-REJECT-DUPLICATE-BLOCK",
+      "status": "pass",
+      "actual": {
+        "offerId": "DO-CD-260802-01",
+        "status": "rejected",
+        "duplicateBlocked": true
+      },
+      "startedAt": "2026-08-02T08:12:33.470Z",
+      "finishedAt": "2026-08-02T08:12:33.688Z",
+      "validator": "Playwright Stage 3 high-risk semantic sequence"
+    },
+    {
+      "id": "S3-HR-WORKLOG-UPLOAD-RECOVERY",
+      "status": "pass",
+      "actual": {
+        "logId": "WLOG-1",
+        "offlineDraft": true,
+        "duplicateBlocked": true
+      },
+      "startedAt": "2026-08-02T08:12:33.688Z",
+      "finishedAt": "2026-08-02T08:12:34.004Z",
+      "validator": "Playwright Stage 3 high-risk semantic sequence"
+    },
+    {
+      "id": "S3-HR-REQUIRED-VARIATION-REFUSAL-PAUSES",
+      "status": "pass",
+      "actual": {
+        "variationId": "VAR-CD-0001",
+        "status": "paused-platform-review",
+        "workOrderStatus": "paused-variation"
+      },
+      "startedAt": "2026-08-02T08:12:34.004Z",
+      "finishedAt": "2026-08-02T08:12:34.122Z",
+      "validator": "Playwright Stage 3 high-risk semantic sequence"
+    },
+    {
+      "id": "S3-HR-MEASUREMENT-INVALID-DRAFT-REPORT-REVISION",
+      "status": "pass",
+      "actual": {
+        "taskId": "MT-PLATFORM-0001",
+        "revisionNo": 2,
+        "sameTask": true
+      },
+      "startedAt": "2026-08-02T08:12:34.122Z",
+      "finishedAt": "2026-08-02T08:12:34.473Z",
+      "validator": "Playwright Stage 3 high-risk semantic sequence"
+    },
+    {
+      "id": "S3-HR-CONTACT-MESSAGE-ALLOWED-IDEMPOTENT",
+      "status": "pass",
+      "actual": {
+        "first": 1,
+        "second": 1,
+        "contactAllowed": true
+      },
+      "startedAt": "2026-08-02T08:12:34.473Z",
+      "finishedAt": "2026-08-02T08:12:34.696Z",
+      "validator": "Playwright Stage 3 high-risk semantic sequence"
+    },
+    {
+      "id": "S3-HR-WITHDRAWAL-MINIMUM-IDEMPOTENCY",
+      "status": "pass",
+      "actual": {
+        "requestId": "WWD-W-0001",
+        "count": 1,
+        "availableCents": 1164400
+      },
+      "startedAt": "2026-08-02T08:12:34.696Z",
+      "finishedAt": "2026-08-02T08:12:35.205Z",
+      "validator": "Playwright Stage 3 high-risk semantic sequence"
+    },
+    {
+      "id": "S3-HR-APPEAL-EVIDENCE-IDEMPOTENCY",
+      "status": "pass",
+      "actual": {
+        "appealId": "APL-W-0001",
+        "count": 1
+      },
+      "startedAt": "2026-08-02T08:12:35.205Z",
+      "finishedAt": "2026-08-02T08:12:35.487Z",
+      "validator": "Playwright Stage 3 high-risk semantic sequence"
+    },
+    {
+      "id": "S3-HR-BROWSER-BACK-FORWARD-STATE",
+      "status": "pass",
+      "actual": {
+        "start": "T-02",
+        "back": "T-02",
+        "forward": "T-04"
+      },
+      "startedAt": "2026-08-02T08:12:35.487Z",
+      "finishedAt": "2026-08-02T08:12:35.595Z",
+      "validator": "Playwright Stage 3 high-risk semantic sequence"
+    }
+  ]
+}

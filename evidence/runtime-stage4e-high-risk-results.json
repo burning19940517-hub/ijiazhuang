@@ -1,0 +1,272 @@
+{
+  "schemaVersion": "1.0",
+  "stage": "interaction-stage-4e-admin-content-system",
+  "generatedAt": "2026-08-02T08:12:49.827Z",
+  "total": 15,
+  "passed": 15,
+  "failed": 0,
+  "results": [
+    {
+      "id": "S4E-HR-01-PERMISSION-REDACTION",
+      "status": "pass",
+      "expected": "配置、权限、风险、内容发布与审计结果可由浏览器动作观察，并保留历史快照。",
+      "actual": {
+        "roleChangeId": "ROLE-CHANGE-CD-001",
+        "permissionBlocked": true,
+        "sensitiveFieldsMasked": true
+      },
+      "startedAt": "2026-08-02T08:12:40.284Z",
+      "finishedAt": "2026-08-02T08:12:41.320Z",
+      "validator": "Playwright Stage 4E high-risk semantic sequence"
+    },
+    {
+      "id": "S4E-HR-02-ROLE-CONFLICT",
+      "status": "pass",
+      "expected": "配置、权限、风险、内容发布与审计结果可由浏览器动作观察，并保留历史快照。",
+      "actual": {
+        "roleChangeId": "ROLE-CHANGE-CD-001",
+        "conflictBlocked": true,
+        "status": "pending-approval"
+      },
+      "startedAt": "2026-08-02T08:12:41.320Z",
+      "finishedAt": "2026-08-02T08:12:41.950Z",
+      "validator": "Playwright Stage 4E high-risk semantic sequence"
+    },
+    {
+      "id": "S4E-HR-03-APPROVAL-THRESHOLD",
+      "status": "pass",
+      "expected": "配置、权限、风险、内容发布与审计结果可由浏览器动作观察，并保留历史快照。",
+      "actual": {
+        "id": "APPROVAL-SIM-CD-001",
+        "businessType": "refund",
+        "amountCents": 680000,
+        "matchedRoles": [
+          "客服主管",
+          "财务复核"
+        ],
+        "dualReview": true,
+        "selfApprovalBlocked": true,
+        "status": "matched"
+      },
+      "startedAt": "2026-08-02T08:12:41.950Z",
+      "finishedAt": "2026-08-02T08:12:42.427Z",
+      "validator": "Playwright Stage 4E high-risk semantic sequence"
+    },
+    {
+      "id": "S4E-HR-04-INVALID-CONFIG",
+      "status": "pass",
+      "expected": "配置、权限、风险、内容发布与审计结果可由浏览器动作观察，并保留历史快照。",
+      "actual": {
+        "ruleId": "PAYMENT-RULE-CD-V8",
+        "ratios": [
+          30,
+          50,
+          20
+        ],
+        "invalidTotalBlocked": true
+      },
+      "startedAt": "2026-08-02T08:12:42.427Z",
+      "finishedAt": "2026-08-02T08:12:42.758Z",
+      "validator": "Playwright Stage 4E high-risk semantic sequence"
+    },
+    {
+      "id": "S4E-HR-05-CONCURRENT-VERSION",
+      "status": "pass",
+      "expected": "配置、权限、风险、内容发布与审计结果可由浏览器动作观察，并保留历史快照。",
+      "actual": {
+        "configId": "HOME-LAYOUT-CD-V19",
+        "version": 19,
+        "staleBlocked": true
+      },
+      "startedAt": "2026-08-02T08:12:42.758Z",
+      "finishedAt": "2026-08-02T08:12:43.371Z",
+      "validator": "Playwright Stage 4E high-risk semantic sequence"
+    },
+    {
+      "id": "S4E-HR-06-SCHEDULE-PUBLISH-ROLLBACK",
+      "status": "pass",
+      "expected": "配置、权限、风险、内容发布与审计结果可由浏览器动作观察，并保留历史快照。",
+      "actual": {
+        "scheduledJobs": 1,
+        "rollbackId": "ROLLBACK-S4E-1",
+        "restoredVersion": 18,
+        "cFixtureVersion": "C-FIXTURE-HOME-19"
+      },
+      "startedAt": "2026-08-02T08:12:43.371Z",
+      "finishedAt": "2026-08-02T08:12:43.967Z",
+      "validator": "Playwright Stage 4E high-risk semantic sequence"
+    },
+    {
+      "id": "S4E-HR-07-AGREEMENT-VERSION",
+      "status": "pass",
+      "expected": "配置、权限、风险、内容发布与审计结果可由浏览器动作观察，并保留历史快照。",
+      "actual": {
+        "agreementId": "AGREEMENT-CD-V7",
+        "version": 7,
+        "historicalSnapshotsPreserved": true
+      },
+      "startedAt": "2026-08-02T08:12:43.967Z",
+      "finishedAt": "2026-08-02T08:12:44.356Z",
+      "validator": "Playwright Stage 4E high-risk semantic sequence"
+    },
+    {
+      "id": "S4E-HR-08-RISK-RULE-HIT",
+      "status": "pass",
+      "expected": "配置、权限、风险、内容发布与审计结果可由浏览器动作观察，并保留历史快照。",
+      "actual": {
+        "id": "RISK-HIT-CD-001",
+        "ruleId": "RISK-CD-V14",
+        "score": 82,
+        "threshold": 75,
+        "status": "pending-manual-review",
+        "evidenceIds": [
+          "CHAT-CD-88",
+          "PAY-CD-31"
+        ],
+        "frozenReferences": [
+          "SETTLEMENT-CD-22"
+        ]
+      },
+      "startedAt": "2026-08-02T08:12:44.356Z",
+      "finishedAt": "2026-08-02T08:12:44.672Z",
+      "validator": "Playwright Stage 4E high-risk semantic sequence"
+    },
+    {
+      "id": "S4E-HR-09-IMMUTABLE-LOG",
+      "status": "pass",
+      "expected": "配置、权限、风险、内容发布与审计结果可由浏览器动作观察，并保留历史快照。",
+      "actual": {
+        "logId": "AUD-IMMUTABLE-0001",
+        "immutable": true,
+        "viewAuditId": "AUD-S4E-00001"
+      },
+      "startedAt": "2026-08-02T08:12:44.672Z",
+      "finishedAt": "2026-08-02T08:12:45.313Z",
+      "validator": "Playwright Stage 4E high-risk semantic sequence"
+    },
+    {
+      "id": "S4E-HR-10-MAP-PRIVACY",
+      "status": "pass",
+      "expected": "配置、权限、风险、内容发布与审计结果可由浏览器动作观察，并保留历史快照。",
+      "actual": {
+        "publicRadiusKm": 1,
+        "publicFields": [
+          "公开名称",
+          "评分",
+          "模糊距离"
+        ],
+        "hiddenFields": [
+          "手机号",
+          "微信号",
+          "精确坐标"
+        ],
+        "chatContactAllowed": true
+      },
+      "startedAt": "2026-08-02T08:12:45.313Z",
+      "finishedAt": "2026-08-02T08:12:46.281Z",
+      "validator": "Playwright Stage 4E high-risk semantic sequence"
+    },
+    {
+      "id": "S4E-HR-11-STAGE-PAYMENT-SNAPSHOT",
+      "status": "pass",
+      "expected": "配置、权限、风险、内容发布与审计结果可由浏览器动作观察，并保留历史快照。",
+      "actual": {
+        "newRuleVersion": 9,
+        "ratios": [
+          30,
+          50,
+          20
+        ],
+        "historicalSnapshot": {
+          "id": "PAYMENT-SNAPSHOT-MO-CD-001",
+          "ruleVersion": 8,
+          "ratios": [
+            30,
+            50,
+            20
+          ]
+        }
+      },
+      "startedAt": "2026-08-02T08:12:46.281Z",
+      "finishedAt": "2026-08-02T08:12:46.601Z",
+      "validator": "Playwright Stage 4E high-risk semantic sequence"
+    },
+    {
+      "id": "S4E-HR-12-SERVICE-FEE-SNAPSHOT",
+      "status": "pass",
+      "expected": "配置、权限、风险、内容发布与审计结果可由浏览器动作观察，并保留历史快照。",
+      "actual": {
+        "newRuleVersion": 10,
+        "rate": 8,
+        "historicalSnapshot": {
+          "id": "FEE-SNAPSHOT-WO-CD-001",
+          "ruleVersion": 9,
+          "rate": 8
+        }
+      },
+      "startedAt": "2026-08-02T08:12:46.601Z",
+      "finishedAt": "2026-08-02T08:12:46.930Z",
+      "validator": "Playwright Stage 4E high-risk semantic sequence"
+    },
+    {
+      "id": "S4E-HR-13-PROMOTION-WITHDRAWAL-CLAWBACK",
+      "status": "pass",
+      "expected": "配置、权限、风险、内容发布与审计结果可由浏览器动作观察，并保留历史快照。",
+      "actual": {
+        "bindingDays": 90,
+        "maxLevels": 2,
+        "minimumWithdrawalCents": 10000,
+        "clawbackShortage": "receivable-and-manual-review",
+        "historicalSnapshot": {
+          "id": "PROMO-SNAPSHOT-PO-CD-001",
+          "ruleVersion": 11,
+          "bindingDays": 90,
+          "maxLevels": 2
+        }
+      },
+      "startedAt": "2026-08-02T08:12:46.930Z",
+      "finishedAt": "2026-08-02T08:12:47.585Z",
+      "validator": "Playwright Stage 4E high-risk semantic sequence"
+    },
+    {
+      "id": "S4E-HR-14-MESSAGE-TEMPLATE-VARIABLE",
+      "status": "pass",
+      "expected": "配置、权限、风险、内容发布与审计结果可由浏览器动作观察，并保留历史快照。",
+      "actual": {
+        "templateId": "MSG-TPL-CD-V7",
+        "variablesValid": true,
+        "failedDraftRecovered": true,
+        "contactMessagesAllowed": true,
+        "delivery": "local-simulation"
+      },
+      "startedAt": "2026-08-02T08:12:47.585Z",
+      "finishedAt": "2026-08-02T08:12:48.498Z",
+      "validator": "Playwright Stage 4E high-risk semantic sequence"
+    },
+    {
+      "id": "S4E-HR-15-BULK-PARTIAL-FAILURE",
+      "status": "pass",
+      "expected": "配置、权限、风险、内容发布与审计结果可由浏览器动作观察，并保留历史快照。",
+      "actual": {
+        "id": "BULK-S4E-0001",
+        "selected": 4,
+        "eligible": 2,
+        "succeeded": 2,
+        "failed": 2,
+        "failures": [
+          {
+            "id": "CFG-02",
+            "reason": "并发版本冲突"
+          },
+          {
+            "id": "CFG-04",
+            "reason": "城市数据范围无权限"
+          }
+        ]
+      },
+      "startedAt": "2026-08-02T08:12:48.498Z",
+      "finishedAt": "2026-08-02T08:12:48.812Z",
+      "validator": "Playwright Stage 4E high-risk semantic sequence"
+    }
+  ]
+}

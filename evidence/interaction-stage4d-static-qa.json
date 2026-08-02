@@ -1,0 +1,397 @@
+{
+  "schemaVersion": "1.0",
+  "stage": "interaction-stage-4d-admin-static",
+  "generatedAt": "2026-08-02T06:42:53.665Z",
+  "summary": {
+    "passed": 28,
+    "failed": 0
+  },
+  "counts": {
+    "pages": 16,
+    "scenarios": 142,
+    "materialControls": 509,
+    "stage4dNewPass": 509,
+    "stage4dHighRiskPass": 14,
+    "fullProductImplementedControls": 3758,
+    "fullProductPendingControls": 479,
+    "fullProductRuntimePass": 3766,
+    "fullProductRuntimeNotRun": 479,
+    "fullyImplementedPages": 186,
+    "incompletePages": 17
+  },
+  "recovery": {
+    "path": "evidence/baselines/2.4.0-interaction-stage4c-admin-candidate-source.zip",
+    "sha256": "bb63aab6c661f42c75ecb29c86a77dc53ad6ee1a256ee8305d8fd5fe01bf2849",
+    "bytes": 23754813
+  },
+  "checks": [
+    {
+      "id": "S4D-VERSION",
+      "status": "pass",
+      "actual": "2.5.0-interaction-stage4d-admin-candidate",
+      "expected": "2.5.0-interaction-stage4d-admin-candidate"
+    },
+    {
+      "id": "S4D-SCOPE",
+      "status": "pass",
+      "actual": {
+        "pages": 16,
+        "scenarios": 142,
+        "controls": 509
+      },
+      "expected": {
+        "pages": 16,
+        "scenarios": 142,
+        "controls": 509
+      }
+    },
+    {
+      "id": "S4D-RETIRED-A10-04",
+      "status": "pass",
+      "actual": {
+        "legacyId": "A-10-04",
+        "aliasTarget": "A-08-05",
+        "type": "retired-duplicate",
+        "note": "待发货后退款不再作为独立客服页面；退款审核、执行、失败恢复与渠道结果唯一真源为A-08-05，售后页仅保留引用。"
+      },
+      "expected": {
+        "retired": true,
+        "aliasTarget": "A-08-05"
+      }
+    },
+    {
+      "id": "S4D-SCOPE-PAGES",
+      "status": "pass",
+      "actual": {
+        "fully-implemented-evidence-derived": 16
+      },
+      "expected": {
+        "fully-implemented-evidence-derived": 16
+      }
+    },
+    {
+      "id": "S4D-SCOPE-CONTROLS",
+      "status": "pass",
+      "actual": {
+        "implemented-evidence-derived": 509
+      },
+      "expected": {
+        "implemented-evidence-derived": 509
+      }
+    },
+    {
+      "id": "S4D-CONTRACT-MAP",
+      "status": "pass",
+      "actual": {
+        "tests": 509,
+        "mapped": 509,
+        "missing": 0,
+        "duplicates": 0
+      },
+      "expected": {
+        "tests": 509,
+        "mapped": 509,
+        "missing": 0,
+        "duplicates": 0
+      }
+    },
+    {
+      "id": "S4D-RUNTIME",
+      "status": "pass",
+      "actual": {
+        "pass": 509,
+        "fail": 0
+      },
+      "expected": {
+        "pass": 509,
+        "fail": 0
+      }
+    },
+    {
+      "id": "S4D-HIGH-RISK",
+      "status": "pass",
+      "actual": {
+        "pass": 14,
+        "fail": 0
+      },
+      "expected": {
+        "pass": 14,
+        "fail": 0
+      }
+    },
+    {
+      "id": "S4D-BROWSER",
+      "status": "pass",
+      "actual": {
+        "pages": 16,
+        "viewport": 64,
+        "surfaces": 5,
+        "fail": 0,
+        "console": 0,
+        "pageErrors": 0,
+        "http": 0
+      },
+      "expected": {
+        "pages": 16,
+        "viewport": 64,
+        "surfaces": 5,
+        "fail": 0
+      }
+    },
+    {
+      "id": "S4D-REGRESSION-STAGE1",
+      "status": "pass",
+      "actual": {
+        "pass": 59,
+        "fail": 0
+      },
+      "expected": {
+        "pass": 59,
+        "fail": 0
+      }
+    },
+    {
+      "id": "S4D-REGRESSION-STAGE2",
+      "status": "pass",
+      "actual": {
+        "core": 470,
+        "risk": 18,
+        "fail": 0
+      },
+      "expected": {
+        "core": 470,
+        "risk": 18,
+        "fail": 0
+      }
+    },
+    {
+      "id": "S4D-REGRESSION-STAGE3",
+      "status": "pass",
+      "actual": {
+        "core": 285,
+        "risk": 10,
+        "fail": 0
+      },
+      "expected": {
+        "core": 285,
+        "risk": 10,
+        "fail": 0
+      }
+    },
+    {
+      "id": "S4D-REGRESSION-STAGE4A",
+      "status": "pass",
+      "actual": {
+        "core": 664,
+        "risk": 11,
+        "fail": 0
+      },
+      "expected": {
+        "core": 664,
+        "risk": 11,
+        "fail": 0
+      }
+    },
+    {
+      "id": "S4D-REGRESSION-STAGE4B",
+      "status": "pass",
+      "actual": {
+        "core": 910,
+        "risk": 12,
+        "fail": 0
+      },
+      "expected": {
+        "core": 910,
+        "risk": 12,
+        "fail": 0
+      }
+    },
+    {
+      "id": "S4D-REGRESSION-STAGE4C",
+      "status": "pass",
+      "actual": {
+        "core": 869,
+        "risk": 14,
+        "fail": 0
+      },
+      "expected": {
+        "core": 869,
+        "risk": 14,
+        "fail": 0
+      }
+    },
+    {
+      "id": "S4D-PRODUCT-COUNTS",
+      "status": "pass",
+      "actual": {
+        "implemented-evidence-derived": 3758,
+        "interaction-pending": 479
+      },
+      "expected": {
+        "implemented-evidence-derived": 3758,
+        "interaction-pending": 479
+      }
+    },
+    {
+      "id": "S4D-RUNTIME-COUNTS",
+      "status": "pass",
+      "actual": {
+        "not-run": 479,
+        "pass": 3766
+      },
+      "expected": {
+        "pass": 3766,
+        "not-run": 479
+      }
+    },
+    {
+      "id": "S4D-PAGE-COUNTS",
+      "status": "pass",
+      "actual": {
+        "implemented": 186,
+        "incomplete": 17
+      },
+      "expected": {
+        "implemented": 186,
+        "incomplete": 17
+      }
+    },
+    {
+      "id": "S4D-LATER-BOUNDARY",
+      "status": "pass",
+      "actual": {
+        "pages": 17,
+        "controls": 479,
+        "pageStatus": {
+          "interaction-pending": 17
+        },
+        "controlStatus": {
+          "interaction-pending": 479
+        }
+      },
+      "expected": {
+        "pages": 17,
+        "controls": 479,
+        "pending": true
+      }
+    },
+    {
+      "id": "S4D-FLOWS",
+      "status": "pass",
+      "actual": [
+        "S4D-FLOW-CONVERSATION-TICKET",
+        "S4D-FLOW-AFTERSALES-RESPONSIBILITY",
+        "S4D-FLOW-REMEDIATION-REACCEPTANCE",
+        "S4D-FLOW-DISPUTE-COMPENSATION"
+      ],
+      "expected": 4
+    },
+    {
+      "id": "S4D-STATE-MACHINES",
+      "status": "pass",
+      "actual": [
+        "SM-CONVERSATION-S4D",
+        "SM-SUPPORT-TICKET-S4D",
+        "SM-AFTER-SALES-CASE-S4D",
+        "SM-RESPONSIBILITY-S4D",
+        "SM-REMEDIATION-S4D",
+        "SM-REACCEPTANCE-S4D",
+        "SM-DISPUTE-S4D",
+        "SM-WARRANTY-S4D",
+        "SM-COMPENSATION-RECOVERY-S4D"
+      ],
+      "expected": 9
+    },
+    {
+      "id": "S4D-ACCEPTANCE",
+      "status": "pass",
+      "actual": 509,
+      "expected": 509
+    },
+    {
+      "id": "S4D-UNIQUE",
+      "status": "pass",
+      "actual": {
+        "pages": true,
+        "controls": true,
+        "tests": true
+      },
+      "expected": true
+    },
+    {
+      "id": "S4D-RECOVERY",
+      "status": "pass",
+      "actual": {
+        "path": "evidence/baselines/2.4.0-interaction-stage4c-admin-candidate-source.zip",
+        "sha256": "bb63aab6c661f42c75ecb29c86a77dc53ad6ee1a256ee8305d8fd5fe01bf2849",
+        "bytes": 23754813
+      },
+      "expected": "exists with SHA-256"
+    },
+    {
+      "id": "S4D-UTF8",
+      "status": "pass",
+      "actual": [],
+      "expected": []
+    },
+    {
+      "id": "S4D-RESPONSIBILITY",
+      "status": "pass",
+      "actual": {
+        "product-quality": "platform",
+        "platform-measurement": "platform",
+        "user-self-measurement": "customer",
+        "installation-quality": "worker"
+      },
+      "expected": {
+        "product": "platform",
+        "platformMeasurement": "platform",
+        "userSelfMeasurement": "customer",
+        "installation": "worker"
+      }
+    },
+    {
+      "id": "S4D-REMEDIATION-DISPUTE",
+      "status": "pass",
+      "actual": {
+        "remediation": {
+          "remediationId": "RR-CD-260802-02",
+          "roundNo": 2,
+          "maxRounds": 2,
+          "timeoutEscalated": true
+        },
+        "dispute": {
+          "disputeId": "DSP-CD-001",
+          "frozenEvidenceIds": [
+            "EVD-PROD-001",
+            "EVD-MEAS-001",
+            "EVD-INST-001",
+            "EVD-CHAT-001"
+          ],
+          "status": "pending-dual-approval",
+          "selfApprovalPrevented": true
+        }
+      },
+      "expected": {
+        "maxRounds": 2,
+        "evidenceFrozen": true,
+        "selfApprovalPrevented": true
+      }
+    },
+    {
+      "id": "S4D-COMPENSATION",
+      "status": "pass",
+      "actual": {
+        "compensationId": "COMPEN-CD-001",
+        "recoveryId": "RECOVERY-CD-001",
+        "receivableCents": 30000,
+        "conserved": true,
+        "duplicatePrevented": true
+      },
+      "expected": {
+        "conserved": true,
+        "receivableCents": 30000
+      }
+    }
+  ]
+}

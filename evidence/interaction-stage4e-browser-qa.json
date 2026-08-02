@@ -1,0 +1,1006 @@
+{
+  "schemaVersion": "1.0",
+  "stage": "interaction-stage-4e-admin-content-system",
+  "generatedAt": "2026-08-02T08:13:16.496Z",
+  "pageCount": 17,
+  "viewportChecks": 68,
+  "surfaceChecks": 5,
+  "checks": [
+    {
+      "pageId": "A-11-01",
+      "viewport": 1280,
+      "runtime": "interaction-stage-4e-admin",
+      "metrics": {
+        "clientWidth": 1438,
+        "scrollWidth": 1438,
+        "clientHeight": 900,
+        "scrollHeight": 900,
+        "bound": "29"
+      },
+      "status": "pass"
+    },
+    {
+      "pageId": "A-11-01",
+      "viewport": 1440,
+      "runtime": "interaction-stage-4e-admin",
+      "metrics": {
+        "clientWidth": 1438,
+        "scrollWidth": 1438,
+        "clientHeight": 900,
+        "scrollHeight": 900,
+        "bound": "29"
+      },
+      "status": "pass"
+    },
+    {
+      "pageId": "A-11-01",
+      "viewport": 1600,
+      "runtime": "interaction-stage-4e-admin",
+      "metrics": {
+        "clientWidth": 1438,
+        "scrollWidth": 1438,
+        "clientHeight": 900,
+        "scrollHeight": 900,
+        "bound": "29"
+      },
+      "status": "pass"
+    },
+    {
+      "pageId": "A-11-01",
+      "viewport": 1920,
+      "runtime": "interaction-stage-4e-admin",
+      "metrics": {
+        "clientWidth": 1438,
+        "scrollWidth": 1438,
+        "clientHeight": 900,
+        "scrollHeight": 900,
+        "bound": "29"
+      },
+      "status": "pass"
+    },
+    {
+      "pageId": "A-11-02",
+      "viewport": 1280,
+      "runtime": "interaction-stage-4e-admin",
+      "metrics": {
+        "clientWidth": 1438,
+        "scrollWidth": 1438,
+        "clientHeight": 900,
+        "scrollHeight": 900,
+        "bound": "29"
+      },
+      "status": "pass"
+    },
+    {
+      "pageId": "A-11-02",
+      "viewport": 1440,
+      "runtime": "interaction-stage-4e-admin",
+      "metrics": {
+        "clientWidth": 1438,
+        "scrollWidth": 1438,
+        "clientHeight": 900,
+        "scrollHeight": 900,
+        "bound": "29"
+      },
+      "status": "pass"
+    },
+    {
+      "pageId": "A-11-02",
+      "viewport": 1600,
+      "runtime": "interaction-stage-4e-admin",
+      "metrics": {
+        "clientWidth": 1438,
+        "scrollWidth": 1438,
+        "clientHeight": 900,
+        "scrollHeight": 900,
+        "bound": "29"
+      },
+      "status": "pass"
+    },
+    {
+      "pageId": "A-11-02",
+      "viewport": 1920,
+      "runtime": "interaction-stage-4e-admin",
+      "metrics": {
+        "clientWidth": 1438,
+        "scrollWidth": 1438,
+        "clientHeight": 900,
+        "scrollHeight": 900,
+        "bound": "29"
+      },
+      "status": "pass"
+    },
+    {
+      "pageId": "A-11-03",
+      "viewport": 1280,
+      "runtime": "interaction-stage-4e-admin",
+      "metrics": {
+        "clientWidth": 1438,
+        "scrollWidth": 1438,
+        "clientHeight": 900,
+        "scrollHeight": 900,
+        "bound": "29"
+      },
+      "status": "pass"
+    },
+    {
+      "pageId": "A-11-03",
+      "viewport": 1440,
+      "runtime": "interaction-stage-4e-admin",
+      "metrics": {
+        "clientWidth": 1438,
+        "scrollWidth": 1438,
+        "clientHeight": 900,
+        "scrollHeight": 900,
+        "bound": "29"
+      },
+      "status": "pass"
+    },
+    {
+      "pageId": "A-11-03",
+      "viewport": 1600,
+      "runtime": "interaction-stage-4e-admin",
+      "metrics": {
+        "clientWidth": 1438,
+        "scrollWidth": 1438,
+        "clientHeight": 900,
+        "scrollHeight": 900,
+        "bound": "29"
+      },
+      "status": "pass"
+    },
+    {
+      "pageId": "A-11-03",
+      "viewport": 1920,
+      "runtime": "interaction-stage-4e-admin",
+      "metrics": {
+        "clientWidth": 1438,
+        "scrollWidth": 1438,
+        "clientHeight": 900,
+        "scrollHeight": 900,
+        "bound": "29"
+      },
+      "status": "pass"
+    },
+    {
+      "pageId": "A-11-04",
+      "viewport": 1280,
+      "runtime": "interaction-stage-4e-admin",
+      "metrics": {
+        "clientWidth": 1438,
+        "scrollWidth": 1438,
+        "clientHeight": 900,
+        "scrollHeight": 900,
+        "bound": "29"
+      },
+      "status": "pass"
+    },
+    {
+      "pageId": "A-11-04",
+      "viewport": 1440,
+      "runtime": "interaction-stage-4e-admin",
+      "metrics": {
+        "clientWidth": 1438,
+        "scrollWidth": 1438,
+        "clientHeight": 900,
+        "scrollHeight": 900,
+        "bound": "29"
+      },
+      "status": "pass"
+    },
+    {
+      "pageId": "A-11-04",
+      "viewport": 1600,
+      "runtime": "interaction-stage-4e-admin",
+      "metrics": {
+        "clientWidth": 1438,
+        "scrollWidth": 1438,
+        "clientHeight": 900,
+        "scrollHeight": 900,
+        "bound": "29"
+      },
+      "status": "pass"
+    },
+    {
+      "pageId": "A-11-04",
+      "viewport": 1920,
+      "runtime": "interaction-stage-4e-admin",
+      "metrics": {
+        "clientWidth": 1438,
+        "scrollWidth": 1438,
+        "clientHeight": 900,
+        "scrollHeight": 900,
+        "bound": "29"
+      },
+      "status": "pass"
+    },
+    {
+      "pageId": "A-11-05",
+      "viewport": 1280,
+      "runtime": "interaction-stage-4e-admin",
+      "metrics": {
+        "clientWidth": 1438,
+        "scrollWidth": 1438,
+        "clientHeight": 900,
+        "scrollHeight": 900,
+        "bound": "30"
+      },
+      "status": "pass"
+    },
+    {
+      "pageId": "A-11-05",
+      "viewport": 1440,
+      "runtime": "interaction-stage-4e-admin",
+      "metrics": {
+        "clientWidth": 1438,
+        "scrollWidth": 1438,
+        "clientHeight": 900,
+        "scrollHeight": 900,
+        "bound": "30"
+      },
+      "status": "pass"
+    },
+    {
+      "pageId": "A-11-05",
+      "viewport": 1600,
+      "runtime": "interaction-stage-4e-admin",
+      "metrics": {
+        "clientWidth": 1438,
+        "scrollWidth": 1438,
+        "clientHeight": 900,
+        "scrollHeight": 900,
+        "bound": "30"
+      },
+      "status": "pass"
+    },
+    {
+      "pageId": "A-11-05",
+      "viewport": 1920,
+      "runtime": "interaction-stage-4e-admin",
+      "metrics": {
+        "clientWidth": 1438,
+        "scrollWidth": 1438,
+        "clientHeight": 900,
+        "scrollHeight": 900,
+        "bound": "30"
+      },
+      "status": "pass"
+    },
+    {
+      "pageId": "A-12-01",
+      "viewport": 1280,
+      "runtime": "interaction-stage-4e-admin",
+      "metrics": {
+        "clientWidth": 1438,
+        "scrollWidth": 1438,
+        "clientHeight": 898,
+        "scrollHeight": 898,
+        "bound": "18"
+      },
+      "status": "pass"
+    },
+    {
+      "pageId": "A-12-01",
+      "viewport": 1440,
+      "runtime": "interaction-stage-4e-admin",
+      "metrics": {
+        "clientWidth": 1438,
+        "scrollWidth": 1438,
+        "clientHeight": 898,
+        "scrollHeight": 898,
+        "bound": "18"
+      },
+      "status": "pass"
+    },
+    {
+      "pageId": "A-12-01",
+      "viewport": 1600,
+      "runtime": "interaction-stage-4e-admin",
+      "metrics": {
+        "clientWidth": 1438,
+        "scrollWidth": 1438,
+        "clientHeight": 898,
+        "scrollHeight": 898,
+        "bound": "18"
+      },
+      "status": "pass"
+    },
+    {
+      "pageId": "A-12-01",
+      "viewport": 1920,
+      "runtime": "interaction-stage-4e-admin",
+      "metrics": {
+        "clientWidth": 1438,
+        "scrollWidth": 1438,
+        "clientHeight": 898,
+        "scrollHeight": 898,
+        "bound": "18"
+      },
+      "status": "pass"
+    },
+    {
+      "pageId": "A-12-02",
+      "viewport": 1280,
+      "runtime": "interaction-stage-4e-admin",
+      "metrics": {
+        "clientWidth": 1438,
+        "scrollWidth": 1438,
+        "clientHeight": 900,
+        "scrollHeight": 900,
+        "bound": "29"
+      },
+      "status": "pass"
+    },
+    {
+      "pageId": "A-12-02",
+      "viewport": 1440,
+      "runtime": "interaction-stage-4e-admin",
+      "metrics": {
+        "clientWidth": 1438,
+        "scrollWidth": 1438,
+        "clientHeight": 900,
+        "scrollHeight": 900,
+        "bound": "29"
+      },
+      "status": "pass"
+    },
+    {
+      "pageId": "A-12-02",
+      "viewport": 1600,
+      "runtime": "interaction-stage-4e-admin",
+      "metrics": {
+        "clientWidth": 1438,
+        "scrollWidth": 1438,
+        "clientHeight": 900,
+        "scrollHeight": 900,
+        "bound": "29"
+      },
+      "status": "pass"
+    },
+    {
+      "pageId": "A-12-02",
+      "viewport": 1920,
+      "runtime": "interaction-stage-4e-admin",
+      "metrics": {
+        "clientWidth": 1438,
+        "scrollWidth": 1438,
+        "clientHeight": 900,
+        "scrollHeight": 900,
+        "bound": "29"
+      },
+      "status": "pass"
+    },
+    {
+      "pageId": "A-12-03",
+      "viewport": 1280,
+      "runtime": "interaction-stage-4e-admin",
+      "metrics": {
+        "clientWidth": 1438,
+        "scrollWidth": 1438,
+        "clientHeight": 900,
+        "scrollHeight": 900,
+        "bound": "28"
+      },
+      "status": "pass"
+    },
+    {
+      "pageId": "A-12-03",
+      "viewport": 1440,
+      "runtime": "interaction-stage-4e-admin",
+      "metrics": {
+        "clientWidth": 1438,
+        "scrollWidth": 1438,
+        "clientHeight": 900,
+        "scrollHeight": 900,
+        "bound": "28"
+      },
+      "status": "pass"
+    },
+    {
+      "pageId": "A-12-03",
+      "viewport": 1600,
+      "runtime": "interaction-stage-4e-admin",
+      "metrics": {
+        "clientWidth": 1438,
+        "scrollWidth": 1438,
+        "clientHeight": 900,
+        "scrollHeight": 900,
+        "bound": "28"
+      },
+      "status": "pass"
+    },
+    {
+      "pageId": "A-12-03",
+      "viewport": 1920,
+      "runtime": "interaction-stage-4e-admin",
+      "metrics": {
+        "clientWidth": 1438,
+        "scrollWidth": 1438,
+        "clientHeight": 900,
+        "scrollHeight": 900,
+        "bound": "28"
+      },
+      "status": "pass"
+    },
+    {
+      "pageId": "A-12-04",
+      "viewport": 1280,
+      "runtime": "interaction-stage-4e-admin",
+      "metrics": {
+        "clientWidth": 1438,
+        "scrollWidth": 1438,
+        "clientHeight": 900,
+        "scrollHeight": 900,
+        "bound": "29"
+      },
+      "status": "pass"
+    },
+    {
+      "pageId": "A-12-04",
+      "viewport": 1440,
+      "runtime": "interaction-stage-4e-admin",
+      "metrics": {
+        "clientWidth": 1438,
+        "scrollWidth": 1438,
+        "clientHeight": 900,
+        "scrollHeight": 900,
+        "bound": "29"
+      },
+      "status": "pass"
+    },
+    {
+      "pageId": "A-12-04",
+      "viewport": 1600,
+      "runtime": "interaction-stage-4e-admin",
+      "metrics": {
+        "clientWidth": 1438,
+        "scrollWidth": 1438,
+        "clientHeight": 900,
+        "scrollHeight": 900,
+        "bound": "29"
+      },
+      "status": "pass"
+    },
+    {
+      "pageId": "A-12-04",
+      "viewport": 1920,
+      "runtime": "interaction-stage-4e-admin",
+      "metrics": {
+        "clientWidth": 1438,
+        "scrollWidth": 1438,
+        "clientHeight": 900,
+        "scrollHeight": 900,
+        "bound": "29"
+      },
+      "status": "pass"
+    },
+    {
+      "pageId": "A-12-05",
+      "viewport": 1280,
+      "runtime": "interaction-stage-4e-admin",
+      "metrics": {
+        "clientWidth": 1438,
+        "scrollWidth": 1438,
+        "clientHeight": 900,
+        "scrollHeight": 900,
+        "bound": "29"
+      },
+      "status": "pass"
+    },
+    {
+      "pageId": "A-12-05",
+      "viewport": 1440,
+      "runtime": "interaction-stage-4e-admin",
+      "metrics": {
+        "clientWidth": 1438,
+        "scrollWidth": 1438,
+        "clientHeight": 900,
+        "scrollHeight": 900,
+        "bound": "29"
+      },
+      "status": "pass"
+    },
+    {
+      "pageId": "A-12-05",
+      "viewport": 1600,
+      "runtime": "interaction-stage-4e-admin",
+      "metrics": {
+        "clientWidth": 1438,
+        "scrollWidth": 1438,
+        "clientHeight": 900,
+        "scrollHeight": 900,
+        "bound": "29"
+      },
+      "status": "pass"
+    },
+    {
+      "pageId": "A-12-05",
+      "viewport": 1920,
+      "runtime": "interaction-stage-4e-admin",
+      "metrics": {
+        "clientWidth": 1438,
+        "scrollWidth": 1438,
+        "clientHeight": 900,
+        "scrollHeight": 900,
+        "bound": "29"
+      },
+      "status": "pass"
+    },
+    {
+      "pageId": "A-12-06",
+      "viewport": 1280,
+      "runtime": "interaction-stage-4e-admin",
+      "metrics": {
+        "clientWidth": 1438,
+        "scrollWidth": 1438,
+        "clientHeight": 898,
+        "scrollHeight": 898,
+        "bound": "17"
+      },
+      "status": "pass"
+    },
+    {
+      "pageId": "A-12-06",
+      "viewport": 1440,
+      "runtime": "interaction-stage-4e-admin",
+      "metrics": {
+        "clientWidth": 1438,
+        "scrollWidth": 1438,
+        "clientHeight": 898,
+        "scrollHeight": 898,
+        "bound": "17"
+      },
+      "status": "pass"
+    },
+    {
+      "pageId": "A-12-06",
+      "viewport": 1600,
+      "runtime": "interaction-stage-4e-admin",
+      "metrics": {
+        "clientWidth": 1438,
+        "scrollWidth": 1438,
+        "clientHeight": 898,
+        "scrollHeight": 898,
+        "bound": "17"
+      },
+      "status": "pass"
+    },
+    {
+      "pageId": "A-12-06",
+      "viewport": 1920,
+      "runtime": "interaction-stage-4e-admin",
+      "metrics": {
+        "clientWidth": 1438,
+        "scrollWidth": 1438,
+        "clientHeight": 898,
+        "scrollHeight": 898,
+        "bound": "17"
+      },
+      "status": "pass"
+    },
+    {
+      "pageId": "A-12-07",
+      "viewport": 1280,
+      "runtime": "interaction-stage-4e-admin",
+      "metrics": {
+        "clientWidth": 1438,
+        "scrollWidth": 1438,
+        "clientHeight": 900,
+        "scrollHeight": 900,
+        "bound": "29"
+      },
+      "status": "pass"
+    },
+    {
+      "pageId": "A-12-07",
+      "viewport": 1440,
+      "runtime": "interaction-stage-4e-admin",
+      "metrics": {
+        "clientWidth": 1438,
+        "scrollWidth": 1438,
+        "clientHeight": 900,
+        "scrollHeight": 900,
+        "bound": "29"
+      },
+      "status": "pass"
+    },
+    {
+      "pageId": "A-12-07",
+      "viewport": 1600,
+      "runtime": "interaction-stage-4e-admin",
+      "metrics": {
+        "clientWidth": 1438,
+        "scrollWidth": 1438,
+        "clientHeight": 900,
+        "scrollHeight": 900,
+        "bound": "29"
+      },
+      "status": "pass"
+    },
+    {
+      "pageId": "A-12-07",
+      "viewport": 1920,
+      "runtime": "interaction-stage-4e-admin",
+      "metrics": {
+        "clientWidth": 1438,
+        "scrollWidth": 1438,
+        "clientHeight": 900,
+        "scrollHeight": 900,
+        "bound": "29"
+      },
+      "status": "pass"
+    },
+    {
+      "pageId": "A-12-08",
+      "viewport": 1280,
+      "runtime": "interaction-stage-4e-admin",
+      "metrics": {
+        "clientWidth": 1438,
+        "scrollWidth": 1438,
+        "clientHeight": 900,
+        "scrollHeight": 900,
+        "bound": "31"
+      },
+      "status": "pass"
+    },
+    {
+      "pageId": "A-12-08",
+      "viewport": 1440,
+      "runtime": "interaction-stage-4e-admin",
+      "metrics": {
+        "clientWidth": 1438,
+        "scrollWidth": 1438,
+        "clientHeight": 900,
+        "scrollHeight": 900,
+        "bound": "31"
+      },
+      "status": "pass"
+    },
+    {
+      "pageId": "A-12-08",
+      "viewport": 1600,
+      "runtime": "interaction-stage-4e-admin",
+      "metrics": {
+        "clientWidth": 1438,
+        "scrollWidth": 1438,
+        "clientHeight": 900,
+        "scrollHeight": 900,
+        "bound": "31"
+      },
+      "status": "pass"
+    },
+    {
+      "pageId": "A-12-08",
+      "viewport": 1920,
+      "runtime": "interaction-stage-4e-admin",
+      "metrics": {
+        "clientWidth": 1438,
+        "scrollWidth": 1438,
+        "clientHeight": 900,
+        "scrollHeight": 900,
+        "bound": "31"
+      },
+      "status": "pass"
+    },
+    {
+      "pageId": "A-12-09",
+      "viewport": 1280,
+      "runtime": "interaction-stage-4e-admin",
+      "metrics": {
+        "clientWidth": 1438,
+        "scrollWidth": 1438,
+        "clientHeight": 900,
+        "scrollHeight": 900,
+        "bound": "30"
+      },
+      "status": "pass"
+    },
+    {
+      "pageId": "A-12-09",
+      "viewport": 1440,
+      "runtime": "interaction-stage-4e-admin",
+      "metrics": {
+        "clientWidth": 1438,
+        "scrollWidth": 1438,
+        "clientHeight": 900,
+        "scrollHeight": 900,
+        "bound": "30"
+      },
+      "status": "pass"
+    },
+    {
+      "pageId": "A-12-09",
+      "viewport": 1600,
+      "runtime": "interaction-stage-4e-admin",
+      "metrics": {
+        "clientWidth": 1438,
+        "scrollWidth": 1438,
+        "clientHeight": 900,
+        "scrollHeight": 900,
+        "bound": "30"
+      },
+      "status": "pass"
+    },
+    {
+      "pageId": "A-12-09",
+      "viewport": 1920,
+      "runtime": "interaction-stage-4e-admin",
+      "metrics": {
+        "clientWidth": 1438,
+        "scrollWidth": 1438,
+        "clientHeight": 900,
+        "scrollHeight": 900,
+        "bound": "30"
+      },
+      "status": "pass"
+    },
+    {
+      "pageId": "A-12-10",
+      "viewport": 1280,
+      "runtime": "interaction-stage-4e-admin",
+      "metrics": {
+        "clientWidth": 1438,
+        "scrollWidth": 1438,
+        "clientHeight": 900,
+        "scrollHeight": 900,
+        "bound": "35"
+      },
+      "status": "pass"
+    },
+    {
+      "pageId": "A-12-10",
+      "viewport": 1440,
+      "runtime": "interaction-stage-4e-admin",
+      "metrics": {
+        "clientWidth": 1438,
+        "scrollWidth": 1438,
+        "clientHeight": 900,
+        "scrollHeight": 900,
+        "bound": "35"
+      },
+      "status": "pass"
+    },
+    {
+      "pageId": "A-12-10",
+      "viewport": 1600,
+      "runtime": "interaction-stage-4e-admin",
+      "metrics": {
+        "clientWidth": 1438,
+        "scrollWidth": 1438,
+        "clientHeight": 900,
+        "scrollHeight": 900,
+        "bound": "35"
+      },
+      "status": "pass"
+    },
+    {
+      "pageId": "A-12-10",
+      "viewport": 1920,
+      "runtime": "interaction-stage-4e-admin",
+      "metrics": {
+        "clientWidth": 1438,
+        "scrollWidth": 1438,
+        "clientHeight": 900,
+        "scrollHeight": 900,
+        "bound": "35"
+      },
+      "status": "pass"
+    },
+    {
+      "pageId": "A-12-11",
+      "viewport": 1280,
+      "runtime": "interaction-stage-4e-admin",
+      "metrics": {
+        "clientWidth": 1438,
+        "scrollWidth": 1438,
+        "clientHeight": 900,
+        "scrollHeight": 900,
+        "bound": "29"
+      },
+      "status": "pass"
+    },
+    {
+      "pageId": "A-12-11",
+      "viewport": 1440,
+      "runtime": "interaction-stage-4e-admin",
+      "metrics": {
+        "clientWidth": 1438,
+        "scrollWidth": 1438,
+        "clientHeight": 900,
+        "scrollHeight": 900,
+        "bound": "29"
+      },
+      "status": "pass"
+    },
+    {
+      "pageId": "A-12-11",
+      "viewport": 1600,
+      "runtime": "interaction-stage-4e-admin",
+      "metrics": {
+        "clientWidth": 1438,
+        "scrollWidth": 1438,
+        "clientHeight": 900,
+        "scrollHeight": 900,
+        "bound": "29"
+      },
+      "status": "pass"
+    },
+    {
+      "pageId": "A-12-11",
+      "viewport": 1920,
+      "runtime": "interaction-stage-4e-admin",
+      "metrics": {
+        "clientWidth": 1438,
+        "scrollWidth": 1438,
+        "clientHeight": 900,
+        "scrollHeight": 900,
+        "bound": "29"
+      },
+      "status": "pass"
+    },
+    {
+      "pageId": "A-12-12",
+      "viewport": 1280,
+      "runtime": "interaction-stage-4e-admin",
+      "metrics": {
+        "clientWidth": 1438,
+        "scrollWidth": 1438,
+        "clientHeight": 900,
+        "scrollHeight": 900,
+        "bound": "29"
+      },
+      "status": "pass"
+    },
+    {
+      "pageId": "A-12-12",
+      "viewport": 1440,
+      "runtime": "interaction-stage-4e-admin",
+      "metrics": {
+        "clientWidth": 1438,
+        "scrollWidth": 1438,
+        "clientHeight": 900,
+        "scrollHeight": 900,
+        "bound": "29"
+      },
+      "status": "pass"
+    },
+    {
+      "pageId": "A-12-12",
+      "viewport": 1600,
+      "runtime": "interaction-stage-4e-admin",
+      "metrics": {
+        "clientWidth": 1438,
+        "scrollWidth": 1438,
+        "clientHeight": 900,
+        "scrollHeight": 900,
+        "bound": "29"
+      },
+      "status": "pass"
+    },
+    {
+      "pageId": "A-12-12",
+      "viewport": 1920,
+      "runtime": "interaction-stage-4e-admin",
+      "metrics": {
+        "clientWidth": 1438,
+        "scrollWidth": 1438,
+        "clientHeight": 900,
+        "scrollHeight": 900,
+        "bound": "29"
+      },
+      "status": "pass"
+    },
+    {
+      "pageId": "A-11-01",
+      "viewport": "surface-publish",
+      "productBox": {
+        "x": -365,
+        "y": 363,
+        "width": 1438,
+        "height": 900
+      },
+      "surfaceBox": {
+        "x": 353,
+        "y": 363,
+        "width": 720,
+        "height": 900
+      },
+      "status": "pass"
+    },
+    {
+      "pageId": "A-11-05",
+      "viewport": "surface-template",
+      "productBox": {
+        "x": -365,
+        "y": 175,
+        "width": 1438,
+        "height": 900
+      },
+      "surfaceBox": {
+        "x": 353,
+        "y": 175,
+        "width": 720,
+        "height": 900
+      },
+      "status": "pass"
+    },
+    {
+      "pageId": "A-12-01",
+      "viewport": "surface-permission",
+      "productBox": {
+        "x": -365,
+        "y": 175,
+        "width": 1438,
+        "height": 898
+      },
+      "surfaceBox": {
+        "x": 353,
+        "y": 175,
+        "width": 720,
+        "height": 898
+      },
+      "status": "pass"
+    },
+    {
+      "pageId": "A-12-08",
+      "viewport": "surface-payment-rule",
+      "productBox": {
+        "x": -365,
+        "y": 187,
+        "width": 1438,
+        "height": 900
+      },
+      "surfaceBox": {
+        "x": 353,
+        "y": 187,
+        "width": 720,
+        "height": 900
+      },
+      "status": "pass"
+    },
+    {
+      "pageId": "A-12-12",
+      "viewport": "surface-promotion-rule",
+      "productBox": {
+        "x": -365,
+        "y": 185,
+        "width": 1438,
+        "height": 900
+      },
+      "surfaceBox": {
+        "x": 353,
+        "y": 185,
+        "width": 720,
+        "height": 900
+      },
+      "status": "pass"
+    },
+    {
+      "pageId": "A-12-01",
+      "viewport": "1440-review-shell",
+      "tree": true,
+      "scenario": true,
+      "annotation": true,
+      "status": "pass"
+    },
+    {
+      "pageId": "A-12-01",
+      "viewport": "experience-mode",
+      "treeHidden": true,
+      "scenarioHidden": true,
+      "annotationHidden": true,
+      "status": "pass"
+    },
+    {
+      "pageId": "server",
+      "viewport": "404",
+      "statusCode": 404,
+      "status": "pass"
+    }
+  ],
+  "consoleErrors": [],
+  "pageErrors": [],
+  "httpFailures": [],
+  "passed": true,
+  "failedChecks": []
+}

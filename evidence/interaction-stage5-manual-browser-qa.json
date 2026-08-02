@@ -1,0 +1,41 @@
+{
+  "schemaVersion": "1.0",
+  "stage": "interaction-stage-5-manual-browser-gate",
+  "generatedAt": "2026-08-02T16:28:46.8684499+08:00",
+  "browser": "Codex In-app Browser",
+  "baseUrl": "http://127.0.0.1:4173/",
+  "results": [
+    {
+      "id": "S5-MANUAL-CROSS-ROLE-ENTITY",
+      "status": "pass",
+      "startPageId": "C-04",
+      "controlId": "C-04-CTL-09",
+      "actual": {
+        "selectionItemId": "SI-S5-0001",
+        "measurementTaskId": "MT-S5-0001",
+        "revision": 1,
+        "customerPageId": "C-04",
+        "adminObservationPageId": "A-05-01",
+        "afterRoleSwitchPageId": "A-01-01",
+        "refreshRestored": true
+      }
+    },
+    {
+      "id": "S5-MANUAL-MOBILE-BOTTOM-BARS",
+      "status": "pass",
+      "actual": {
+        "C-13": { "buttons": 4, "containedInPhone": true },
+        "C-01": { "buttons": 4, "containedInPhone": true },
+        "C-11-01": { "buttons": 4, "containedInPhone": true },
+        "C-15": { "buttons": 4, "containedInPhone": true },
+        "C-14": { "globalTabBarCount": 0, "composerContainedInPhone": true }
+      }
+    },
+    {
+      "id": "S5-MANUAL-CONSOLE",
+      "status": "pass",
+      "actual": { "consoleErrors": 0 }
+    }
+  ],
+  "summary": { "passed": 3, "failed": 0, "blocked": 0, "notRun": 0 }
+}

@@ -1,0 +1,55 @@
+import fs from "node:fs";
+import path from "node:path";
+
+const root = process.cwd();
+const read = (file) => JSON.parse(fs.readFileSync(path.resolve(root, file), "utf8"));
+const manifest = read("prototype-manifest.json");
+const contract = read("runtime-contract-stage4a-admin.json");
+const map = read("evidence/stage4a-control-scenario-map.json");
+const runtime = read("evidence/runtime-stage4a-admin-results.json");
+const highRisk = read("evidence/runtime-stage4a-high-risk-results.json");
+const browser = read("evidence/interaction-stage4a-browser-qa.json");
+const stage1 = read("evidence/runtime-stage1-results.json");
+const stage2 = read("evidence/runtime-stage2-customer-results.json");
+const stage2Risk = read("evidence/runtime-stage2-high-risk-results.json");
+const stage3 = read("evidence/runtime-stage3-worker-results.json");
+const stage3Risk = read("evidence/runtime-stage3-high-risk-results.json");
+const checks = [];
+const check = (id, pass, actual, expected) => checks.push({ id, status: pass ? "pass" : "fail", actual, expected });
+const countBy = (items, key) => items.reduce((acc, item) => (acc[item[key]] = (acc[item[key]] || 0) + 1, acc), {});
+const scopePages = manifest.pages.filter((page) => /^A-0[0-4]-/.test(page.id));
+const scopePageIds = new Set(scopePages.map((page) => page.id));
+const scopeScenarios = manifest.scenarios.filter((scenario) => scopePageIds.has(scenario.pageId));
+const scopeControls = manifest.controls.filter((control) => scopePageIds.has(control.pageId));
+const laterAdminControls = manifest.controls.filter((control) => /^A-(0[5-9]|1[0-2])-/.test(control.pageId));
+const unique = (items) => new Set(items.map((item) => item.id)).size === items.length;
+
+check("S4A-VERSION", manifest.project.version === "2.2.0-interaction-stage4a-admin-candidate", manifest.project.version, "2.2.0-interaction-stage4a-admin-candidate");
+check("S4A-SCOPE", scopePages.length === 36 && scopeScenarios.length === 214 && scopeControls.length === 664, { pages: scopePages.length, scenarios: scopeScenarios.length, controls: scopeControls.length }, { pages: 36, scenarios: 214, controls: 664 });
+check("S4A-SCOPE-PAGES", scopePages.every((page) => page.status === "implemented" && page.interactionStatus === "fully-implemented-evidence-derived"), countBy(scopePages, "status"), { implemented: 36 });
+check("S4A-SCOPE-CONTROLS", scopeControls.every((control) => control.currentStatus === "implemented-evidence-derived"), countBy(scopeControls, "currentStatus"), { "implemented-evidence-derived": 664 });
+check("S4A-CONTRACT-MAP", contract.tests.length === 664 && Object.keys(map.mapped || {}).length === 664 && map.missing.length === 0 && map.duplicates.length === 0, { tests: contract.tests.length, mapped: Object.keys(map.mapped || {}).length, missing: map.missing.length, duplicates: map.duplicates.length }, { tests: 664, mapped: 664, missing: 0, duplicates: 0 });
+check("S4A-RUNTIME", runtime.passed === 664 && runtime.failed === 0, { pass: runtime.passed, fail: runtime.failed }, { pass: 664, fail: 0 });
+check("S4A-HIGH-RISK", highRisk.passed === 11 && highRisk.failed === 0, { pass: highRisk.passed, fail: highRisk.failed }, { pass: 11, fail: 0 });
+check("S4A-BROWSER", browser.checkedPages === 36 && browser.viewportChecks === 144 && browser.failed === 0 && browser.consoleErrors.length === 0 && browser.pageErrors.length === 0 && browser.httpFailures.length === 0, { pages: browser.checkedPages, viewport: browser.viewportChecks, pass: browser.passed, fail: browser.failed, console: browser.consoleErrors.length, pageErrors: browser.pageErrors.length, http: browser.httpFailures.length }, { pages: 36, viewport: 144, fail: 0 });
+check("S4A-STAGE1-REGRESSION", stage1.passed === 59 && stage1.failed === 0, { pass: stage1.passed, fail: stage1.failed }, { pass: 59, fail: 0 });
+check("S4A-STAGE2-REGRESSION", stage2.passed === 470 && stage2.failed === 0 && stage2Risk.passed === 18 && stage2Risk.failed === 0, { corePass: stage2.passed, coreFail: stage2.failed, riskPass: stage2Risk.passed, riskFail: stage2Risk.failed }, { corePass: 470, riskPass: 18, fail: 0 });
+check("S4A-STAGE3-REGRESSION", stage3.passed === 285 && stage3.failed === 0 && stage3Risk.passed === 10 && stage3Risk.failed === 0, { corePass: stage3.passed, coreFail: stage3.failed, riskPass: stage3Risk.passed, riskFail: stage3Risk.failed }, { corePass: 285, riskPass: 10, fail: 0 });
+check("S4A-PRODUCT-COUNTS", countBy(manifest.controls, "currentStatus")["implemented-evidence-derived"] === 1470 && countBy(manifest.controls, "currentStatus")["interaction-pending"] === 2767, countBy(manifest.controls, "currentStatus"), { "implemented-evidence-derived": 1470, "interaction-pending": 2767 });
+check("S4A-RUNTIME-COUNTS", countBy(manifest.runtimeTests, "status").pass === 1478 && countBy(manifest.runtimeTests, "status")["not-run"] === 2767, countBy(manifest.runtimeTests, "status"), { pass: 1478, "not-run": 2767 });
+check("S4A-PAGE-COUNTS", countBy(manifest.pages, "status").implemented === 100 && countBy(manifest.pages, "status").incomplete === 103, countBy(manifest.pages, "status"), { implemented: 100, incomplete: 103 });
+check("S4A-LATER-ADMIN-BOUNDARY", laterAdminControls.length === 2773 && laterAdminControls.filter((control) => control.currentStatus === "interaction-pending").length === 2767 && laterAdminControls.filter((control) => control.currentStatus === "implemented-evidence-derived").length === 6, { total: laterAdminControls.length, status: countBy(laterAdminControls, "currentStatus") }, { total: 2773, status: { "interaction-pending": 2767, "implemented-evidence-derived": 6 }, note: "6 项为 Stage 1 黄金链既有承接，不属于 Stage 4A 提前扩展" });
+check("S4A-FLOWS", manifest.flows.filter((flow) => flow.id.startsWith("S4A-") && flow.status === "pass-evidence-derived").length === 4, manifest.flows.filter((flow) => flow.id.startsWith("S4A-")).map((flow) => flow.id), 4);
+check("S4A-STATE-MACHINES", manifest.stateMachines.filter((machine) => machine.id.endsWith("-S4A") && machine.runtimeStatus === "pass-evidence-derived").length === 6, manifest.stateMachines.filter((machine) => machine.id.endsWith("-S4A")).map((machine) => machine.id), 6);
+check("S4A-ACCEPTANCE", manifest.acceptanceSuites.some((suite) => suite.id === "AC-INTERACTION-STAGE-4A-ADMIN" && suite.runtimeStatus === "pass-evidence-derived" && suite.runtimeTestIds.length === 664), manifest.acceptanceSuites.find((suite) => suite.id === "AC-INTERACTION-STAGE-4A-ADMIN")?.runtimeTestIds.length, 664);
+check("S4A-UNIQUE", unique(manifest.pages) && unique(manifest.controls) && unique(manifest.runtimeTests), { pages: unique(manifest.pages), controls: unique(manifest.controls), tests: unique(manifest.runtimeTests) }, true);
+check("S4A-RECOVERY", fs.existsSync(path.resolve(root, "evidence/baselines/2.1.0-interaction-stage3-worker-candidate-source.zip")), "evidence/baselines/2.1.0-interaction-stage3-worker-candidate-source.zip", "exists");
+const utf8Files = ["src/stage4a-store.js", "src/stage4a-runtime.js", "scripts/generate-stage4a-contract.mjs", "scripts/map-stage4a-control-scenarios.mjs", "scripts/audit-stage4a-high-risk.mjs", "scripts/audit-stage4a-responsive.mjs", "scripts/audit-interaction-stage4a.mjs", "runtime-contract-stage4a-admin.json", "prototype-manifest.json"];
+const replacementFiles = utf8Files.filter((file) => fs.readFileSync(path.resolve(root, file), "utf8").includes("\uFFFD"));
+check("S4A-UTF8", replacementFiles.length === 0, replacementFiles, []);
+
+const failed = checks.filter((item) => item.status === "fail");
+const report = { schemaVersion: "1.0", stage: "interaction-stage-4a-admin-static", generatedAt: new Date().toISOString(), summary: { passed: checks.length - failed.length, failed: failed.length }, counts: { pages: 36, scenarios: 214, materialControls: 664, stage1PrecoveredInScope: 0, stage4aNewPass: 664, fullProductImplementedControls: 1470, fullProductPendingControls: 2767, fullProductRuntimePass: 1478, fullProductRuntimeNotRun: 2767, fullyImplementedPages: 100, incompletePages: 103 }, checks };
+fs.writeFileSync(path.resolve(root, "evidence/interaction-stage4a-static-qa.json"), `${JSON.stringify(report, null, 2)}\n`, "utf8");
+console.log(JSON.stringify(report.summary, null, 2));
+if (failed.length) { console.error(JSON.stringify(failed, null, 2)); process.exitCode = 1; }

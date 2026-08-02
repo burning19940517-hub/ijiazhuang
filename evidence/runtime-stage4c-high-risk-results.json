@@ -1,0 +1,209 @@
+{
+  "schemaVersion": "1.0",
+  "stage": "interaction-stage-4c-admin-finance-referral",
+  "generatedAt": "2026-08-02T08:12:45.798Z",
+  "total": 14,
+  "passed": 14,
+  "failed": 0,
+  "results": [
+    {
+      "id": "S4C-HR-01-COMBINED-PAYMENT-CONSERVATION",
+      "status": "pass",
+      "expected": "耐久资金/分销对象变化、守卫、幂等、通知与审计均可由浏览器动作观察",
+      "actual": {
+        "paymentBatchId": "PAYB-S4C-0001",
+        "totalCents": 10308800,
+        "conserved": true,
+        "duplicatePrevented": true
+      },
+      "startedAt": "2026-08-02T08:12:34.923Z",
+      "finishedAt": "2026-08-02T08:12:36.393Z",
+      "validator": "Playwright Stage 4C high-risk semantic sequence"
+    },
+    {
+      "id": "S4C-HR-02-PAYMENT-UNKNOWN-REQUERY",
+      "status": "pass",
+      "expected": "耐久资金/分销对象变化、守卫、幂等、通知与审计均可由浏览器动作观察",
+      "actual": {
+        "paymentOrderId": "PAY-CD-WX-001",
+        "status": "paid",
+        "chargedCount": 1,
+        "reconciliation": "matched"
+      },
+      "startedAt": "2026-08-02T08:12:36.393Z",
+      "finishedAt": "2026-08-02T08:12:36.941Z",
+      "validator": "Playwright Stage 4C high-risk semantic sequence"
+    },
+    {
+      "id": "S4C-HR-03-REFUND-COMPONENTS-FULFILLED-DEDUCTION",
+      "status": "pass",
+      "expected": "耐久资金/分销对象变化、守卫、幂等、通知与审计均可由浏览器动作观察",
+      "actual": {
+        "refundCaseId": "RF-CD-001",
+        "grossCents": 1247900,
+        "fulfilledDeductionCents": 168000,
+        "refundableCents": 1079900
+      },
+      "startedAt": "2026-08-02T08:12:36.941Z",
+      "finishedAt": "2026-08-02T08:12:37.218Z",
+      "validator": "Playwright Stage 4C high-risk semantic sequence"
+    },
+    {
+      "id": "S4C-HR-04-REFUND-APPROVAL-DUPLICATE-GUARD",
+      "status": "pass",
+      "expected": "耐久资金/分销对象变化、守卫、幂等、通知与审计均可由浏览器动作观察",
+      "actual": {
+        "refundCaseId": "RF-CD-001",
+        "refundedCents": 1079900,
+        "duplicatePrevented": true,
+        "executionAttempts": 1
+      },
+      "startedAt": "2026-08-02T08:12:37.218Z",
+      "finishedAt": "2026-08-02T08:12:38.586Z",
+      "validator": "Playwright Stage 4C high-risk semantic sequence"
+    },
+    {
+      "id": "S4C-HR-05-SETTLEMENT-FREEZE-REVERSE",
+      "status": "pass",
+      "expected": "耐久资金/分销对象变化、守卫、幂等、通知与审计均可由浏览器动作观察",
+      "actual": {
+        "settlementId": "SET-MER-CD-001",
+        "status": "reversed",
+        "netCents": 8316000,
+        "feeRuleVersion": "FEE-RULE-V5"
+      },
+      "startedAt": "2026-08-02T08:12:38.586Z",
+      "finishedAt": "2026-08-02T08:12:39.332Z",
+      "validator": "Playwright Stage 4C high-risk semantic sequence"
+    },
+    {
+      "id": "S4C-HR-06-SETTLEMENT-PAYOUT-FAIL-RECOVER",
+      "status": "pass",
+      "expected": "耐久资金/分销对象变化、守卫、幂等、通知与审计均可由浏览器动作观察",
+      "actual": {
+        "batchId": "SB-CD-001",
+        "status": "paid",
+        "payoutAttempts": 2,
+        "duplicatePrevented": true
+      },
+      "startedAt": "2026-08-02T08:12:39.332Z",
+      "finishedAt": "2026-08-02T08:12:40.116Z",
+      "validator": "Playwright Stage 4C high-risk semantic sequence"
+    },
+    {
+      "id": "S4C-HR-07-INVOICE-RED",
+      "status": "pass",
+      "expected": "耐久资金/分销对象变化、守卫、幂等、通知与审计均可由浏览器动作观察",
+      "actual": {
+        "invoiceId": "INV-CD-001",
+        "redInvoiceId": "REDINV-S4C-0001",
+        "status": "red-invoice-pending-simulation",
+        "channel": "local-simulation"
+      },
+      "startedAt": "2026-08-02T08:12:40.116Z",
+      "finishedAt": "2026-08-02T08:12:40.447Z",
+      "validator": "Playwright Stage 4C high-risk semantic sequence"
+    },
+    {
+      "id": "S4C-HR-08-ATTRIBUTION-90-DAY-CONFLICT",
+      "status": "pass",
+      "expected": "耐久资金/分销对象变化、守卫、幂等、通知与审计均可由浏览器动作观察",
+      "actual": {
+        "referralBindingId": "REF-CD-9001",
+        "validDays": 90,
+        "attributionId": "ATTR-CD-001",
+        "finalPromoterId": "PROM-CD-0108"
+      },
+      "startedAt": "2026-08-02T08:12:40.447Z",
+      "finishedAt": "2026-08-02T08:12:40.755Z",
+      "validator": "Playwright Stage 4C high-risk semantic sequence"
+    },
+    {
+      "id": "S4C-HR-09-SELF-PURCHASE-BRUSH-RISK",
+      "status": "pass",
+      "expected": "耐久资金/分销对象变化、守卫、幂等、通知与审计均可由浏览器动作观察",
+      "actual": {
+        "riskCaseId": "RISK-COMM-CD-001",
+        "types": [
+          "self-purchase",
+          "linked-account",
+          "suspected-brush-commission"
+        ],
+        "commissionFrozen": true,
+        "antiFraudMode": "manual-review-fixture"
+      },
+      "startedAt": "2026-08-02T08:12:40.755Z",
+      "finishedAt": "2026-08-02T08:12:41.114Z",
+      "validator": "Playwright Stage 4C high-risk semantic sequence"
+    },
+    {
+      "id": "S4C-HR-10-COMMISSION-REFUND-CLAWBACK",
+      "status": "pass",
+      "expected": "耐久资金/分销对象变化、守卫、幂等、通知与审计均可由浏览器动作观察",
+      "actual": {
+        "commissionId": "COMM-CD-L1",
+        "clawbackCents": 30000,
+        "walletAvailableCents": 98800
+      },
+      "startedAt": "2026-08-02T08:12:41.114Z",
+      "finishedAt": "2026-08-02T08:12:41.751Z",
+      "validator": "Playwright Stage 4C high-risk semantic sequence"
+    },
+    {
+      "id": "S4C-HR-11-WITHDRAWN-CLAWBACK-RECEIVABLE",
+      "status": "pass",
+      "expected": "耐久资金/分销对象变化、守卫、幂等、通知与审计均可由浏览器动作观察",
+      "actual": {
+        "receivableId": "REC-CD-001",
+        "receivableCents": 150000,
+        "policy": "future-commission-offset-and-manual-review"
+      },
+      "startedAt": "2026-08-02T08:12:41.751Z",
+      "finishedAt": "2026-08-02T08:12:42.051Z",
+      "validator": "Playwright Stage 4C high-risk semantic sequence"
+    },
+    {
+      "id": "S4C-HR-12-WITHDRAWAL-THRESHOLD-FAIL-RETRY",
+      "status": "pass",
+      "expected": "耐久资金/分销对象变化、守卫、幂等、通知与审计均可由浏览器动作观察",
+      "actual": {
+        "withdrawalId": "WD-CD-001",
+        "status": "paid",
+        "payoutAttempts": 2,
+        "minimumCents": 10000,
+        "duplicatePrevented": true
+      },
+      "startedAt": "2026-08-02T08:12:42.051Z",
+      "finishedAt": "2026-08-02T08:12:43.450Z",
+      "validator": "Playwright Stage 4C high-risk semantic sequence"
+    },
+    {
+      "id": "S4C-HR-13-RELATION-CHANGE-APPROVAL",
+      "status": "pass",
+      "expected": "耐久资金/分销对象变化、守卫、幂等、通知与审计均可由浏览器动作观察",
+      "actual": {
+        "relationChangeId": "RELCHG-CD-001",
+        "status": "approved",
+        "toParentId": "PROM-CD-0999",
+        "maxLevel": 2,
+        "selfApprovalPrevented": true
+      },
+      "startedAt": "2026-08-02T08:12:43.450Z",
+      "finishedAt": "2026-08-02T08:12:44.451Z",
+      "validator": "Playwright Stage 4C high-risk semantic sequence"
+    },
+    {
+      "id": "S4C-HR-14-RECONCILIATION-DIFFERENCE-DRAFT",
+      "status": "pass",
+      "expected": "耐久资金/分销对象变化、守卫、幂等、通知与审计均可由浏览器动作观察",
+      "actual": {
+        "reconciliationId": "RECON-CD-001",
+        "differenceCents": -1,
+        "adjustmentDraftId": "ADJ-CD-001"
+      },
+      "startedAt": "2026-08-02T08:12:44.451Z",
+      "finishedAt": "2026-08-02T08:12:44.749Z",
+      "validator": "Playwright Stage 4C high-risk semantic sequence"
+    }
+  ]
+}

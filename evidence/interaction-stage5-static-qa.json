@@ -1,0 +1,450 @@
+{
+  "schemaVersion": "1.0",
+  "stage": "interaction-stage-5-static-final",
+  "generatedAt": "2026-08-02T08:28:18.455Z",
+  "summary": {
+    "passed": 30,
+    "failed": 0
+  },
+  "counts": {
+    "pages": 203,
+    "scenarios": 1370,
+    "controls": 4237,
+    "historicalRuntimePass": 4245,
+    "stage5JourneyPass": 25,
+    "runtimePassInManifest": 4270,
+    "highRiskPass": 94
+  },
+  "recovery": {
+    "path": "evidence/baselines/2.6.0-interaction-stage4e-admin-candidate-source.zip",
+    "sha256": "6702d1ea0b78d19e5d98075908b6d98e7cdc160f9ecb223bbf8542d03aa013ff",
+    "bytes": 20845774
+  },
+  "checks": [
+    {
+      "id": "S5-VERSION",
+      "status": "pass",
+      "actual": "3.0.0-interaction-complete-candidate",
+      "expected": "3.0.0-interaction-complete-candidate"
+    },
+    {
+      "id": "S5-INVENTORY",
+      "status": "pass",
+      "actual": {
+        "pages": 203,
+        "controls": 4237,
+        "scenarios": 1370
+      },
+      "expected": {
+        "pages": 203,
+        "controls": 4237,
+        "scenarios": 1370
+      }
+    },
+    {
+      "id": "S5-PAGES-CONTROLS",
+      "status": "pass",
+      "actual": {
+        "pages": {
+          "implemented": 203
+        },
+        "controls": {
+          "implemented-evidence-derived": 4237
+        }
+      },
+      "expected": {
+        "pages": {
+          "implemented": 203
+        },
+        "controls": {
+          "implemented-evidence-derived": 4237
+        }
+      }
+    },
+    {
+      "id": "S5-RUNTIME",
+      "status": "pass",
+      "actual": {
+        "pass": 4270
+      },
+      "expected": {
+        "pass": 4270
+      }
+    },
+    {
+      "id": "S5-JOURNEYS",
+      "status": "pass",
+      "actual": {
+        "total": 25,
+        "pass": 25,
+        "fail": 0,
+        "blocked": 0,
+        "notRun": 0
+      },
+      "expected": {
+        "total": 25,
+        "pass": 25,
+        "fail": 0,
+        "blocked": 0,
+        "notRun": 0
+      }
+    },
+    {
+      "id": "S5-GROUPS",
+      "status": "pass",
+      "actual": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G",
+        "H",
+        "I"
+      ],
+      "expected": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G",
+        "H",
+        "I"
+      ]
+    },
+    {
+      "id": "S5-FLOWS-MACHINES",
+      "status": "pass",
+      "actual": {
+        "flows": 9,
+        "machines": 10
+      },
+      "expected": {
+        "flows": 9,
+        "machines": 10
+      }
+    },
+    {
+      "id": "S5-BROWSER",
+      "status": "pass",
+      "actual": {
+        "counts": {
+          "pages": 203,
+          "allPageLoads": 203,
+          "mobileResponsive": 56,
+          "adminResponsive": 28,
+          "shell": 2,
+          "http": 1
+        },
+        "failed": 0,
+        "console": 0,
+        "pageErrors": 0,
+        "http": 0
+      },
+      "expected": {
+        "pages": 203,
+        "failed": 0,
+        "console": 0,
+        "pageErrors": 0,
+        "http": 0
+      }
+    },
+    {
+      "id": "S5-REGRESSION-MAIN-1",
+      "status": "pass",
+      "actual": {
+        "pass": 59,
+        "fail": 0
+      },
+      "expected": {
+        "pass": 59,
+        "fail": 0
+      }
+    },
+    {
+      "id": "S5-REGRESSION-MAIN-2",
+      "status": "pass",
+      "actual": {
+        "pass": 470,
+        "fail": 0
+      },
+      "expected": {
+        "pass": 470,
+        "fail": 0
+      }
+    },
+    {
+      "id": "S5-REGRESSION-MAIN-3",
+      "status": "pass",
+      "actual": {
+        "pass": 285,
+        "fail": 0
+      },
+      "expected": {
+        "pass": 285,
+        "fail": 0
+      }
+    },
+    {
+      "id": "S5-REGRESSION-MAIN-4",
+      "status": "pass",
+      "actual": {
+        "pass": 664,
+        "fail": 0
+      },
+      "expected": {
+        "pass": 664,
+        "fail": 0
+      }
+    },
+    {
+      "id": "S5-REGRESSION-MAIN-5",
+      "status": "pass",
+      "actual": {
+        "pass": 910,
+        "fail": 0
+      },
+      "expected": {
+        "pass": 910,
+        "fail": 0
+      }
+    },
+    {
+      "id": "S5-REGRESSION-MAIN-6",
+      "status": "pass",
+      "actual": {
+        "pass": 869,
+        "fail": 0
+      },
+      "expected": {
+        "pass": 869,
+        "fail": 0
+      }
+    },
+    {
+      "id": "S5-REGRESSION-MAIN-7",
+      "status": "pass",
+      "actual": {
+        "pass": 509,
+        "fail": 0
+      },
+      "expected": {
+        "pass": 509,
+        "fail": 0
+      }
+    },
+    {
+      "id": "S5-REGRESSION-MAIN-8",
+      "status": "pass",
+      "actual": {
+        "pass": 479,
+        "fail": 0
+      },
+      "expected": {
+        "pass": 479,
+        "fail": 0
+      }
+    },
+    {
+      "id": "S5-REGRESSION-RISK-2",
+      "status": "pass",
+      "actual": {
+        "pass": 18,
+        "fail": 0
+      },
+      "expected": {
+        "pass": 18,
+        "fail": 0
+      }
+    },
+    {
+      "id": "S5-REGRESSION-RISK-3",
+      "status": "pass",
+      "actual": {
+        "pass": 10,
+        "fail": 0
+      },
+      "expected": {
+        "pass": 10,
+        "fail": 0
+      }
+    },
+    {
+      "id": "S5-REGRESSION-RISK-4",
+      "status": "pass",
+      "actual": {
+        "pass": 11,
+        "fail": 0
+      },
+      "expected": {
+        "pass": 11,
+        "fail": 0
+      }
+    },
+    {
+      "id": "S5-REGRESSION-RISK-5",
+      "status": "pass",
+      "actual": {
+        "pass": 12,
+        "fail": 0
+      },
+      "expected": {
+        "pass": 12,
+        "fail": 0
+      }
+    },
+    {
+      "id": "S5-REGRESSION-RISK-6",
+      "status": "pass",
+      "actual": {
+        "pass": 14,
+        "fail": 0
+      },
+      "expected": {
+        "pass": 14,
+        "fail": 0
+      }
+    },
+    {
+      "id": "S5-REGRESSION-RISK-7",
+      "status": "pass",
+      "actual": {
+        "pass": 14,
+        "fail": 0
+      },
+      "expected": {
+        "pass": 14,
+        "fail": 0
+      }
+    },
+    {
+      "id": "S5-REGRESSION-RISK-8",
+      "status": "pass",
+      "actual": {
+        "pass": 15,
+        "fail": 0
+      },
+      "expected": {
+        "pass": 15,
+        "fail": 0
+      }
+    },
+    {
+      "id": "S5-MEASUREMENT-ISOLATION",
+      "status": "pass",
+      "actual": {
+        "independentItems": "pass",
+        "sameSkuNewTask": "pass",
+        "reportRevision": "pass"
+      },
+      "expected": {
+        "all": "pass"
+      }
+    },
+    {
+      "id": "S5-MONEY-CONSERVATION",
+      "status": "pass",
+      "actual": [
+        [
+          "S5-J11",
+          "pass"
+        ],
+        [
+          "S5-J12",
+          "pass"
+        ],
+        [
+          "S5-J13",
+          "pass"
+        ],
+        [
+          "S5-J22",
+          "pass"
+        ],
+        [
+          "S5-J23",
+          "pass"
+        ]
+      ],
+      "expected": "all pass"
+    },
+    {
+      "id": "S5-WORK-AFTERSALES",
+      "status": "pass",
+      "actual": [
+        [
+          "S5-J15",
+          "pass"
+        ],
+        [
+          "S5-J16",
+          "pass"
+        ],
+        [
+          "S5-J17",
+          "pass"
+        ],
+        [
+          "S5-J18",
+          "pass"
+        ],
+        [
+          "S5-J19",
+          "pass"
+        ],
+        [
+          "S5-J20",
+          "pass"
+        ],
+        [
+          "S5-J21",
+          "pass"
+        ]
+      ],
+      "expected": "all pass"
+    },
+    {
+      "id": "S5-MESSAGE-RULE-SNAPSHOT",
+      "status": "pass",
+      "actual": {
+        "message": "pass",
+        "snapshot": "pass"
+      },
+      "expected": {
+        "message": "pass",
+        "snapshot": "pass"
+      }
+    },
+    {
+      "id": "S5-UNIQUE",
+      "status": "pass",
+      "actual": {
+        "pages": true,
+        "controls": true,
+        "tests": true
+      },
+      "expected": true
+    },
+    {
+      "id": "S5-RECOVERY",
+      "status": "pass",
+      "actual": {
+        "path": "evidence/baselines/2.6.0-interaction-stage4e-admin-candidate-source.zip",
+        "sha256": "6702d1ea0b78d19e5d98075908b6d98e7cdc160f9ecb223bbf8542d03aa013ff",
+        "bytes": 20845774
+      },
+      "expected": {
+        "sha256": "6702d1ea0b78d19e5d98075908b6d98e7cdc160f9ecb223bbf8542d03aa013ff"
+      }
+    },
+    {
+      "id": "S5-UTF8",
+      "status": "pass",
+      "actual": [],
+      "expected": []
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "schemaVersion": "1.0",
+  "stage": "interaction-stage-4d-admin",
+  "candidate": "2.5.0-interaction-stage4d-admin-candidate",
+  "generatedAt": "2026-08-02T06:39:15.703Z",
+  "status": "pass",
+  "scope": {
+    "pageIds": ["A-10-01", "A-10-02", "A-10-03", "A-10-05", "A-10-06", "A-10-07", "A-10-08", "A-10-09", "A-10-10", "A-10-11", "A-10-12", "A-10-13", "A-10-14", "A-10-15", "A-10-16", "A-10-17"],
+    "pages": 16,
+    "scenarios": 142,
+    "materialControls": 509,
+    "retiredMigration": {"legacyId": "A-10-04", "targetPageId": "A-08-05"}
+  },
+  "results": {
+    "runtime": {"pass": 509, "fail": 0, "blocked": 0, "notRun": 0},
+    "highRisk": {"pass": 14, "fail": 0},
+    "mapping": {"mapped": 509, "missing": 0, "duplicates": 0},
+    "browser": {"pages": 16, "viewportChecks": 64, "surfaceChecks": 5, "totalChecks": 72, "failed": 0, "consoleErrors": 0, "pageErrors": 0, "httpFailures": 0},
+    "static": {"pass": 28, "fail": 0},
+    "manifestNonStrict": "pass",
+    "manifestStrict": "expected-reject-a11-a12-pending"
+  },
+  "regression": {
+    "stage1": {"corePass": 59, "highRiskPass": 0, "fail": 0},
+    "stage2": {"corePass": 470, "highRiskPass": 18, "fail": 0},
+    "stage3": {"corePass": 285, "highRiskPass": 10, "fail": 0},
+    "stage4a": {"corePass": 664, "highRiskPass": 11, "fail": 0},
+    "stage4b": {"corePass": 910, "highRiskPass": 12, "fail": 0},
+    "stage4c": {"corePass": 869, "highRiskPass": 14, "fail": 0}
+  },
+  "productTotals": {
+    "pages": 203,
+    "implementedPages": 186,
+    "incompletePages": 17,
+    "scenarios": 1370,
+    "materialControls": 4237,
+    "implementedEvidenceDerivedControls": 3758,
+    "interactionPendingControls": 479,
+    "runtimeTests": 4245,
+    "runtimePass": 3766,
+    "runtimeNotRun": 479,
+    "runtimeFail": 0
+  },
+  "recovery": {
+    "baseline": "2.4.0-interaction-stage4c-admin-candidate",
+    "path": "evidence/baselines/2.4.0-interaction-stage4c-admin-candidate-source.zip",
+    "bytes": 23754813,
+    "sha256": "bb63aab6c661f42c75ecb29c86a77dc53ad6ee1a256ee8305d8fd5fe01bf2849"
+  },
+  "boundaries": {
+    "pendingPagePrefixes": ["A-11", "A-12"],
+    "pendingPages": 17,
+    "pendingControls": 479,
+    "deployed": false,
+    "gitPushed": false,
+    "backendImplemented": false
+  },
+  "evidence": {
+    "contract": "runtime-contract-stage4d-admin.json",
+    "runtime": "evidence/runtime-stage4d-admin-results.json",
+    "highRisk": "evidence/runtime-stage4d-high-risk-results.json",
+    "mapping": "evidence/stage4d-control-scenario-map.json",
+    "browser": "evidence/interaction-stage4d-browser-qa.json",
+    "static": "evidence/interaction-stage4d-static-qa.json",
+    "screenshots": "evidence/interaction-stage4d-screenshots/"
+  }
+}

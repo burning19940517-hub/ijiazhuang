@@ -1,0 +1,429 @@
+{
+  "schemaVersion": "1.0",
+  "stage": "interaction-stage-4e-admin-static",
+  "generatedAt": "2026-08-02T07:22:32.417Z",
+  "summary": {
+    "passed": 28,
+    "failed": 0
+  },
+  "counts": {
+    "pages": 17,
+    "scenarios": 135,
+    "materialControls": 479,
+    "stage4ePass": 479,
+    "highRiskPass": 15,
+    "fullProductPages": 203,
+    "fullProductControls": 4237,
+    "fullProductRuntimePass": 4245
+  },
+  "recovery": {
+    "path": "evidence/baselines/2.5.0-interaction-stage4d-admin-candidate-source.zip",
+    "sha256": "2ea507026001dee7ed62a3305f75c57432dd1a80b59c24a6637210db90fd3763",
+    "bytes": 18332570
+  },
+  "checks": [
+    {
+      "id": "S4E-VERSION",
+      "status": "pass",
+      "actual": "2.6.0-interaction-stage4e-admin-candidate",
+      "expected": "2.6.0-interaction-stage4e-admin-candidate"
+    },
+    {
+      "id": "S4E-SCOPE",
+      "status": "pass",
+      "actual": {
+        "pages": 17,
+        "scenarios": 135,
+        "controls": 479
+      },
+      "expected": {
+        "pages": 17,
+        "scenarios": 135,
+        "controls": 479
+      }
+    },
+    {
+      "id": "S4E-PAGES",
+      "status": "pass",
+      "actual": {
+        "fully-implemented-evidence-derived": 17
+      },
+      "expected": {
+        "fully-implemented-evidence-derived": 17
+      }
+    },
+    {
+      "id": "S4E-CONTROLS",
+      "status": "pass",
+      "actual": {
+        "implemented-evidence-derived": 479
+      },
+      "expected": {
+        "implemented-evidence-derived": 479
+      }
+    },
+    {
+      "id": "S4E-CONTRACT-MAP",
+      "status": "pass",
+      "actual": {
+        "tests": 479,
+        "mapped": 479,
+        "missing": 0,
+        "duplicates": 0
+      },
+      "expected": {
+        "tests": 479,
+        "mapped": 479,
+        "missing": 0,
+        "duplicates": 0
+      }
+    },
+    {
+      "id": "S4E-RUNTIME",
+      "status": "pass",
+      "actual": {
+        "pass": 479,
+        "fail": 0
+      },
+      "expected": {
+        "pass": 479,
+        "fail": 0
+      }
+    },
+    {
+      "id": "S4E-HIGH-RISK",
+      "status": "pass",
+      "actual": {
+        "pass": 15,
+        "fail": 0
+      },
+      "expected": {
+        "pass": 15,
+        "fail": 0
+      }
+    },
+    {
+      "id": "S4E-BROWSER",
+      "status": "pass",
+      "actual": {
+        "pages": 17,
+        "viewport": 68,
+        "surfaces": 5,
+        "total": 76,
+        "fail": 0,
+        "console": 0,
+        "pageErrors": 0,
+        "http": 0
+      },
+      "expected": {
+        "pages": 17,
+        "viewport": 68,
+        "surfaces": 5,
+        "fail": 0
+      }
+    },
+    {
+      "id": "S4E-REGRESSION-STAGE1",
+      "status": "pass",
+      "actual": {
+        "core": 59,
+        "risk": 0,
+        "fail": 0
+      },
+      "expected": {
+        "core": 59,
+        "risk": 0,
+        "fail": 0
+      }
+    },
+    {
+      "id": "S4E-REGRESSION-STAGE2",
+      "status": "pass",
+      "actual": {
+        "core": 470,
+        "risk": 18,
+        "fail": 0
+      },
+      "expected": {
+        "core": 470,
+        "risk": 18,
+        "fail": 0
+      }
+    },
+    {
+      "id": "S4E-REGRESSION-STAGE3",
+      "status": "pass",
+      "actual": {
+        "core": 285,
+        "risk": 10,
+        "fail": 0
+      },
+      "expected": {
+        "core": 285,
+        "risk": 10,
+        "fail": 0
+      }
+    },
+    {
+      "id": "S4E-REGRESSION-STAGE4A",
+      "status": "pass",
+      "actual": {
+        "core": 664,
+        "risk": 11,
+        "fail": 0
+      },
+      "expected": {
+        "core": 664,
+        "risk": 11,
+        "fail": 0
+      }
+    },
+    {
+      "id": "S4E-REGRESSION-STAGE4B",
+      "status": "pass",
+      "actual": {
+        "core": 910,
+        "risk": 12,
+        "fail": 0
+      },
+      "expected": {
+        "core": 910,
+        "risk": 12,
+        "fail": 0
+      }
+    },
+    {
+      "id": "S4E-REGRESSION-STAGE4C",
+      "status": "pass",
+      "actual": {
+        "core": 869,
+        "risk": 14,
+        "fail": 0
+      },
+      "expected": {
+        "core": 869,
+        "risk": 14,
+        "fail": 0
+      }
+    },
+    {
+      "id": "S4E-REGRESSION-STAGE4D",
+      "status": "pass",
+      "actual": {
+        "core": 509,
+        "risk": 14,
+        "fail": 0
+      },
+      "expected": {
+        "core": 509,
+        "risk": 14,
+        "fail": 0
+      }
+    },
+    {
+      "id": "S4E-PRODUCT-PAGES",
+      "status": "pass",
+      "actual": {
+        "implemented": 203
+      },
+      "expected": {
+        "implemented": 203
+      }
+    },
+    {
+      "id": "S4E-PRODUCT-CONTROLS",
+      "status": "pass",
+      "actual": {
+        "implemented-evidence-derived": 4237
+      },
+      "expected": {
+        "implemented-evidence-derived": 4237
+      }
+    },
+    {
+      "id": "S4E-RUNTIME-COUNTS",
+      "status": "pass",
+      "actual": {
+        "pass": 4245
+      },
+      "expected": {
+        "pass": 4245
+      }
+    },
+    {
+      "id": "S4E-NO-PENDING",
+      "status": "pass",
+      "actual": {
+        "incompletePages": 0,
+        "pendingControls": 0,
+        "nonPassTests": 0
+      },
+      "expected": {
+        "incompletePages": 0,
+        "pendingControls": 0,
+        "nonPassTests": 0
+      }
+    },
+    {
+      "id": "S4E-FLOWS",
+      "status": "pass",
+      "actual": [
+        "S4E-FLOW-CONTENT-PUBLISH",
+        "S4E-FLOW-MESSAGE-TEMPLATE",
+        "S4E-FLOW-PERMISSION-AUDIT",
+        "S4E-FLOW-RULE-VERSIONS"
+      ],
+      "expected": 4
+    },
+    {
+      "id": "S4E-MACHINES",
+      "status": "pass",
+      "actual": [
+        "SM-CONTENT-PUBLICATION-S4E",
+        "SM-MESSAGE-TEMPLATE-S4E",
+        "SM-PERMISSION-CHANGE-S4E",
+        "SM-APPROVAL-POLICY-S4E",
+        "SM-RISK-RULE-S4E",
+        "SM-CONFIG-VERSION-S4E",
+        "SM-AUDIT-LOG-S4E",
+        "SM-RULE-SNAPSHOT-S4E"
+      ],
+      "expected": 8
+    },
+    {
+      "id": "S4E-ACCEPTANCE",
+      "status": "pass",
+      "actual": 479,
+      "expected": 479
+    },
+    {
+      "id": "S4E-UNIQUE",
+      "status": "pass",
+      "actual": {
+        "pages": true,
+        "controls": true,
+        "tests": true
+      },
+      "expected": true
+    },
+    {
+      "id": "S4E-RECOVERY",
+      "status": "pass",
+      "actual": {
+        "path": "evidence/baselines/2.5.0-interaction-stage4d-admin-candidate-source.zip",
+        "sha256": "2ea507026001dee7ed62a3305f75c57432dd1a80b59c24a6637210db90fd3763",
+        "bytes": 18332570
+      },
+      "expected": {
+        "sha256": "2ea507026001dee7ed62a3305f75c57432dd1a80b59c24a6637210db90fd3763"
+      }
+    },
+    {
+      "id": "S4E-UTF8",
+      "status": "pass",
+      "actual": [],
+      "expected": []
+    },
+    {
+      "id": "S4E-PERMISSION-AUDIT",
+      "status": "pass",
+      "actual": {
+        "permission": {
+          "roleChangeId": "ROLE-CHANGE-CD-001",
+          "permissionBlocked": true,
+          "sensitiveFieldsMasked": true
+        },
+        "log": {
+          "logId": "AUD-IMMUTABLE-0001",
+          "immutable": true,
+          "viewAuditId": "AUD-S4E-00001"
+        }
+      },
+      "expected": {
+        "permissionBlocked": true,
+        "immutable": true
+      }
+    },
+    {
+      "id": "S4E-RULE-SNAPSHOTS",
+      "status": "pass",
+      "actual": {
+        "stagePayment": {
+          "newRuleVersion": 9,
+          "ratios": [
+            30,
+            50,
+            20
+          ],
+          "historicalSnapshot": {
+            "id": "PAYMENT-SNAPSHOT-MO-CD-001",
+            "ruleVersion": 8,
+            "ratios": [
+              30,
+              50,
+              20
+            ]
+          }
+        },
+        "serviceFee": {
+          "newRuleVersion": 10,
+          "rate": 8,
+          "historicalSnapshot": {
+            "id": "FEE-SNAPSHOT-WO-CD-001",
+            "ruleVersion": 9,
+            "rate": 8
+          }
+        },
+        "promotion": {
+          "bindingDays": 90,
+          "maxLevels": 2,
+          "minimumWithdrawalCents": 10000,
+          "clawbackShortage": "receivable-and-manual-review",
+          "historicalSnapshot": {
+            "id": "PROMO-SNAPSHOT-PO-CD-001",
+            "ruleVersion": 11,
+            "bindingDays": 90,
+            "maxLevels": 2
+          }
+        }
+      },
+      "expected": {
+        "stagePaymentVersion": 8,
+        "serviceFeeRate": 8,
+        "bindingDays": 90
+      }
+    },
+    {
+      "id": "S4E-MAP-TEMPLATE",
+      "status": "pass",
+      "actual": {
+        "map": {
+          "publicRadiusKm": 1,
+          "publicFields": [
+            "公开名称",
+            "评分",
+            "模糊距离"
+          ],
+          "hiddenFields": [
+            "手机号",
+            "微信号",
+            "精确坐标"
+          ],
+          "chatContactAllowed": true
+        },
+        "template": {
+          "templateId": "MSG-TPL-CD-V7",
+          "variablesValid": true,
+          "failedDraftRecovered": true,
+          "contactMessagesAllowed": true,
+          "delivery": "local-simulation"
+        }
+      },
+      "expected": {
+        "publicRadiusKm": 1,
+        "phoneHidden": true,
+        "contactMessagesAllowed": true
+      }
+    }
+  ]
+}

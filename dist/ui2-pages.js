@@ -191,7 +191,8 @@ function cartPage(scenarioId) {
   const summary = el("section", "ui2-money-summary");
   append(summary, el("span", "", "商品预估"), el("strong", "", "¥82,116"), el("small", "", "安装费按平台统一价；最终以测量方案为准"));
   scroll.append(summary);
-  page.append(bottom(scenarioId === "inventory-changed" ? "处理变化后继续" : "继续测量", "C-06-CTL-08"));
+  scroll.append(note("<b>按 SelectionItem 独立放行</b><br>本次只提交已勾选且测量条件满足的商品；同一 PurchaseSession 中其他未完成商品继续保留，不会锁死当前商品。"));
+  page.append(bottom(scenarioId === "inventory-changed" ? "处理当前选品变化" : "提交 1 个已满足条件的选品项", "C-06-CTL-08"));
   return page;
 }
 

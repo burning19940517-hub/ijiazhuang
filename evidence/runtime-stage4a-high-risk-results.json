@@ -1,0 +1,163 @@
+{
+  "schemaVersion": "1.0",
+  "stage": "interaction-stage-4a-admin-high-risk",
+  "generatedAt": "2026-08-02T08:12:44.936Z",
+  "passed": 11,
+  "failed": 0,
+  "results": [
+    {
+      "id": "S4A-HR-LOGIN-ERROR-LOCK-PERSIST",
+      "status": "pass",
+      "expected": "observable route/state/entity mutation with guards and audit",
+      "actual": {
+        "lockedAfter": 5,
+        "sessionId": "AUTH-ADM-4A-001",
+        "refreshRestored": true
+      },
+      "startedAt": "2026-08-02T08:12:37.365Z",
+      "finishedAt": "2026-08-02T08:12:39.012Z",
+      "validator": "Playwright Stage 4A high-risk semantic sequence"
+    },
+    {
+      "id": "S4A-HR-APPROVAL-GUARDS-IDEMPOTENCY",
+      "status": "pass",
+      "expected": "observable route/state/entity mutation with guards and audit",
+      "actual": {
+        "taskId": "APPR-4A-001",
+        "status": "approved",
+        "duplicateBlocked": true,
+        "versionConflictBlocked": true
+      },
+      "startedAt": "2026-08-02T08:12:39.012Z",
+      "finishedAt": "2026-08-02T08:12:39.701Z",
+      "validator": "Playwright Stage 4A high-risk semantic sequence"
+    },
+    {
+      "id": "S4A-HR-APPROVAL-PERMISSION",
+      "status": "pass",
+      "expected": "observable route/state/entity mutation with guards and audit",
+      "actual": {
+        "taskId": "APPR-4A-001",
+        "permissionDenied": true,
+        "status": "pending"
+      },
+      "startedAt": "2026-08-02T08:12:39.701Z",
+      "finishedAt": "2026-08-02T08:12:39.937Z",
+      "validator": "Playwright Stage 4A high-risk semantic sequence"
+    },
+    {
+      "id": "S4A-HR-USER-FREEZE-UNFREEZE",
+      "status": "pass",
+      "expected": "observable route/state/entity mutation with guards and audit",
+      "actual": {
+        "userId": "USR-CD-008821",
+        "activeOrderPreserved": true,
+        "restored": true
+      },
+      "startedAt": "2026-08-02T08:12:39.937Z",
+      "finishedAt": "2026-08-02T08:12:40.568Z",
+      "validator": "Playwright Stage 4A high-risk semantic sequence"
+    },
+    {
+      "id": "S4A-HR-MERCHANT-SUPPLEMENT-AND-APPROVE",
+      "status": "pass",
+      "expected": "observable route/state/entity mutation with guards and audit",
+      "actual": {
+        "applicationId": "MAPP-CD-260801-003",
+        "supplementPath": true,
+        "approvedPath": true
+      },
+      "startedAt": "2026-08-02T08:12:40.568Z",
+      "finishedAt": "2026-08-02T08:12:41.332Z",
+      "validator": "Playwright Stage 4A high-risk semantic sequence"
+    },
+    {
+      "id": "S4A-HR-PRODUCT-SKU-BOM-VALIDATION",
+      "status": "pass",
+      "expected": "observable route/state/entity mutation with guards and audit",
+      "actual": {
+        "productId": "SPU-CD-KITCHEN-012",
+        "invalidBranchesBlocked": 4,
+        "inventory": 24,
+        "platformPriceSource": true
+      },
+      "startedAt": "2026-08-02T08:12:41.332Z",
+      "finishedAt": "2026-08-02T08:12:41.933Z",
+      "validator": "Playwright Stage 4A high-risk semantic sequence"
+    },
+    {
+      "id": "S4A-HR-PRODUCT-PUBLISH-ROLLBACK",
+      "status": "pass",
+      "expected": "observable route/state/entity mutation with guards and audit",
+      "actual": {
+        "productId": "SPU-CD-KITCHEN-012",
+        "publishedVersion": 2,
+        "rolledBackVersion": 1,
+        "frontendFixtureNotified": true
+      },
+      "startedAt": "2026-08-02T08:12:41.933Z",
+      "finishedAt": "2026-08-02T08:12:42.553Z",
+      "validator": "Playwright Stage 4A high-risk semantic sequence"
+    },
+    {
+      "id": "S4A-HR-CASE-REJECT-RESUBMIT",
+      "status": "pass",
+      "expected": "observable route/state/entity mutation with guards and audit",
+      "actual": {
+        "caseId": "CASE-CD-0018",
+        "rejectedThenApproved": true,
+        "version": 4
+      },
+      "startedAt": "2026-08-02T08:12:42.553Z",
+      "finishedAt": "2026-08-02T08:12:43.152Z",
+      "validator": "Playwright Stage 4A high-risk semantic sequence"
+    },
+    {
+      "id": "S4A-HR-WORKER-APPLICATION-CROSS-ROLE",
+      "status": "pass",
+      "expected": "observable route/state/entity mutation with guards and audit",
+      "actual": {
+        "applicationId": "WAPP-CD-260802-001",
+        "workerId": "WRK-CD-0207",
+        "supplementAndApprove": true
+      },
+      "startedAt": "2026-08-02T08:12:43.152Z",
+      "finishedAt": "2026-08-02T08:12:43.918Z",
+      "validator": "Playwright Stage 4A high-risk semantic sequence"
+    },
+    {
+      "id": "S4A-HR-WORKER-VIOLATION-SETTLEMENT",
+      "status": "pass",
+      "expected": "observable route/state/entity mutation with guards and audit",
+      "actual": {
+        "workerId": "WRK-CD-0207",
+        "activeWorkOrdersPreserved": 2,
+        "settlementRestored": true
+      },
+      "startedAt": "2026-08-02T08:12:43.918Z",
+      "finishedAt": "2026-08-02T08:12:44.546Z",
+      "validator": "Playwright Stage 4A high-risk semantic sequence"
+    },
+    {
+      "id": "S4A-HR-BULK-PARTIAL-FAILURE",
+      "status": "pass",
+      "expected": "observable route/state/entity mutation with guards and audit",
+      "actual": {
+        "id": "BULK-A-0001",
+        "scope": "mixed",
+        "eligible": 2,
+        "succeeded": 1,
+        "failed": 1,
+        "failures": [
+          {
+            "objectId": "APPR-4A-002",
+            "reason": "对象版本已变化"
+          }
+        ]
+      },
+      "startedAt": "2026-08-02T08:12:44.546Z",
+      "finishedAt": "2026-08-02T08:12:44.936Z",
+      "validator": "Playwright Stage 4A high-risk semantic sequence"
+    }
+  ]
+}

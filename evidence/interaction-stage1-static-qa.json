@@ -1,0 +1,82 @@
+{
+  "schemaVersion": "1.0",
+  "candidate": "1.9.0-interaction-stage1-candidate",
+  "generatedAt": "2026-08-02T02:54:08.852Z",
+  "status": "pass",
+  "counts": {
+    "pages": 203,
+    "controls": 4237,
+    "implementedControls": 51,
+    "pendingControls": 4186,
+    "runtimeTests": 4245,
+    "passedRuntimeTests": 59,
+    "failedRuntimeTests": 0,
+    "notRunRuntimeTests": 4186,
+    "partialPages": 29,
+    "flows": {
+      "GS-01": 20,
+      "GS-02": 11,
+      "GS-03": 9,
+      "GS-04": 18
+    },
+    "stateMachines": 5
+  },
+  "checks": [
+    {
+      "id": "S1-MANIFEST-PAGES",
+      "status": "pass",
+      "detail": "203 pages; 203 ui-complete"
+    },
+    {
+      "id": "S1-CONTROL-STATUS",
+      "status": "pass",
+      "detail": "51 implemented-evidence-derived"
+    },
+    {
+      "id": "S1-RUNTIME-PASS",
+      "status": "pass",
+      "detail": "59 pass / 0 fail / 59 contract tests"
+    },
+    {
+      "id": "S1-MANIFEST-RUNTIME",
+      "status": "pass",
+      "detail": "59 pass; 4186 not-run"
+    },
+    {
+      "id": "S1-FLOWS",
+      "status": "pass",
+      "detail": "GS-01:pass-evidence-derived, GS-02:pass-evidence-derived, GS-03:pass-evidence-derived, GS-04:pass-evidence-derived"
+    },
+    {
+      "id": "S1-STATE-MACHINES",
+      "status": "pass",
+      "detail": "SM-MEASUREMENT-TASK-S1:pass-evidence-derived, SM-MAIN-ORDER-S1:pass-evidence-derived, SM-STAGE-PAYMENT-S1:pass-evidence-derived, SM-WORK-ORDER-S1:pass-evidence-derived, SM-ACCEPTANCE-S1:pass-evidence-derived"
+    },
+    {
+      "id": "S1-IDS-UNIQUE",
+      "status": "pass",
+      "detail": "page/control/runtime test IDs are unique"
+    },
+    {
+      "id": "S1-EVIDENCE-COVERAGE",
+      "status": "pass",
+      "detail": "every implemented control has at least one passing browser test"
+    },
+    {
+      "id": "S1-PENDING-HONESTY",
+      "status": "pass",
+      "detail": "4186 controls remain pending"
+    },
+    {
+      "id": "S1-BASELINE-ARCHIVE",
+      "status": "pass",
+      "detail": "recoverable 1.8.1 source archive exists"
+    },
+    {
+      "id": "S1-UTF8",
+      "status": "pass",
+      "detail": "50 source text files decode without replacement characters"
+    }
+  ],
+  "findings": []
+}

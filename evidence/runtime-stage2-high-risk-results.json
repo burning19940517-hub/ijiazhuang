@@ -1,0 +1,206 @@
+{
+  "schemaVersion": "1.0",
+  "stage": "interaction-stage-2-customer-high-risk",
+  "generatedAt": "2026-08-02T08:12:30.354Z",
+  "passed": 18,
+  "failed": 0,
+  "results": [
+    {
+      "id": "S2-HR-LOGIN-INVALID-AGREEMENT",
+      "status": "pass",
+      "actual": {
+        "pageId": "C-LOGIN-01",
+        "validation": "visible"
+      },
+      "startedAt": "2026-08-02T08:12:27.279Z",
+      "finishedAt": "2026-08-02T08:12:27.688Z",
+      "validator": "Playwright high-risk semantic sequence"
+    },
+    {
+      "id": "S2-HR-LOGIN-SUCCESS-REFRESH",
+      "status": "pass",
+      "actual": {
+        "before": "signed-in",
+        "after": "signed-in"
+      },
+      "startedAt": "2026-08-02T08:12:27.688Z",
+      "finishedAt": "2026-08-02T08:12:27.877Z",
+      "validator": "Playwright high-risk semantic sequence"
+    },
+    {
+      "id": "S2-HR-NAV-C-01",
+      "status": "pass",
+      "actual": {
+        "label": "主页",
+        "pageId": "C-01"
+      },
+      "startedAt": "2026-08-02T08:12:27.877Z",
+      "finishedAt": "2026-08-02T08:12:27.978Z",
+      "validator": "Playwright high-risk semantic sequence"
+    },
+    {
+      "id": "S2-HR-NAV-C-11-01",
+      "status": "pass",
+      "actual": {
+        "label": "找工帮",
+        "pageId": "C-11-01"
+      },
+      "startedAt": "2026-08-02T08:12:27.978Z",
+      "finishedAt": "2026-08-02T08:12:28.079Z",
+      "validator": "Playwright high-risk semantic sequence"
+    },
+    {
+      "id": "S2-HR-NAV-C-13",
+      "status": "pass",
+      "actual": {
+        "label": "消息",
+        "pageId": "C-13"
+      },
+      "startedAt": "2026-08-02T08:12:28.079Z",
+      "finishedAt": "2026-08-02T08:12:28.312Z",
+      "validator": "Playwright high-risk semantic sequence"
+    },
+    {
+      "id": "S2-HR-NAV-C-15",
+      "status": "pass",
+      "actual": {
+        "label": "我的",
+        "pageId": "C-15"
+      },
+      "startedAt": "2026-08-02T08:12:28.312Z",
+      "finishedAt": "2026-08-02T08:12:28.408Z",
+      "validator": "Playwright high-risk semantic sequence"
+    },
+    {
+      "id": "S2-HR-SEARCH-FILTER-MUTATION",
+      "status": "pass",
+      "actual": {
+        "keyword": "奶油厨房",
+        "resultCount": 6
+      },
+      "startedAt": "2026-08-02T08:12:28.408Z",
+      "finishedAt": "2026-08-02T08:12:28.522Z",
+      "validator": "Playwright high-risk semantic sequence"
+    },
+    {
+      "id": "S2-HR-PROFILE-INVALID-PRESERVES",
+      "status": "pass",
+      "actual": {
+        "validation": "visible"
+      },
+      "startedAt": "2026-08-02T08:12:28.522Z",
+      "finishedAt": "2026-08-02T08:12:28.655Z",
+      "validator": "Playwright high-risk semantic sequence"
+    },
+    {
+      "id": "S2-HR-PROFILE-SAVE-REFRESH",
+      "status": "pass",
+      "actual": {
+        "nickname": "顾念安·成都"
+      },
+      "startedAt": "2026-08-02T08:12:28.655Z",
+      "finishedAt": "2026-08-02T08:12:28.842Z",
+      "validator": "Playwright high-risk semantic sequence"
+    },
+    {
+      "id": "S2-HR-ADDRESS-INVALID",
+      "status": "pass",
+      "actual": {
+        "validation": "visible"
+      },
+      "startedAt": "2026-08-02T08:12:28.842Z",
+      "finishedAt": "2026-08-02T08:12:29.002Z",
+      "validator": "Playwright high-risk semantic sequence"
+    },
+    {
+      "id": "S2-HR-ADDRESS-IDEMPOTENT",
+      "status": "pass",
+      "actual": {
+        "before": 2,
+        "afterFirst": 3,
+        "afterSecond": 3
+      },
+      "startedAt": "2026-08-02T08:12:29.002Z",
+      "finishedAt": "2026-08-02T08:12:29.120Z",
+      "validator": "Playwright high-risk semantic sequence"
+    },
+    {
+      "id": "S2-HR-MESSAGE-CONTACT-ALLOWED-IDEMPOTENT",
+      "status": "pass",
+      "actual": {
+        "first": 1,
+        "second": 1,
+        "contactAllowed": true
+      },
+      "startedAt": "2026-08-02T08:12:29.120Z",
+      "finishedAt": "2026-08-02T08:12:29.453Z",
+      "validator": "Playwright high-risk semantic sequence"
+    },
+    {
+      "id": "S2-HR-REFUND-BEFORE-SHIP-IDEMPOTENT",
+      "status": "pass",
+      "actual": {
+        "first": 1,
+        "second": 1,
+        "status": "pending-platform-review"
+      },
+      "startedAt": "2026-08-02T08:12:29.453Z",
+      "finishedAt": "2026-08-02T08:12:29.673Z",
+      "validator": "Playwright high-risk semantic sequence"
+    },
+    {
+      "id": "S2-HR-REFUND-AFTER-SHIP-ROUTES-SUPPORT",
+      "status": "pass",
+      "actual": {
+        "pageId": "C-14",
+        "directRefundButton": 0
+      },
+      "startedAt": "2026-08-02T08:12:29.673Z",
+      "finishedAt": "2026-08-02T08:12:29.737Z",
+      "validator": "Playwright high-risk semantic sequence"
+    },
+    {
+      "id": "S2-HR-WITHDRAWAL-MINIMUM",
+      "status": "pass",
+      "actual": {
+        "withdrawals": 0,
+        "availableCents": 128680
+      },
+      "startedAt": "2026-08-02T08:12:29.737Z",
+      "finishedAt": "2026-08-02T08:12:29.883Z",
+      "validator": "Playwright high-risk semantic sequence"
+    },
+    {
+      "id": "S2-HR-WITHDRAWAL-IDEMPOTENT",
+      "status": "pass",
+      "actual": {
+        "withdrawals": 1,
+        "availableCents": 118680
+      },
+      "startedAt": "2026-08-02T08:12:29.883Z",
+      "finishedAt": "2026-08-02T08:12:30.053Z",
+      "validator": "Playwright high-risk semantic sequence"
+    },
+    {
+      "id": "S2-HR-AFTERSALE-CREATE-IDEMPOTENT",
+      "status": "pass",
+      "actual": {
+        "count": 1,
+        "status": "pending-review"
+      },
+      "startedAt": "2026-08-02T08:12:30.053Z",
+      "finishedAt": "2026-08-02T08:12:30.237Z",
+      "validator": "Playwright high-risk semantic sequence"
+    },
+    {
+      "id": "S2-HR-BROWSER-BACK-FORWARD",
+      "status": "pass",
+      "actual": {
+        "pageId": "C-02"
+      },
+      "startedAt": "2026-08-02T08:12:30.237Z",
+      "finishedAt": "2026-08-02T08:12:30.354Z",
+      "validator": "Playwright high-risk semantic sequence"
+    }
+  ]
+}

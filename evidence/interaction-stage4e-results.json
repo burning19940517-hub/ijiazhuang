@@ -1,0 +1,70 @@
+{
+  "schemaVersion": "1.0",
+  "stage": "interaction-stage-4e-admin-content-system",
+  "candidateVersion": "2.6.0-interaction-stage4e-admin-candidate",
+  "status": "pass",
+  "scope": {
+    "pages": 17,
+    "scenarios": 135,
+    "materialControls": 479,
+    "baselinePassed": 0,
+    "newPassed": 479,
+    "failed": 0,
+    "blocked": 0,
+    "notRun": 0,
+    "controlReduction": 0
+  },
+  "fullProduct": {
+    "pages": 203,
+    "implementedPages": 203,
+    "scenarios": 1370,
+    "materialControls": 4237,
+    "evidenceDerivedControls": 4237,
+    "pendingControls": 0,
+    "runtimeTests": 4245,
+    "runtimePass": 4245,
+    "runtimeFail": 0,
+    "runtimeBlocked": 0,
+    "runtimeNotRun": 0
+  },
+  "runtime": {
+    "mainContracts": { "passed": 479, "failed": 0 },
+    "highRisk": { "passed": 15, "failed": 0 },
+    "visibilityMap": { "mapped": 479, "missing": 0, "duplicates": 0 },
+    "desktopViewports": { "checks": 68, "failed": 0, "widths": [1280, 1440, 1600, 1920] },
+    "complexSurfaces": { "checks": 5, "failed": 0 },
+    "browserChecks": { "total": 76, "failed": 0, "consoleErrors": 0, "pageErrors": 0, "httpErrors": 0 },
+    "staticChecks": { "passed": 28, "failed": 0 },
+    "manifestNonStrict": "pass",
+    "manifestStrict": "pass"
+  },
+  "regression": {
+    "stage1": { "main": "59/59", "failed": 0 },
+    "stage2": { "main": "470/470", "highRisk": "18/18", "failed": 0 },
+    "stage3": { "main": "285/285", "highRisk": "10/10", "failed": 0 },
+    "stage4a": { "main": "664/664", "highRisk": "11/11", "failed": 0 },
+    "stage4b": { "main": "910/910", "highRisk": "12/12", "failed": 0 },
+    "stage4c": { "main": "869/869", "highRisk": "14/14", "failed": 0 },
+    "stage4d": { "main": "509/509", "highRisk": "14/14", "failed": 0 }
+  },
+  "recovery": {
+    "path": "evidence/baselines/2.5.0-interaction-stage4d-admin-candidate-source.zip",
+    "bytes": 18332570,
+    "sha256": "2EA507026001DEE7ED62A3305F75C57432DD1A80B59C24A6637210DB90FD3763"
+  },
+  "evidence": {
+    "contract": "runtime-contract-stage4e-admin.json",
+    "controlResults": "evidence/runtime-stage4e-admin-results.json",
+    "highRiskResults": "evidence/runtime-stage4e-high-risk-results.json",
+    "browserQa": "evidence/interaction-stage4e-browser-qa.json",
+    "staticQa": "evidence/interaction-stage4e-static-qa.json",
+    "screenshots": "evidence/interaction-stage4e-screenshots/",
+    "report": "evidence/交互阶段4E内容配置权限风控验收报告.md"
+  },
+  "boundaries": {
+    "externalSystems": "deterministic-local-simulation",
+    "stage5Started": false,
+    "deployed": false,
+    "gitPushed": false
+  }
+}

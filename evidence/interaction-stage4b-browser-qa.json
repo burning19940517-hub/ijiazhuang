@@ -1,0 +1,1451 @@
+{
+  "schemaVersion": "1.0",
+  "stage": "interaction-stage-4b-admin-responsive-browser",
+  "generatedAt": "2026-08-02T08:13:28.951Z",
+  "checkedPages": 39,
+  "viewportChecks": 156,
+  "passed": 159,
+  "failed": 0,
+  "consoleErrors": [],
+  "pageErrors": [],
+  "httpFailures": [],
+  "screenshots": [
+    "evidence/interaction-stage4b-screenshots/A-05-02-report-return.png",
+    "evidence/interaction-stage4b-screenshots/A-05-05-replacement.png",
+    "evidence/interaction-stage4b-screenshots/A-05-06-preorder.png",
+    "evidence/interaction-stage4b-screenshots/A-06-02-order.png",
+    "evidence/interaction-stage4b-screenshots/A-06-07-split.png",
+    "evidence/interaction-stage4b-screenshots/A-06-13-gate.png",
+    "evidence/interaction-stage4b-screenshots/A-06-17-variation.png",
+    "evidence/interaction-stage4b-screenshots/A-06-18-remediation.png",
+    "evidence/interaction-stage4b-screenshots/A-07-04-dispatch.png"
+  ],
+  "checks": [
+    {
+      "pageId": "A-05-01",
+      "viewport": "1280",
+      "expectedWidth": 1280,
+      "actualWidth": 1280,
+      "productOverflow": 0,
+      "fixedEscape": 0,
+      "status": "pass"
+    },
+    {
+      "pageId": "A-05-01",
+      "viewport": "1440",
+      "expectedWidth": 1440,
+      "actualWidth": 1440,
+      "productOverflow": 0,
+      "fixedEscape": 0,
+      "status": "pass"
+    },
+    {
+      "pageId": "A-05-01",
+      "viewport": "1600",
+      "expectedWidth": 1600,
+      "actualWidth": 1600,
+      "productOverflow": 0,
+      "fixedEscape": 0,
+      "status": "pass"
+    },
+    {
+      "pageId": "A-05-01",
+      "viewport": "1920",
+      "expectedWidth": 1920,
+      "actualWidth": 1920,
+      "productOverflow": 0,
+      "fixedEscape": 0,
+      "status": "pass"
+    },
+    {
+      "pageId": "A-05-02",
+      "viewport": "1280",
+      "expectedWidth": 1280,
+      "actualWidth": 1280,
+      "productOverflow": 0,
+      "fixedEscape": 0,
+      "status": "pass"
+    },
+    {
+      "pageId": "A-05-02",
+      "viewport": "1440",
+      "expectedWidth": 1440,
+      "actualWidth": 1440,
+      "productOverflow": 0,
+      "fixedEscape": 0,
+      "status": "pass"
+    },
+    {
+      "pageId": "A-05-02",
+      "viewport": "1600",
+      "expectedWidth": 1600,
+      "actualWidth": 1600,
+      "productOverflow": 0,
+      "fixedEscape": 0,
+      "status": "pass"
+    },
+    {
+      "pageId": "A-05-02",
+      "viewport": "1920",
+      "expectedWidth": 1920,
+      "actualWidth": 1920,
+      "productOverflow": 0,
+      "fixedEscape": 0,
+      "status": "pass"
+    },
+    {
+      "pageId": "A-05-03",
+      "viewport": "1280",
+      "expectedWidth": 1280,
+      "actualWidth": 1280,
+      "productOverflow": 0,
+      "fixedEscape": 0,
+      "status": "pass"
+    },
+    {
+      "pageId": "A-05-03",
+      "viewport": "1440",
+      "expectedWidth": 1440,
+      "actualWidth": 1440,
+      "productOverflow": 0,
+      "fixedEscape": 0,
+      "status": "pass"
+    },
+    {
+      "pageId": "A-05-03",
+      "viewport": "1600",
+      "expectedWidth": 1600,
+      "actualWidth": 1600,
+      "productOverflow": 0,
+      "fixedEscape": 0,
+      "status": "pass"
+    },
+    {
+      "pageId": "A-05-03",
+      "viewport": "1920",
+      "expectedWidth": 1920,
+      "actualWidth": 1920,
+      "productOverflow": 0,
+      "fixedEscape": 0,
+      "status": "pass"
+    },
+    {
+      "pageId": "A-05-04",
+      "viewport": "1280",
+      "expectedWidth": 1280,
+      "actualWidth": 1280,
+      "productOverflow": 0,
+      "fixedEscape": 0,
+      "status": "pass"
+    },
+    {
+      "pageId": "A-05-04",
+      "viewport": "1440",
+      "expectedWidth": 1440,
+      "actualWidth": 1440,
+      "productOverflow": 0,
+      "fixedEscape": 0,
+      "status": "pass"
+    },
+    {
+      "pageId": "A-05-04",
+      "viewport": "1600",
+      "expectedWidth": 1600,
+      "actualWidth": 1600,
+      "productOverflow": 0,
+      "fixedEscape": 0,
+      "status": "pass"
+    },
+    {
+      "pageId": "A-05-04",
+      "viewport": "1920",
+      "expectedWidth": 1920,
+      "actualWidth": 1920,
+      "productOverflow": 0,
+      "fixedEscape": 0,
+      "status": "pass"
+    },
+    {
+      "pageId": "A-05-05",
+      "viewport": "1280",
+      "expectedWidth": 1280,
+      "actualWidth": 1280,
+      "productOverflow": 0,
+      "fixedEscape": 0,
+      "status": "pass"
+    },
+    {
+      "pageId": "A-05-05",
+      "viewport": "1440",
+      "expectedWidth": 1440,
+      "actualWidth": 1440,
+      "productOverflow": 0,
+      "fixedEscape": 0,
+      "status": "pass"
+    },
+    {
+      "pageId": "A-05-05",
+      "viewport": "1600",
+      "expectedWidth": 1600,
+      "actualWidth": 1600,
+      "productOverflow": 0,
+      "fixedEscape": 0,
+      "status": "pass"
+    },
+    {
+      "pageId": "A-05-05",
+      "viewport": "1920",
+      "expectedWidth": 1920,
+      "actualWidth": 1920,
+      "productOverflow": 0,
+      "fixedEscape": 0,
+      "status": "pass"
+    },
+    {
+      "pageId": "A-05-06",
+      "viewport": "1280",
+      "expectedWidth": 1280,
+      "actualWidth": 1280,
+      "productOverflow": 0,
+      "fixedEscape": 0,
+      "status": "pass"
+    },
+    {
+      "pageId": "A-05-06",
+      "viewport": "1440",
+      "expectedWidth": 1440,
+      "actualWidth": 1440,
+      "productOverflow": 0,
+      "fixedEscape": 0,
+      "status": "pass"
+    },
+    {
+      "pageId": "A-05-06",
+      "viewport": "1600",
+      "expectedWidth": 1600,
+      "actualWidth": 1600,
+      "productOverflow": 0,
+      "fixedEscape": 0,
+      "status": "pass"
+    },
+    {
+      "pageId": "A-05-06",
+      "viewport": "1920",
+      "expectedWidth": 1920,
+      "actualWidth": 1920,
+      "productOverflow": 0,
+      "fixedEscape": 0,
+      "status": "pass"
+    },
+    {
+      "pageId": "A-05-07",
+      "viewport": "1280",
+      "expectedWidth": 1280,
+      "actualWidth": 1280,
+      "productOverflow": 0,
+      "fixedEscape": 0,
+      "status": "pass"
+    },
+    {
+      "pageId": "A-05-07",
+      "viewport": "1440",
+      "expectedWidth": 1440,
+      "actualWidth": 1440,
+      "productOverflow": 0,
+      "fixedEscape": 0,
+      "status": "pass"
+    },
+    {
+      "pageId": "A-05-07",
+      "viewport": "1600",
+      "expectedWidth": 1600,
+      "actualWidth": 1600,
+      "productOverflow": 0,
+      "fixedEscape": 0,
+      "status": "pass"
+    },
+    {
+      "pageId": "A-05-07",
+      "viewport": "1920",
+      "expectedWidth": 1920,
+      "actualWidth": 1920,
+      "productOverflow": 0,
+      "fixedEscape": 0,
+      "status": "pass"
+    },
+    {
+      "pageId": "A-05-08",
+      "viewport": "1280",
+      "expectedWidth": 1280,
+      "actualWidth": 1280,
+      "productOverflow": 0,
+      "fixedEscape": 0,
+      "status": "pass"
+    },
+    {
+      "pageId": "A-05-08",
+      "viewport": "1440",
+      "expectedWidth": 1440,
+      "actualWidth": 1440,
+      "productOverflow": 0,
+      "fixedEscape": 0,
+      "status": "pass"
+    },
+    {
+      "pageId": "A-05-08",
+      "viewport": "1600",
+      "expectedWidth": 1600,
+      "actualWidth": 1600,
+      "productOverflow": 0,
+      "fixedEscape": 0,
+      "status": "pass"
+    },
+    {
+      "pageId": "A-05-08",
+      "viewport": "1920",
+      "expectedWidth": 1920,
+      "actualWidth": 1920,
+      "productOverflow": 0,
+      "fixedEscape": 0,
+      "status": "pass"
+    },
+    {
+      "pageId": "A-05-09",
+      "viewport": "1280",
+      "expectedWidth": 1280,
+      "actualWidth": 1280,
+      "productOverflow": 0,
+      "fixedEscape": 0,
+      "status": "pass"
+    },
+    {
+      "pageId": "A-05-09",
+      "viewport": "1440",
+      "expectedWidth": 1440,
+      "actualWidth": 1440,
+      "productOverflow": 0,
+      "fixedEscape": 0,
+      "status": "pass"
+    },
+    {
+      "pageId": "A-05-09",
+      "viewport": "1600",
+      "expectedWidth": 1600,
+      "actualWidth": 1600,
+      "productOverflow": 0,
+      "fixedEscape": 0,
+      "status": "pass"
+    },
+    {
+      "pageId": "A-05-09",
+      "viewport": "1920",
+      "expectedWidth": 1920,
+      "actualWidth": 1920,
+      "productOverflow": 0,
+      "fixedEscape": 0,
+      "status": "pass"
+    },
+    {
+      "pageId": "A-05-10",
+      "viewport": "1280",
+      "expectedWidth": 1280,
+      "actualWidth": 1280,
+      "productOverflow": 0,
+      "fixedEscape": 0,
+      "status": "pass"
+    },
+    {
+      "pageId": "A-05-10",
+      "viewport": "1440",
+      "expectedWidth": 1440,
+      "actualWidth": 1440,
+      "productOverflow": 0,
+      "fixedEscape": 0,
+      "status": "pass"
+    },
+    {
+      "pageId": "A-05-10",
+      "viewport": "1600",
+      "expectedWidth": 1600,
+      "actualWidth": 1600,
+      "productOverflow": 0,
+      "fixedEscape": 0,
+      "status": "pass"
+    },
+    {
+      "pageId": "A-05-10",
+      "viewport": "1920",
+      "expectedWidth": 1920,
+      "actualWidth": 1920,
+      "productOverflow": 0,
+      "fixedEscape": 0,
+      "status": "pass"
+    },
+    {
+      "pageId": "A-05-11",
+      "viewport": "1280",
+      "expectedWidth": 1280,
+      "actualWidth": 1280,
+      "productOverflow": 0,
+      "fixedEscape": 0,
+      "status": "pass"
+    },
+    {
+      "pageId": "A-05-11",
+      "viewport": "1440",
+      "expectedWidth": 1440,
+      "actualWidth": 1440,
+      "productOverflow": 0,
+      "fixedEscape": 0,
+      "status": "pass"
+    },
+    {
+      "pageId": "A-05-11",
+      "viewport": "1600",
+      "expectedWidth": 1600,
+      "actualWidth": 1600,
+      "productOverflow": 0,
+      "fixedEscape": 0,
+      "status": "pass"
+    },
+    {
+      "pageId": "A-05-11",
+      "viewport": "1920",
+      "expectedWidth": 1920,
+      "actualWidth": 1920,
+      "productOverflow": 0,
+      "fixedEscape": 0,
+      "status": "pass"
+    },
+    {
+      "pageId": "A-05-12",
+      "viewport": "1280",
+      "expectedWidth": 1280,
+      "actualWidth": 1280,
+      "productOverflow": 0,
+      "fixedEscape": 0,
+      "status": "pass"
+    },
+    {
+      "pageId": "A-05-12",
+      "viewport": "1440",
+      "expectedWidth": 1440,
+      "actualWidth": 1440,
+      "productOverflow": 0,
+      "fixedEscape": 0,
+      "status": "pass"
+    },
+    {
+      "pageId": "A-05-12",
+      "viewport": "1600",
+      "expectedWidth": 1600,
+      "actualWidth": 1600,
+      "productOverflow": 0,
+      "fixedEscape": 0,
+      "status": "pass"
+    },
+    {
+      "pageId": "A-05-12",
+      "viewport": "1920",
+      "expectedWidth": 1920,
+      "actualWidth": 1920,
+      "productOverflow": 0,
+      "fixedEscape": 0,
+      "status": "pass"
+    },
+    {
+      "pageId": "A-05-13",
+      "viewport": "1280",
+      "expectedWidth": 1280,
+      "actualWidth": 1280,
+      "productOverflow": 0,
+      "fixedEscape": 0,
+      "status": "pass"
+    },
+    {
+      "pageId": "A-05-13",
+      "viewport": "1440",
+      "expectedWidth": 1440,
+      "actualWidth": 1440,
+      "productOverflow": 0,
+      "fixedEscape": 0,
+      "status": "pass"
+    },
+    {
+      "pageId": "A-05-13",
+      "viewport": "1600",
+      "expectedWidth": 1600,
+      "actualWidth": 1600,
+      "productOverflow": 0,
+      "fixedEscape": 0,
+      "status": "pass"
+    },
+    {
+      "pageId": "A-05-13",
+      "viewport": "1920",
+      "expectedWidth": 1920,
+      "actualWidth": 1920,
+      "productOverflow": 0,
+      "fixedEscape": 0,
+      "status": "pass"
+    },
+    {
+      "pageId": "A-06-01",
+      "viewport": "1280",
+      "expectedWidth": 1280,
+      "actualWidth": 1280,
+      "productOverflow": 0,
+      "fixedEscape": 0,
+      "status": "pass"
+    },
+    {
+      "pageId": "A-06-01",
+      "viewport": "1440",
+      "expectedWidth": 1440,
+      "actualWidth": 1440,
+      "productOverflow": 0,
+      "fixedEscape": 0,
+      "status": "pass"
+    },
+    {
+      "pageId": "A-06-01",
+      "viewport": "1600",
+      "expectedWidth": 1600,
+      "actualWidth": 1600,
+      "productOverflow": 0,
+      "fixedEscape": 0,
+      "status": "pass"
+    },
+    {
+      "pageId": "A-06-01",
+      "viewport": "1920",
+      "expectedWidth": 1920,
+      "actualWidth": 1920,
+      "productOverflow": 0,
+      "fixedEscape": 0,
+      "status": "pass"
+    },
+    {
+      "pageId": "A-06-02",
+      "viewport": "1280",
+      "expectedWidth": 1280,
+      "actualWidth": 1280,
+      "productOverflow": 0,
+      "fixedEscape": 0,
+      "status": "pass"
+    },
+    {
+      "pageId": "A-06-02",
+      "viewport": "1440",
+      "expectedWidth": 1440,
+      "actualWidth": 1440,
+      "productOverflow": 0,
+      "fixedEscape": 0,
+      "status": "pass"
+    },
+    {
+      "pageId": "A-06-02",
+      "viewport": "1600",
+      "expectedWidth": 1600,
+      "actualWidth": 1600,
+      "productOverflow": 0,
+      "fixedEscape": 0,
+      "status": "pass"
+    },
+    {
+      "pageId": "A-06-02",
+      "viewport": "1920",
+      "expectedWidth": 1920,
+      "actualWidth": 1920,
+      "productOverflow": 0,
+      "fixedEscape": 0,
+      "status": "pass"
+    },
+    {
+      "pageId": "A-06-03",
+      "viewport": "1280",
+      "expectedWidth": 1280,
+      "actualWidth": 1280,
+      "productOverflow": 0,
+      "fixedEscape": 0,
+      "status": "pass"
+    },
+    {
+      "pageId": "A-06-03",
+      "viewport": "1440",
+      "expectedWidth": 1440,
+      "actualWidth": 1440,
+      "productOverflow": 0,
+      "fixedEscape": 0,
+      "status": "pass"
+    },
+    {
+      "pageId": "A-06-03",
+      "viewport": "1600",
+      "expectedWidth": 1600,
+      "actualWidth": 1600,
+      "productOverflow": 0,
+      "fixedEscape": 0,
+      "status": "pass"
+    },
+    {
+      "pageId": "A-06-03",
+      "viewport": "1920",
+      "expectedWidth": 1920,
+      "actualWidth": 1920,
+      "productOverflow": 0,
+      "fixedEscape": 0,
+      "status": "pass"
+    },
+    {
+      "pageId": "A-06-04",
+      "viewport": "1280",
+      "expectedWidth": 1280,
+      "actualWidth": 1280,
+      "productOverflow": 0,
+      "fixedEscape": 0,
+      "status": "pass"
+    },
+    {
+      "pageId": "A-06-04",
+      "viewport": "1440",
+      "expectedWidth": 1440,
+      "actualWidth": 1440,
+      "productOverflow": 0,
+      "fixedEscape": 0,
+      "status": "pass"
+    },
+    {
+      "pageId": "A-06-04",
+      "viewport": "1600",
+      "expectedWidth": 1600,
+      "actualWidth": 1600,
+      "productOverflow": 0,
+      "fixedEscape": 0,
+      "status": "pass"
+    },
+    {
+      "pageId": "A-06-04",
+      "viewport": "1920",
+      "expectedWidth": 1920,
+      "actualWidth": 1920,
+      "productOverflow": 0,
+      "fixedEscape": 0,
+      "status": "pass"
+    },
+    {
+      "pageId": "A-06-05",
+      "viewport": "1280",
+      "expectedWidth": 1280,
+      "actualWidth": 1280,
+      "productOverflow": 0,
+      "fixedEscape": 0,
+      "status": "pass"
+    },
+    {
+      "pageId": "A-06-05",
+      "viewport": "1440",
+      "expectedWidth": 1440,
+      "actualWidth": 1440,
+      "productOverflow": 0,
+      "fixedEscape": 0,
+      "status": "pass"
+    },
+    {
+      "pageId": "A-06-05",
+      "viewport": "1600",
+      "expectedWidth": 1600,
+      "actualWidth": 1600,
+      "productOverflow": 0,
+      "fixedEscape": 0,
+      "status": "pass"
+    },
+    {
+      "pageId": "A-06-05",
+      "viewport": "1920",
+      "expectedWidth": 1920,
+      "actualWidth": 1920,
+      "productOverflow": 0,
+      "fixedEscape": 0,
+      "status": "pass"
+    },
+    {
+      "pageId": "A-06-06",
+      "viewport": "1280",
+      "expectedWidth": 1280,
+      "actualWidth": 1280,
+      "productOverflow": 0,
+      "fixedEscape": 0,
+      "status": "pass"
+    },
+    {
+      "pageId": "A-06-06",
+      "viewport": "1440",
+      "expectedWidth": 1440,
+      "actualWidth": 1440,
+      "productOverflow": 0,
+      "fixedEscape": 0,
+      "status": "pass"
+    },
+    {
+      "pageId": "A-06-06",
+      "viewport": "1600",
+      "expectedWidth": 1600,
+      "actualWidth": 1600,
+      "productOverflow": 0,
+      "fixedEscape": 0,
+      "status": "pass"
+    },
+    {
+      "pageId": "A-06-06",
+      "viewport": "1920",
+      "expectedWidth": 1920,
+      "actualWidth": 1920,
+      "productOverflow": 0,
+      "fixedEscape": 0,
+      "status": "pass"
+    },
+    {
+      "pageId": "A-06-07",
+      "viewport": "1280",
+      "expectedWidth": 1280,
+      "actualWidth": 1280,
+      "productOverflow": 0,
+      "fixedEscape": 0,
+      "status": "pass"
+    },
+    {
+      "pageId": "A-06-07",
+      "viewport": "1440",
+      "expectedWidth": 1440,
+      "actualWidth": 1440,
+      "productOverflow": 0,
+      "fixedEscape": 0,
+      "status": "pass"
+    },
+    {
+      "pageId": "A-06-07",
+      "viewport": "1600",
+      "expectedWidth": 1600,
+      "actualWidth": 1600,
+      "productOverflow": 0,
+      "fixedEscape": 0,
+      "status": "pass"
+    },
+    {
+      "pageId": "A-06-07",
+      "viewport": "1920",
+      "expectedWidth": 1920,
+      "actualWidth": 1920,
+      "productOverflow": 0,
+      "fixedEscape": 0,
+      "status": "pass"
+    },
+    {
+      "pageId": "A-06-08",
+      "viewport": "1280",
+      "expectedWidth": 1280,
+      "actualWidth": 1280,
+      "productOverflow": 0,
+      "fixedEscape": 0,
+      "status": "pass"
+    },
+    {
+      "pageId": "A-06-08",
+      "viewport": "1440",
+      "expectedWidth": 1440,
+      "actualWidth": 1440,
+      "productOverflow": 0,
+      "fixedEscape": 0,
+      "status": "pass"
+    },
+    {
+      "pageId": "A-06-08",
+      "viewport": "1600",
+      "expectedWidth": 1600,
+      "actualWidth": 1600,
+      "productOverflow": 0,
+      "fixedEscape": 0,
+      "status": "pass"
+    },
+    {
+      "pageId": "A-06-08",
+      "viewport": "1920",
+      "expectedWidth": 1920,
+      "actualWidth": 1920,
+      "productOverflow": 0,
+      "fixedEscape": 0,
+      "status": "pass"
+    },
+    {
+      "pageId": "A-06-09",
+      "viewport": "1280",
+      "expectedWidth": 1280,
+      "actualWidth": 1280,
+      "productOverflow": 0,
+      "fixedEscape": 0,
+      "status": "pass"
+    },
+    {
+      "pageId": "A-06-09",
+      "viewport": "1440",
+      "expectedWidth": 1440,
+      "actualWidth": 1440,
+      "productOverflow": 0,
+      "fixedEscape": 0,
+      "status": "pass"
+    },
+    {
+      "pageId": "A-06-09",
+      "viewport": "1600",
+      "expectedWidth": 1600,
+      "actualWidth": 1600,
+      "productOverflow": 0,
+      "fixedEscape": 0,
+      "status": "pass"
+    },
+    {
+      "pageId": "A-06-09",
+      "viewport": "1920",
+      "expectedWidth": 1920,
+      "actualWidth": 1920,
+      "productOverflow": 0,
+      "fixedEscape": 0,
+      "status": "pass"
+    },
+    {
+      "pageId": "A-06-10",
+      "viewport": "1280",
+      "expectedWidth": 1280,
+      "actualWidth": 1280,
+      "productOverflow": 0,
+      "fixedEscape": 0,
+      "status": "pass"
+    },
+    {
+      "pageId": "A-06-10",
+      "viewport": "1440",
+      "expectedWidth": 1440,
+      "actualWidth": 1440,
+      "productOverflow": 0,
+      "fixedEscape": 0,
+      "status": "pass"
+    },
+    {
+      "pageId": "A-06-10",
+      "viewport": "1600",
+      "expectedWidth": 1600,
+      "actualWidth": 1600,
+      "productOverflow": 0,
+      "fixedEscape": 0,
+      "status": "pass"
+    },
+    {
+      "pageId": "A-06-10",
+      "viewport": "1920",
+      "expectedWidth": 1920,
+      "actualWidth": 1920,
+      "productOverflow": 0,
+      "fixedEscape": 0,
+      "status": "pass"
+    },
+    {
+      "pageId": "A-06-11",
+      "viewport": "1280",
+      "expectedWidth": 1280,
+      "actualWidth": 1280,
+      "productOverflow": 0,
+      "fixedEscape": 0,
+      "status": "pass"
+    },
+    {
+      "pageId": "A-06-11",
+      "viewport": "1440",
+      "expectedWidth": 1440,
+      "actualWidth": 1440,
+      "productOverflow": 0,
+      "fixedEscape": 0,
+      "status": "pass"
+    },
+    {
+      "pageId": "A-06-11",
+      "viewport": "1600",
+      "expectedWidth": 1600,
+      "actualWidth": 1600,
+      "productOverflow": 0,
+      "fixedEscape": 0,
+      "status": "pass"
+    },
+    {
+      "pageId": "A-06-11",
+      "viewport": "1920",
+      "expectedWidth": 1920,
+      "actualWidth": 1920,
+      "productOverflow": 0,
+      "fixedEscape": 0,
+      "status": "pass"
+    },
+    {
+      "pageId": "A-06-12",
+      "viewport": "1280",
+      "expectedWidth": 1280,
+      "actualWidth": 1280,
+      "productOverflow": 0,
+      "fixedEscape": 0,
+      "status": "pass"
+    },
+    {
+      "pageId": "A-06-12",
+      "viewport": "1440",
+      "expectedWidth": 1440,
+      "actualWidth": 1440,
+      "productOverflow": 0,
+      "fixedEscape": 0,
+      "status": "pass"
+    },
+    {
+      "pageId": "A-06-12",
+      "viewport": "1600",
+      "expectedWidth": 1600,
+      "actualWidth": 1600,
+      "productOverflow": 0,
+      "fixedEscape": 0,
+      "status": "pass"
+    },
+    {
+      "pageId": "A-06-12",
+      "viewport": "1920",
+      "expectedWidth": 1920,
+      "actualWidth": 1920,
+      "productOverflow": 0,
+      "fixedEscape": 0,
+      "status": "pass"
+    },
+    {
+      "pageId": "A-06-13",
+      "viewport": "1280",
+      "expectedWidth": 1280,
+      "actualWidth": 1280,
+      "productOverflow": 0,
+      "fixedEscape": 0,
+      "status": "pass"
+    },
+    {
+      "pageId": "A-06-13",
+      "viewport": "1440",
+      "expectedWidth": 1440,
+      "actualWidth": 1440,
+      "productOverflow": 0,
+      "fixedEscape": 0,
+      "status": "pass"
+    },
+    {
+      "pageId": "A-06-13",
+      "viewport": "1600",
+      "expectedWidth": 1600,
+      "actualWidth": 1600,
+      "productOverflow": 0,
+      "fixedEscape": 0,
+      "status": "pass"
+    },
+    {
+      "pageId": "A-06-13",
+      "viewport": "1920",
+      "expectedWidth": 1920,
+      "actualWidth": 1920,
+      "productOverflow": 0,
+      "fixedEscape": 0,
+      "status": "pass"
+    },
+    {
+      "pageId": "A-06-14",
+      "viewport": "1280",
+      "expectedWidth": 1280,
+      "actualWidth": 1280,
+      "productOverflow": 0,
+      "fixedEscape": 0,
+      "status": "pass"
+    },
+    {
+      "pageId": "A-06-14",
+      "viewport": "1440",
+      "expectedWidth": 1440,
+      "actualWidth": 1440,
+      "productOverflow": 0,
+      "fixedEscape": 0,
+      "status": "pass"
+    },
+    {
+      "pageId": "A-06-14",
+      "viewport": "1600",
+      "expectedWidth": 1600,
+      "actualWidth": 1600,
+      "productOverflow": 0,
+      "fixedEscape": 0,
+      "status": "pass"
+    },
+    {
+      "pageId": "A-06-14",
+      "viewport": "1920",
+      "expectedWidth": 1920,
+      "actualWidth": 1920,
+      "productOverflow": 0,
+      "fixedEscape": 0,
+      "status": "pass"
+    },
+    {
+      "pageId": "A-06-15",
+      "viewport": "1280",
+      "expectedWidth": 1280,
+      "actualWidth": 1280,
+      "productOverflow": 0,
+      "fixedEscape": 0,
+      "status": "pass"
+    },
+    {
+      "pageId": "A-06-15",
+      "viewport": "1440",
+      "expectedWidth": 1440,
+      "actualWidth": 1440,
+      "productOverflow": 0,
+      "fixedEscape": 0,
+      "status": "pass"
+    },
+    {
+      "pageId": "A-06-15",
+      "viewport": "1600",
+      "expectedWidth": 1600,
+      "actualWidth": 1600,
+      "productOverflow": 0,
+      "fixedEscape": 0,
+      "status": "pass"
+    },
+    {
+      "pageId": "A-06-15",
+      "viewport": "1920",
+      "expectedWidth": 1920,
+      "actualWidth": 1920,
+      "productOverflow": 0,
+      "fixedEscape": 0,
+      "status": "pass"
+    },
+    {
+      "pageId": "A-06-16",
+      "viewport": "1280",
+      "expectedWidth": 1280,
+      "actualWidth": 1280,
+      "productOverflow": 0,
+      "fixedEscape": 0,
+      "status": "pass"
+    },
+    {
+      "pageId": "A-06-16",
+      "viewport": "1440",
+      "expectedWidth": 1440,
+      "actualWidth": 1440,
+      "productOverflow": 0,
+      "fixedEscape": 0,
+      "status": "pass"
+    },
+    {
+      "pageId": "A-06-16",
+      "viewport": "1600",
+      "expectedWidth": 1600,
+      "actualWidth": 1600,
+      "productOverflow": 0,
+      "fixedEscape": 0,
+      "status": "pass"
+    },
+    {
+      "pageId": "A-06-16",
+      "viewport": "1920",
+      "expectedWidth": 1920,
+      "actualWidth": 1920,
+      "productOverflow": 0,
+      "fixedEscape": 0,
+      "status": "pass"
+    },
+    {
+      "pageId": "A-06-17",
+      "viewport": "1280",
+      "expectedWidth": 1280,
+      "actualWidth": 1280,
+      "productOverflow": 0,
+      "fixedEscape": 0,
+      "status": "pass"
+    },
+    {
+      "pageId": "A-06-17",
+      "viewport": "1440",
+      "expectedWidth": 1440,
+      "actualWidth": 1440,
+      "productOverflow": 0,
+      "fixedEscape": 0,
+      "status": "pass"
+    },
+    {
+      "pageId": "A-06-17",
+      "viewport": "1600",
+      "expectedWidth": 1600,
+      "actualWidth": 1600,
+      "productOverflow": 0,
+      "fixedEscape": 0,
+      "status": "pass"
+    },
+    {
+      "pageId": "A-06-17",
+      "viewport": "1920",
+      "expectedWidth": 1920,
+      "actualWidth": 1920,
+      "productOverflow": 0,
+      "fixedEscape": 0,
+      "status": "pass"
+    },
+    {
+      "pageId": "A-06-18",
+      "viewport": "1280",
+      "expectedWidth": 1280,
+      "actualWidth": 1280,
+      "productOverflow": 0,
+      "fixedEscape": 0,
+      "status": "pass"
+    },
+    {
+      "pageId": "A-06-18",
+      "viewport": "1440",
+      "expectedWidth": 1440,
+      "actualWidth": 1440,
+      "productOverflow": 0,
+      "fixedEscape": 0,
+      "status": "pass"
+    },
+    {
+      "pageId": "A-06-18",
+      "viewport": "1600",
+      "expectedWidth": 1600,
+      "actualWidth": 1600,
+      "productOverflow": 0,
+      "fixedEscape": 0,
+      "status": "pass"
+    },
+    {
+      "pageId": "A-06-18",
+      "viewport": "1920",
+      "expectedWidth": 1920,
+      "actualWidth": 1920,
+      "productOverflow": 0,
+      "fixedEscape": 0,
+      "status": "pass"
+    },
+    {
+      "pageId": "A-07-01",
+      "viewport": "1280",
+      "expectedWidth": 1280,
+      "actualWidth": 1280,
+      "productOverflow": 0,
+      "fixedEscape": 0,
+      "status": "pass"
+    },
+    {
+      "pageId": "A-07-01",
+      "viewport": "1440",
+      "expectedWidth": 1440,
+      "actualWidth": 1440,
+      "productOverflow": 0,
+      "fixedEscape": 0,
+      "status": "pass"
+    },
+    {
+      "pageId": "A-07-01",
+      "viewport": "1600",
+      "expectedWidth": 1600,
+      "actualWidth": 1600,
+      "productOverflow": 0,
+      "fixedEscape": 0,
+      "status": "pass"
+    },
+    {
+      "pageId": "A-07-01",
+      "viewport": "1920",
+      "expectedWidth": 1920,
+      "actualWidth": 1920,
+      "productOverflow": 0,
+      "fixedEscape": 0,
+      "status": "pass"
+    },
+    {
+      "pageId": "A-07-02",
+      "viewport": "1280",
+      "expectedWidth": 1280,
+      "actualWidth": 1280,
+      "productOverflow": 0,
+      "fixedEscape": 0,
+      "status": "pass"
+    },
+    {
+      "pageId": "A-07-02",
+      "viewport": "1440",
+      "expectedWidth": 1440,
+      "actualWidth": 1440,
+      "productOverflow": 0,
+      "fixedEscape": 0,
+      "status": "pass"
+    },
+    {
+      "pageId": "A-07-02",
+      "viewport": "1600",
+      "expectedWidth": 1600,
+      "actualWidth": 1600,
+      "productOverflow": 0,
+      "fixedEscape": 0,
+      "status": "pass"
+    },
+    {
+      "pageId": "A-07-02",
+      "viewport": "1920",
+      "expectedWidth": 1920,
+      "actualWidth": 1920,
+      "productOverflow": 0,
+      "fixedEscape": 0,
+      "status": "pass"
+    },
+    {
+      "pageId": "A-07-03",
+      "viewport": "1280",
+      "expectedWidth": 1280,
+      "actualWidth": 1280,
+      "productOverflow": 0,
+      "fixedEscape": 0,
+      "status": "pass"
+    },
+    {
+      "pageId": "A-07-03",
+      "viewport": "1440",
+      "expectedWidth": 1440,
+      "actualWidth": 1440,
+      "productOverflow": 0,
+      "fixedEscape": 0,
+      "status": "pass"
+    },
+    {
+      "pageId": "A-07-03",
+      "viewport": "1600",
+      "expectedWidth": 1600,
+      "actualWidth": 1600,
+      "productOverflow": 0,
+      "fixedEscape": 0,
+      "status": "pass"
+    },
+    {
+      "pageId": "A-07-03",
+      "viewport": "1920",
+      "expectedWidth": 1920,
+      "actualWidth": 1920,
+      "productOverflow": 0,
+      "fixedEscape": 0,
+      "status": "pass"
+    },
+    {
+      "pageId": "A-07-04",
+      "viewport": "1280",
+      "expectedWidth": 1280,
+      "actualWidth": 1280,
+      "productOverflow": 0,
+      "fixedEscape": 0,
+      "status": "pass"
+    },
+    {
+      "pageId": "A-07-04",
+      "viewport": "1440",
+      "expectedWidth": 1440,
+      "actualWidth": 1440,
+      "productOverflow": 0,
+      "fixedEscape": 0,
+      "status": "pass"
+    },
+    {
+      "pageId": "A-07-04",
+      "viewport": "1600",
+      "expectedWidth": 1600,
+      "actualWidth": 1600,
+      "productOverflow": 0,
+      "fixedEscape": 0,
+      "status": "pass"
+    },
+    {
+      "pageId": "A-07-04",
+      "viewport": "1920",
+      "expectedWidth": 1920,
+      "actualWidth": 1920,
+      "productOverflow": 0,
+      "fixedEscape": 0,
+      "status": "pass"
+    },
+    {
+      "pageId": "A-07-05",
+      "viewport": "1280",
+      "expectedWidth": 1280,
+      "actualWidth": 1280,
+      "productOverflow": 0,
+      "fixedEscape": 0,
+      "status": "pass"
+    },
+    {
+      "pageId": "A-07-05",
+      "viewport": "1440",
+      "expectedWidth": 1440,
+      "actualWidth": 1440,
+      "productOverflow": 0,
+      "fixedEscape": 0,
+      "status": "pass"
+    },
+    {
+      "pageId": "A-07-05",
+      "viewport": "1600",
+      "expectedWidth": 1600,
+      "actualWidth": 1600,
+      "productOverflow": 0,
+      "fixedEscape": 0,
+      "status": "pass"
+    },
+    {
+      "pageId": "A-07-05",
+      "viewport": "1920",
+      "expectedWidth": 1920,
+      "actualWidth": 1920,
+      "productOverflow": 0,
+      "fixedEscape": 0,
+      "status": "pass"
+    },
+    {
+      "pageId": "A-07-06",
+      "viewport": "1280",
+      "expectedWidth": 1280,
+      "actualWidth": 1280,
+      "productOverflow": 0,
+      "fixedEscape": 0,
+      "status": "pass"
+    },
+    {
+      "pageId": "A-07-06",
+      "viewport": "1440",
+      "expectedWidth": 1440,
+      "actualWidth": 1440,
+      "productOverflow": 0,
+      "fixedEscape": 0,
+      "status": "pass"
+    },
+    {
+      "pageId": "A-07-06",
+      "viewport": "1600",
+      "expectedWidth": 1600,
+      "actualWidth": 1600,
+      "productOverflow": 0,
+      "fixedEscape": 0,
+      "status": "pass"
+    },
+    {
+      "pageId": "A-07-06",
+      "viewport": "1920",
+      "expectedWidth": 1920,
+      "actualWidth": 1920,
+      "productOverflow": 0,
+      "fixedEscape": 0,
+      "status": "pass"
+    },
+    {
+      "pageId": "A-07-07",
+      "viewport": "1280",
+      "expectedWidth": 1280,
+      "actualWidth": 1280,
+      "productOverflow": 0,
+      "fixedEscape": 0,
+      "status": "pass"
+    },
+    {
+      "pageId": "A-07-07",
+      "viewport": "1440",
+      "expectedWidth": 1440,
+      "actualWidth": 1440,
+      "productOverflow": 0,
+      "fixedEscape": 0,
+      "status": "pass"
+    },
+    {
+      "pageId": "A-07-07",
+      "viewport": "1600",
+      "expectedWidth": 1600,
+      "actualWidth": 1600,
+      "productOverflow": 0,
+      "fixedEscape": 0,
+      "status": "pass"
+    },
+    {
+      "pageId": "A-07-07",
+      "viewport": "1920",
+      "expectedWidth": 1920,
+      "actualWidth": 1920,
+      "productOverflow": 0,
+      "fixedEscape": 0,
+      "status": "pass"
+    },
+    {
+      "pageId": "A-07-08",
+      "viewport": "1280",
+      "expectedWidth": 1280,
+      "actualWidth": 1280,
+      "productOverflow": 0,
+      "fixedEscape": 0,
+      "status": "pass"
+    },
+    {
+      "pageId": "A-07-08",
+      "viewport": "1440",
+      "expectedWidth": 1440,
+      "actualWidth": 1440,
+      "productOverflow": 0,
+      "fixedEscape": 0,
+      "status": "pass"
+    },
+    {
+      "pageId": "A-07-08",
+      "viewport": "1600",
+      "expectedWidth": 1600,
+      "actualWidth": 1600,
+      "productOverflow": 0,
+      "fixedEscape": 0,
+      "status": "pass"
+    },
+    {
+      "pageId": "A-07-08",
+      "viewport": "1920",
+      "expectedWidth": 1920,
+      "actualWidth": 1920,
+      "productOverflow": 0,
+      "fixedEscape": 0,
+      "status": "pass"
+    },
+    {
+      "pageId": "A-05-02",
+      "viewport": "1440-dialog",
+      "contained": true,
+      "focusedInDialog": true,
+      "status": "pass"
+    },
+    {
+      "pageId": "A-05-02",
+      "viewport": "1440-review-shell",
+      "canvasVsTree": true,
+      "canvasVsAnnotation": true,
+      "status": "pass"
+    },
+    {
+      "pageId": "A-05-02",
+      "viewport": "experience-mode",
+      "treeHidden": true,
+      "annotationHidden": true,
+      "scenarioHidden": true,
+      "status": "pass"
+    }
+  ]
+}

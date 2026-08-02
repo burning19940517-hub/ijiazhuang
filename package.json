@@ -1,6 +1,6 @@
 {
   "name": "aijiazhuang-local-prototype",
-  "version": "1.8.0",
+  "version": "3.0.0",
   "private": true,
   "type": "module",
   "scripts": {
@@ -21,6 +21,54 @@
     "audit:admin:aui7": "node scripts/audit-admin-aui7.mjs",
     "audit:admin:aui8": "node scripts/audit-admin-aui8.mjs",
     "audit:admin:aui9": "node scripts/audit-admin-aui9.mjs",
-    "audit:admin:stage": "node scripts/audit-admin-stage.mjs"
+    "audit:admin:stage": "node scripts/audit-admin-stage.mjs",
+    "audit:ia": "node scripts/audit-ia-fix.mjs",
+    "audit:runtime:stage1": "node \"C:/Users/admin/.codex/skills/deliver-complete-interactive-prototype/scripts/audit_runtime_contract.mjs\" runtime-contract-stage1.json --out evidence/runtime-stage1-results.json",
+    "audit:stage1": "node scripts/audit-interaction-stage1.mjs",
+    "contract:stage2": "node scripts/generate-stage2-contract.mjs",
+    "audit:runtime:stage2": "node \"C:/Users/admin/.codex/skills/deliver-complete-interactive-prototype/scripts/audit_runtime_contract.mjs\" runtime-contract-stage2-customer.json --out evidence/runtime-stage2-customer-results.json",
+    "audit:stage2:high-risk": "node scripts/audit-stage2-high-risk.mjs",
+    "audit:stage2:responsive": "node scripts/audit-stage2-responsive.mjs",
+    "audit:stage2": "node scripts/audit-interaction-stage2.mjs",
+    "contract:stage3": "node scripts/generate-stage3-contract.mjs",
+    "map:stage3": "node scripts/map-stage3-control-scenarios.mjs",
+    "audit:runtime:stage3": "node \"C:/Users/admin/.codex/skills/deliver-complete-interactive-prototype/scripts/audit_runtime_contract.mjs\" runtime-contract-stage3-worker.json --out evidence/runtime-stage3-worker-results.json",
+    "audit:stage3:high-risk": "node scripts/audit-stage3-high-risk.mjs",
+    "audit:stage3:responsive": "node scripts/audit-stage3-responsive.mjs",
+    "audit:stage3": "node scripts/audit-interaction-stage3.mjs"
+    ,"contract:stage4a": "node scripts/generate-stage4a-contract.mjs"
+    ,"map:stage4a": "node scripts/map-stage4a-control-scenarios.mjs"
+    ,"audit:runtime:stage4a": "node \"C:/Users/admin/.codex/skills/deliver-complete-interactive-prototype/scripts/audit_runtime_contract.mjs\" runtime-contract-stage4a-admin.json --out evidence/runtime-stage4a-admin-results.json"
+    ,"audit:stage4a:high-risk": "node scripts/audit-stage4a-high-risk.mjs"
+    ,"audit:stage4a:responsive": "node scripts/audit-stage4a-responsive.mjs"
+    ,"audit:stage4a": "node scripts/audit-interaction-stage4a.mjs"
+    ,"contract:stage4b": "node scripts/generate-stage4b-contract.mjs"
+    ,"map:stage4b": "node scripts/map-stage4b-control-scenarios.mjs"
+    ,"audit:runtime:stage4b": "node \"C:/Users/admin/.codex/skills/deliver-complete-interactive-prototype/scripts/audit_runtime_contract.mjs\" runtime-contract-stage4b-admin.json --out evidence/runtime-stage4b-admin-results.json"
+    ,"audit:stage4b:high-risk": "node scripts/audit-stage4b-high-risk.mjs"
+    ,"audit:stage4b:responsive": "node scripts/audit-stage4b-responsive.mjs"
+    ,"audit:stage4b": "node scripts/audit-interaction-stage4b.mjs"
+    ,"contract:stage4c": "node scripts/generate-stage4c-contract.mjs"
+    ,"map:stage4c": "node scripts/map-stage4c-control-scenarios.mjs"
+    ,"audit:runtime:stage4c": "node \"C:/Users/admin/.codex/skills/deliver-complete-interactive-prototype/scripts/audit_runtime_contract.mjs\" runtime-contract-stage4c-admin.json --out evidence/runtime-stage4c-admin-results.json"
+    ,"audit:stage4c:high-risk": "node scripts/audit-stage4c-high-risk.mjs"
+    ,"audit:stage4c:responsive": "node scripts/audit-stage4c-responsive.mjs"
+    ,"audit:stage4c": "node scripts/audit-interaction-stage4c.mjs"
+    ,"contract:stage4d": "node scripts/generate-stage4d-contract.mjs"
+    ,"map:stage4d": "node scripts/map-stage4d-control-scenarios.mjs"
+    ,"audit:runtime:stage4d": "node \"C:/Users/admin/.codex/skills/deliver-complete-interactive-prototype/scripts/audit_runtime_contract.mjs\" runtime-contract-stage4d-admin.json --out evidence/runtime-stage4d-admin-results.json"
+    ,"audit:stage4d:high-risk": "node scripts/audit-stage4d-high-risk.mjs"
+    ,"audit:stage4d:responsive": "node scripts/audit-stage4d-responsive.mjs"
+    ,"audit:stage4d": "node scripts/audit-interaction-stage4d.mjs"
+    ,"contract:stage4e": "node scripts/generate-stage4e-contract.mjs"
+    ,"map:stage4e": "node scripts/map-stage4e-control-scenarios.mjs"
+    ,"audit:runtime:stage4e": "node \"C:/Users/admin/.codex/skills/deliver-complete-interactive-prototype/scripts/audit_runtime_contract.mjs\" runtime-contract-stage4e-admin.json --out evidence/runtime-stage4e-admin-results.json"
+    ,"audit:stage4e:high-risk": "node scripts/audit-stage4e-high-risk.mjs"
+    ,"audit:stage4e:responsive": "node scripts/audit-stage4e-responsive.mjs"
+    ,"audit:stage4e": "node scripts/audit-interaction-stage4e.mjs"
+    ,"contract:stage5": "node scripts/generate-stage5-contract.mjs"
+    ,"audit:stage5:journeys": "node scripts/audit-stage5-journeys.mjs"
+    ,"audit:stage5:responsive": "node scripts/audit-stage5-responsive.mjs"
+    ,"audit:stage5": "node scripts/audit-interaction-stage5.mjs"
   }
 }

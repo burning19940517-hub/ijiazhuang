@@ -1,0 +1,271 @@
+{
+  "schemaVersion": "1.0",
+  "stage": "interaction-stage-4a-admin-static",
+  "generatedAt": "2026-08-02T04:57:19.340Z",
+  "summary": {
+    "passed": 21,
+    "failed": 0
+  },
+  "counts": {
+    "pages": 36,
+    "scenarios": 214,
+    "materialControls": 664,
+    "stage1PrecoveredInScope": 0,
+    "stage4aNewPass": 664,
+    "fullProductImplementedControls": 1470,
+    "fullProductPendingControls": 2767,
+    "fullProductRuntimePass": 1478,
+    "fullProductRuntimeNotRun": 2767,
+    "fullyImplementedPages": 100,
+    "incompletePages": 103
+  },
+  "checks": [
+    {
+      "id": "S4A-VERSION",
+      "status": "pass",
+      "actual": "2.2.0-interaction-stage4a-admin-candidate",
+      "expected": "2.2.0-interaction-stage4a-admin-candidate"
+    },
+    {
+      "id": "S4A-SCOPE",
+      "status": "pass",
+      "actual": {
+        "pages": 36,
+        "scenarios": 214,
+        "controls": 664
+      },
+      "expected": {
+        "pages": 36,
+        "scenarios": 214,
+        "controls": 664
+      }
+    },
+    {
+      "id": "S4A-SCOPE-PAGES",
+      "status": "pass",
+      "actual": {
+        "implemented": 36
+      },
+      "expected": {
+        "implemented": 36
+      }
+    },
+    {
+      "id": "S4A-SCOPE-CONTROLS",
+      "status": "pass",
+      "actual": {
+        "implemented-evidence-derived": 664
+      },
+      "expected": {
+        "implemented-evidence-derived": 664
+      }
+    },
+    {
+      "id": "S4A-CONTRACT-MAP",
+      "status": "pass",
+      "actual": {
+        "tests": 664,
+        "mapped": 664,
+        "missing": 0,
+        "duplicates": 0
+      },
+      "expected": {
+        "tests": 664,
+        "mapped": 664,
+        "missing": 0,
+        "duplicates": 0
+      }
+    },
+    {
+      "id": "S4A-RUNTIME",
+      "status": "pass",
+      "actual": {
+        "pass": 664,
+        "fail": 0
+      },
+      "expected": {
+        "pass": 664,
+        "fail": 0
+      }
+    },
+    {
+      "id": "S4A-HIGH-RISK",
+      "status": "pass",
+      "actual": {
+        "pass": 11,
+        "fail": 0
+      },
+      "expected": {
+        "pass": 11,
+        "fail": 0
+      }
+    },
+    {
+      "id": "S4A-BROWSER",
+      "status": "pass",
+      "actual": {
+        "pages": 36,
+        "viewport": 144,
+        "pass": 147,
+        "fail": 0,
+        "console": 0,
+        "pageErrors": 0,
+        "http": 0
+      },
+      "expected": {
+        "pages": 36,
+        "viewport": 144,
+        "fail": 0
+      }
+    },
+    {
+      "id": "S4A-STAGE1-REGRESSION",
+      "status": "pass",
+      "actual": {
+        "pass": 59,
+        "fail": 0
+      },
+      "expected": {
+        "pass": 59,
+        "fail": 0
+      }
+    },
+    {
+      "id": "S4A-STAGE2-REGRESSION",
+      "status": "pass",
+      "actual": {
+        "corePass": 470,
+        "coreFail": 0,
+        "riskPass": 18,
+        "riskFail": 0
+      },
+      "expected": {
+        "corePass": 470,
+        "riskPass": 18,
+        "fail": 0
+      }
+    },
+    {
+      "id": "S4A-STAGE3-REGRESSION",
+      "status": "pass",
+      "actual": {
+        "corePass": 285,
+        "coreFail": 0,
+        "riskPass": 10,
+        "riskFail": 0
+      },
+      "expected": {
+        "corePass": 285,
+        "riskPass": 10,
+        "fail": 0
+      }
+    },
+    {
+      "id": "S4A-PRODUCT-COUNTS",
+      "status": "pass",
+      "actual": {
+        "implemented-evidence-derived": 1470,
+        "interaction-pending": 2767
+      },
+      "expected": {
+        "implemented-evidence-derived": 1470,
+        "interaction-pending": 2767
+      }
+    },
+    {
+      "id": "S4A-RUNTIME-COUNTS",
+      "status": "pass",
+      "actual": {
+        "not-run": 2767,
+        "pass": 1478
+      },
+      "expected": {
+        "pass": 1478,
+        "not-run": 2767
+      }
+    },
+    {
+      "id": "S4A-PAGE-COUNTS",
+      "status": "pass",
+      "actual": {
+        "implemented": 100,
+        "incomplete": 103
+      },
+      "expected": {
+        "implemented": 100,
+        "incomplete": 103
+      }
+    },
+    {
+      "id": "S4A-LATER-ADMIN-BOUNDARY",
+      "status": "pass",
+      "actual": {
+        "total": 2773,
+        "status": {
+          "interaction-pending": 2767,
+          "implemented-evidence-derived": 6
+        }
+      },
+      "expected": {
+        "total": 2773,
+        "status": {
+          "interaction-pending": 2767,
+          "implemented-evidence-derived": 6
+        },
+        "note": "6 项为 Stage 1 黄金链既有承接，不属于 Stage 4A 提前扩展"
+      }
+    },
+    {
+      "id": "S4A-FLOWS",
+      "status": "pass",
+      "actual": [
+        "S4A-FLOW-ADMIN-ENTRY",
+        "S4A-FLOW-USER-GOVERNANCE",
+        "S4A-FLOW-MERCHANT-CONTENT",
+        "S4A-FLOW-WORKER-GOVERNANCE"
+      ],
+      "expected": 4
+    },
+    {
+      "id": "S4A-STATE-MACHINES",
+      "status": "pass",
+      "actual": [
+        "SM-ADMIN-AUTH-S4A",
+        "SM-APPROVAL-TASK-S4A",
+        "SM-USER-DISPOSITION-S4A",
+        "SM-MERCHANT-APPLICATION-S4A",
+        "SM-PRODUCT-VERSION-S4A",
+        "SM-WORKER-GOVERNANCE-S4A"
+      ],
+      "expected": 6
+    },
+    {
+      "id": "S4A-ACCEPTANCE",
+      "status": "pass",
+      "actual": 664,
+      "expected": 664
+    },
+    {
+      "id": "S4A-UNIQUE",
+      "status": "pass",
+      "actual": {
+        "pages": true,
+        "controls": true,
+        "tests": true
+      },
+      "expected": true
+    },
+    {
+      "id": "S4A-RECOVERY",
+      "status": "pass",
+      "actual": "evidence/baselines/2.1.0-interaction-stage3-worker-candidate-source.zip",
+      "expected": "exists"
+    },
+    {
+      "id": "S4A-UTF8",
+      "status": "pass",
+      "actual": [],
+      "expected": []
+    }
+  ]
+}

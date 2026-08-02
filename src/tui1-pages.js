@@ -123,9 +123,11 @@ function loginPage(scenarioId) {
   } else {
     append(card, button(state.primary, scenarioId === "certified-return" ? "T-01-01-CTL-08" : "T-01-01-CTL-01", "tui-primary"), button(state.secondary, "T-01-01-CTL-02", "tui-secondary"));
   }
-  const consent = material("label", "tui-consent", "T-01-01-CTL-04");
-  append(consent, el("span", "tui-check", "✓"), el("span", "", "我已阅读并同意"), button("《师傅服务协议》", "T-01-01-CTL-05", "tui-text"), button("《隐私政策》", "T-01-01-CTL-06", "tui-text"));
-  card.append(consent);
+  const consent = material("div", "tui-consent", "T-01-01-CTL-04");
+  append(consent, el("span", "tui-check", "✓"), el("span", "", "我已阅读并同意师傅服务协议与隐私政策"));
+  const consentLinks = el("div", "tui-actions");
+  append(consentLinks, button("《师傅服务协议》", "T-01-01-CTL-05", "tui-text"), button("《隐私政策》", "T-01-01-CTL-06", "tui-text"));
+  card.append(consent, consentLinks);
   const identityGuide = material("div", "tui-identity-guide", "T-01-01-CTL-03");
   identityGuide.innerHTML = "<b>身份与隐私</b><span>登录后按实际任务申请定位、相机等权限；用户端不会公开手机号、微信或精确实时位置。</span>";
   card.append(identityGuide, button("我是用户，切换到用户端", "T-01-01-CTL-07", "tui-link-button"));
@@ -261,8 +263,9 @@ function dispatchPage(scenarioId) {
   const {page,scroll}=root("T-03",scenarioId,"DO-260801-0908","平台派单详情","派单号 DO-260801-0908","T-03-CTL-01");page.classList.add("tui-with-bottom");
   const hero=material("section",`tui-dispatch-hero is-${state.tone}`,"T-03-CTL-02","DO-260801-0908");append(hero,tag(state.label,state.tone),el("div","tui-timer",state.timer),el("h1","",state.title),el("p","",state.copy));scroll.append(hero);
   if(state.conflict) scroll.append(notice("不可直接接受",`${state.conflict}。请选择真实拒绝原因，平台会自动进入改派。`,"danger"));
-  const context=material("section","tui-card tui-job-context","T-03-CTL-03","SR-260731-0826");
+  const context=el("section","tui-card tui-job-context");
   const head=el("div","tui-job-title");append(head,el("div","tui-job-icon","柜"),el("div","",null),tag("安装服务","selected"));append(head.children[1],el("h2","","L型模块化厨房套装安装"),el("p","","关联主单 MO-240731-016 · 子单 A"));context.append(head);
+  head.dataset.controlId="T-03-CTL-03";head.dataset.interactionStatus="interaction-pending";head.dataset.entityId="SR-260731-0826";head.tabIndex=0;head.setAttribute("role","button");
   const location=material("div","tui-detail-grid","T-03-CTL-04","APL-DO-0908");append(location,row("服务区域","成都 · 锦江区东大街片区","接单前不显示精确门牌"),row("距离区间","约 3–4 km","预计驾车 18–26 分钟"));context.append(location);
   const schedule=material("div","tui-detail-grid","T-03-CTL-05","AVAIL-0236-W31");append(schedule,row("预约时段","8月2日 09:00–12:00"),row("预计耗时","约 3 小时"));context.append(schedule);scroll.append(context);
   const requirements=section("技能与现场条件","接单前履约必要信息");

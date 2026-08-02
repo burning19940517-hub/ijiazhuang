@@ -4,6 +4,7 @@ import {
   implementedPageIds,
   pageDefinitions
 } from "./data.js";
+import { stage1ImplementedControlIdSet } from "./stage1-evidence.js";
 import { ui2Renderers } from "./ui2-pages.js";
 import { ui3Renderers } from "./ui3-pages.js";
 import { ui4Renderers } from "./ui4-pages.js";
@@ -24,6 +25,65 @@ import { aui6Renderers } from "./aui6-pages.js";
 import { aui7Renderers } from "./aui7-pages.js";
 import { aui8Renderers } from "./aui8-pages.js";
 import { aui9Renderers } from "./aui9-pages.js";
+import { iaFixRenderers } from "./iafix-pages.js";
+import { createRuntimeDock, enhanceStage1Page } from "./stage1-runtime.js";
+import { enhanceStage2CustomerPage } from "./stage2-runtime.js";
+import { enhanceStage3WorkerPage } from "./stage3-runtime.js";
+import { enhanceStage4AAdminPage } from "./stage4a-runtime.js";
+import { enhanceStage4BAdminPage } from "./stage4b-runtime.js";
+import { enhanceStage4CAdminPage } from "./stage4c-runtime.js";
+import { enhanceStage4DAdminPage } from "./stage4d-runtime.js";
+import { enhanceStage4EAdminPage } from "./stage4e-runtime.js";
+import { enhanceStage5Page } from "./stage5-runtime.js";
+
+const customerStage2PageIdSet = new Set(
+  Object.keys(controlAnnotations).filter((pageId) => pageId === "C-LOGIN-01" || /^C-/.test(pageId))
+);
+const customerStage2ControlIdSet = new Set(
+  Object.entries(controlAnnotations)
+    .filter(([pageId]) => customerStage2PageIdSet.has(pageId))
+    .flatMap(([, controls]) => controls.map((control) => control.id))
+    .filter((controlId) => !stage1ImplementedControlIdSet.has(controlId))
+);
+const workerStage3PageIdSet = new Set(Object.keys(controlAnnotations).filter((pageId) => /^T-/.test(pageId)));
+const workerStage3ControlIdSet = new Set(
+  Object.entries(controlAnnotations)
+    .filter(([pageId]) => workerStage3PageIdSet.has(pageId))
+    .flatMap(([, controls]) => controls.map((control) => control.id))
+    .filter((controlId) => !stage1ImplementedControlIdSet.has(controlId))
+);
+const adminStage4APageIdSet = new Set(Object.keys(controlAnnotations).filter((pageId) => /^A-0[0-4]-/.test(pageId)));
+const adminStage4AControlIdSet = new Set(
+  Object.entries(controlAnnotations)
+    .filter(([pageId]) => adminStage4APageIdSet.has(pageId))
+    .flatMap(([, controls]) => controls.map((control) => control.id))
+);
+const adminStage4BPageIdSet = new Set(Object.keys(controlAnnotations).filter((pageId) => /^A-05-(?:0[1-9]|1[0-3])$/.test(pageId) || /^A-06-(?:0[1-9]|1[0-8])$/.test(pageId) || /^A-07-0[1-8]$/.test(pageId)));
+const adminStage4BControlIdSet = new Set(
+  Object.entries(controlAnnotations)
+    .filter(([pageId]) => adminStage4BPageIdSet.has(pageId))
+    .flatMap(([, controls]) => controls.map((control) => control.id))
+);
+const adminStage4CPageIdSet = new Set(Object.keys(controlAnnotations).filter((pageId) => /^A-08-(?:0[1-9]|1[0-6])$/.test(pageId) || /^A-09-(?:0[1-9]|1[0-5])$/.test(pageId)));
+const adminStage4CControlIdSet = new Set(
+  Object.entries(controlAnnotations)
+    .filter(([pageId]) => adminStage4CPageIdSet.has(pageId))
+    .flatMap(([, controls]) => controls.map((control) => control.id))
+);
+const adminStage4DPageIdSet = new Set(Object.keys(controlAnnotations).filter((pageId) => /^A-10-(?:0[1-3]|0[5-9]|1[0-7])$/.test(pageId)));
+const adminStage4DControlIdSet = new Set(
+  Object.entries(controlAnnotations)
+    .filter(([pageId]) => adminStage4DPageIdSet.has(pageId))
+    .flatMap(([, controls]) => controls.map((control) => control.id))
+);
+const adminStage4EPageIdSet = new Set(Object.keys(controlAnnotations).filter((pageId) => /^A-(?:11-0[1-5]|12-(?:0[1-9]|1[0-2]))$/.test(pageId)));
+const adminStage4EControlIdSet = new Set(
+  Object.entries(controlAnnotations)
+    .filter(([pageId]) => adminStage4EPageIdSet.has(pageId))
+    .flatMap(([, controls]) => controls.map((control) => control.id))
+);
+const isEvidenceDerivedControl = (controlId) =>
+  stage1ImplementedControlIdSet.has(controlId) || customerStage2ControlIdSet.has(controlId) || workerStage3ControlIdSet.has(controlId) || adminStage4AControlIdSet.has(controlId) || adminStage4BControlIdSet.has(controlId) || adminStage4CControlIdSet.has(controlId) || adminStage4DControlIdSet.has(controlId) || adminStage4EControlIdSet.has(controlId);
 
 const reviewDiagnostics = { runtimeErrors: [], consoleErrors: [] };
 globalThis.__AIJIAZHUANG_REVIEW_DIAGNOSTICS__ = reviewDiagnostics;
@@ -70,6 +130,7 @@ const legacyPageAliases = {
 
 const requestedPageId = routePageId();
 const initialPageId = legacyPageAliases[requestedPageId] || requestedPageId || "C-01";
+const initialRouteStateId = normalizeScenario(initialPageId, routeStateId());
 
 const image = {
   living: "./assets/images/case-living-room.png",
@@ -80,7 +141,7 @@ const image = {
 const state = {
   mode: "review",
   selectedPageId: initialPageId,
-  scenarioId: pageDefinitions[initialPageId]?.scenarios?.[0]?.id || "normal",
+  scenarioId: initialRouteStateId,
   viewport: "390",
   annotationsOpen: true,
   expandedNodes: new Set(["customer", "C-M02", "C-M03", "C-M04", "C-M05", "C-M06", "worker", "T-M01", "T-M02", "T-M03", "T-M04", "T-M05"]),
@@ -90,6 +151,20 @@ const state = {
 function routePageId() {
   const match = location.hash.match(/\/page\/([^?]+)/);
   return match ? decodeURIComponent(match[1]) : null;
+}
+
+function routeStateId() {
+  const query = location.hash.split("?")[1] || "";
+  const search = new URLSearchParams(query);
+  return search.get("state") || search.get("scenario") || null;
+}
+
+function normalizeScenario(pageId, requested) {
+  const runtimeSeed = new URLSearchParams(location.hash.split("?")[1] || "").get("seed") || "";
+  if (requested && /^stage(?:1|2|3|4)/.test(runtimeSeed)) return requested;
+  const definitions = pageDefinitions[pageId]?.scenarios || [];
+  const validIds = definitions.map((item) => typeof item === "string" ? item : item.id);
+  return requested && validIds.includes(requested) ? requested : validIds[0] || "normal";
 }
 
 function el(tag, className, text) {
@@ -120,8 +195,31 @@ function append(parent, ...children) {
   return parent;
 }
 
-function setRoute(pageId) {
-  history.replaceState(null, "", `#/page/${encodeURIComponent(pageId)}`);
+function setRoute(pageId, options = {}) {
+  const search = new URLSearchParams();
+  if (options.stateId) search.set("state", options.stateId);
+  if (options.entity) search.set("entity", options.entity);
+  if (options.kind) search.set("kind", options.kind);
+  if (options.seed) search.set("seed", options.seed);
+  const url = `#/page/${encodeURIComponent(pageId)}${search.size ? `?${search}` : ""}`;
+  history[options.replace ? "replaceState" : "pushState"]({ pageId, stateId: options.stateId || null }, "", url);
+}
+
+function navigateProduct(pageId, stateId = null, options = {}) {
+  const target = legacyPageAliases[pageId] || pageId;
+  state.selectedPageId = target;
+  state.scenarioId = stateId || pageDefinitions[target]?.scenarios?.[0]?.id || "normal";
+  state.viewport = target.startsWith("A-") ? "1440" : "390";
+  const currentSeed = new URLSearchParams(location.hash.split("?")[1] || "").get("seed");
+  setRoute(target, { ...options, stateId: state.scenarioId, seed: currentSeed === "stage5" ? "stage5" : "stage1" });
+  renderApp();
+}
+
+function rerenderProduct(stateId = null) {
+  if (stateId) state.scenarioId = stateId;
+  const params = new URLSearchParams(location.hash.split("?")[1] || "");
+  setRoute(state.selectedPageId, { stateId: state.scenarioId, entity: params.get("entity") || undefined, seed: params.get("seed") === "stage5" ? "stage5" : "stage1", replace: true });
+  renderApp();
 }
 
 function statusBar() {
@@ -143,7 +241,7 @@ function miniHeader(title, subtitle, backControlId = null, extraControls = []) {
 
 function interactionNote() {
   const note = el("div", "interaction-note");
-  note.innerHTML = "<b>评审提示</b><span>页面视觉已完成；业务控件统一留待第二阶段串联，不产生跳转或数据副作用。</span>";
+  note.innerHTML = "<b>评审提示</b><span>三端材料控件均已取得真实浏览器证据；外部渠道、支付、地图与消息发送仍为明确标注的本地模拟。</span>";
   return note;
 }
 
@@ -663,7 +761,11 @@ function productPage(scenarioId) {
   const sticky = el("div", "product-sticky");
   sticky.append(el("div", "helper", "每次选品独立创建测量任务；同SKU再次购买也可创建新任务"));
   const actions = el("div", "measurement-actions");
-  append(actions, pendingButton("自行测量", "C-04-CTL-07", "secondary-button"), pendingButton("99元平台量房", "C-04-CTL-08", "primary-button"));
+  append(actions,
+    pendingButton("加入选品清单", "C-04-CTL-09", "primary-button iafix-product-selection"),
+    pendingButton("自行测量", "C-04-CTL-07", "secondary-button"),
+    pendingButton("99元平台量房", "C-04-CTL-08", "primary-button")
+  );
   sticky.append(actions);
   append(scroll, content, sticky);
   page.append(scroll);
@@ -762,11 +864,23 @@ const renderers = {
   ,...aui7Renderers
   ,...aui8Renderers
   ,...aui9Renderers
+  ,...iaFixRenderers
 };
 
 function renderProduct(pageId, scenarioId) {
   const renderer = renderers[pageId];
-  return renderer ? renderer(scenarioId) : null;
+  const product = renderer ? renderer(scenarioId) : null;
+  if (!product) return null;
+  const api = { navigate: navigateProduct, rerender: rerenderProduct };
+  const stage5Product = enhanceStage5Page(product, pageId, scenarioId, api);
+  const stage1Product = enhanceStage1Page(stage5Product, pageId, scenarioId, api);
+  const stage2Product = enhanceStage2CustomerPage(stage1Product, pageId, scenarioId, api, controlAnnotations[pageId] || []);
+  const stage3Product = enhanceStage3WorkerPage(stage2Product, pageId, scenarioId, api, controlAnnotations[pageId] || []);
+  const stage4AProduct = enhanceStage4AAdminPage(stage3Product, pageId, scenarioId, api, controlAnnotations[pageId] || []);
+  const stage4BProduct = enhanceStage4BAdminPage(stage4AProduct, pageId, scenarioId, api, controlAnnotations[pageId] || []);
+  const stage4CProduct = enhanceStage4CAdminPage(stage4BProduct, pageId, scenarioId, api, controlAnnotations[pageId] || []);
+  const stage4DProduct = enhanceStage4DAdminPage(stage4CProduct, pageId, scenarioId, api, controlAnnotations[pageId] || []);
+  return enhanceStage4EAdminPage(stage4DProduct, pageId, scenarioId, api, controlAnnotations[pageId] || []);
 }
 
 function renderTree() {
@@ -836,8 +950,7 @@ function renderTree() {
               state.selectedPageId = page.id;
               state.scenarioId = complete ? pageDefinitions[page.id].scenarios[0].id : "normal";
               state.viewport = page.id.startsWith("A-") ? "1440" : "390";
-              setRoute(page.id);
-              renderApp();
+              navigateProduct(page.id, state.scenarioId);
             });
             pages.append(button);
           });
@@ -873,7 +986,13 @@ function renderAnnotations(pageId) {
   const head = el("div", "annotation-head");
   append(head, el("h2", "", `${page.id} · ${page.name}`));
   const statuses = el("div", "annotation-status");
-  append(statuses, el("span", "status-chip ui", "ui-complete"), el("span", "status-chip pending", "interaction-pending"));
+  const pageControls = controlAnnotations[pageId] || [];
+  const pageImplementedCount = pageControls.filter((control) => isEvidenceDerivedControl(control.id)).length;
+  const pageFullyImplemented = pageControls.length > 0 && pageImplementedCount === pageControls.length;
+  const interactionLabel = pageFullyImplemented
+    ? `full interaction · ${pageImplementedCount} evidence-derived`
+    : pageImplementedCount ? `partial interaction · ${pageImplementedCount} evidence-derived` : "interaction-pending";
+  append(statuses, el("span", "status-chip ui", "ui-complete"), el("span", pageImplementedCount ? "status-chip ui" : "status-chip pending", interactionLabel));
   append(head, statuses);
   panel.append(head);
 
@@ -909,7 +1028,12 @@ function renderAnnotations(pageId) {
   content.append(scenarioSection);
 
   const pending = el("section", "annotation-section");
-  append(pending, el("h3", "", "待串联交互"), el("p", "", "以下产品控件当前均为 interaction-pending。本轮不调用真实或模拟接口，不产生路由、登录、认证、定位、上传、表单提交、派单决策、聊天、通知、审计或资金副作用。"));
+  const interactionText = pageFullyImplemented
+    ? `本页 ${pageImplementedCount} 个材料控件已由 ${adminStage4EPageIdSet.has(pageId) ? "Stage 4E" : adminStage4DPageIdSet.has(pageId) ? "Stage 4D" : adminStage4CPageIdSet.has(pageId) ? "Stage 4C" : adminStage4BPageIdSet.has(pageId) ? "Stage 1/4B" : adminStage4APageIdSet.has(pageId) ? "Stage 4A" : workerStage3PageIdSet.has(pageId) ? "Stage 1/3" : "Stage 1/2"} 真实浏览器证据验证。外部渠道仍为显式本地模拟。`
+    : pageImplementedCount
+      ? `本页 ${pageImplementedCount}/${pageControls.length} 个材料控件已有真实浏览器证据；其余仍为 interaction-pending。`
+      : "本页控件尚未进入对应交互实现批次，仍为 interaction-pending。";
+  append(pending, el("h3", "", "交互实施状态"), el("p", "", interactionText));
   content.append(pending);
 
   const controls = el("section", "annotation-section");
@@ -928,7 +1052,9 @@ function renderAnnotations(pageId) {
       ["接口", control.futureInterface],
       ["副作用", control.sideEffects],
       ["恢复", control.recovery],
-      ["状态", control.currentStatus]
+      ["目标页面", control.expectedPageId || Object.entries(control).filter(([key]) => key.startsWith("expectedPageIdBy")).map(([, value]) => Object.entries(value).map(([type, pageId]) => `${type}→${pageId}`).join("；")).join("；") || "同页"],
+      ["目标工作面/状态", control.surface || control.expectedState || control.state || "—"],
+      ["状态", isEvidenceDerivedControl(control.id) ? "implemented-evidence-derived" : control.currentStatus]
     ].forEach(([term, description]) => {
       append(dl, el("dt", "", term), el("dd", "", description));
     });
@@ -1013,7 +1139,7 @@ function renderToolbar() {
   const toolbar = el("header", "workbench-bar");
   const brand = el("div", "brand-lockup");
   const copy = el("div", "brand-copy");
-  append(copy, el("strong", "", "爱家装"), el("span", "", state.mode === "review" ? "C端候选版 + 师傅端候选版 + 后台页面绘制审查工作台" : "装配式装修服务平台"));
+  append(copy, el("strong", "", "爱家装"), el("span", "", state.mode === "review" ? "C端 44 页 + 师傅端 20 页 + 后台 139 页全量交互候选" : "装配式装修服务平台"));
   append(brand, el("div", "brand-mark", "家"), copy);
   toolbar.append(brand);
 
@@ -1021,7 +1147,22 @@ function renderToolbar() {
     const title = el("div", "toolbar-title");
     const page = pageDefinitions[state.selectedPageId];
     const platform = state.selectedPageId.startsWith("A-") ? "后台端" : state.selectedPageId.startsWith("T-") ? "师傅端" : state.selectedPageId.startsWith("C-") ? "C端" : "页面清单";
-    append(title, el("strong", "", page ? `Project / ${platform} / ${page.module} / ${page.id} ${page.name}` : `Project / 页面清单 / ${state.selectedPageId}`), el("span", "", page ? "页面视觉已完成，业务交互待统一串联" : "真实状态：未开始"));
+    const stageCopy = page && adminStage4EPageIdSet.has(page.id)
+      ? "后台 A-11～A-12 材料控件已由 Stage 4E 浏览器证据验证"
+      : page && adminStage4DPageIdSet.has(page.id)
+        ? "后台 A-10 材料控件已由 Stage 4D 浏览器证据验证"
+      : page && customerStage2PageIdSet.has(page.id)
+      ? "用户端材料控件已由 Stage 1/2 浏览器证据验证"
+      : page && workerStage3PageIdSet.has(page.id)
+        ? "师傅端材料控件已由 Stage 1/3 浏览器证据验证"
+      : page && adminStage4CPageIdSet.has(page.id)
+        ? "后台 A-08～A-09 材料控件已由 Stage 4C 浏览器证据验证"
+      : page && adminStage4BPageIdSet.has(page.id)
+        ? "后台 A-05～A-07 材料控件已由 Stage 1/4B 浏览器证据验证"
+      : page && adminStage4APageIdSet.has(page.id)
+        ? "后台 A-00～A-04 材料控件已由 Stage 4A 浏览器证据验证"
+      : "本页没有登记为材料业务控件的可执行项";
+    append(title, el("strong", "", page ? `Project / ${platform} / ${page.module} / ${page.id} ${page.name}` : `Project / 页面清单 / ${state.selectedPageId}`), el("span", "", page ? stageCopy : "真实状态：未开始"));
     toolbar.append(title);
   }
 
@@ -1050,6 +1191,7 @@ function renderToolbar() {
   });
   actions.append(mode);
   toolbar.append(actions);
+  toolbar.append(createRuntimeDock(navigateProduct, renderApp));
   return toolbar;
 }
 
@@ -1070,10 +1212,19 @@ window.addEventListener("hashchange", () => {
   const next = routePageId();
   if (next && next !== state.selectedPageId) {
     state.selectedPageId = next;
-    state.scenarioId = implementedPageIds.includes(next) ? pageDefinitions[next].scenarios[0].id : "normal";
+    state.scenarioId = normalizeScenario(next, routeStateId());
     state.viewport = next.startsWith("A-") ? "1440" : "390";
     renderApp();
   }
+});
+
+window.addEventListener("popstate", () => {
+  const next = routePageId();
+  if (!next) return;
+  state.selectedPageId = legacyPageAliases[next] || next;
+  state.scenarioId = normalizeScenario(state.selectedPageId, routeStateId());
+  state.viewport = state.selectedPageId.startsWith("A-") ? "1440" : "390";
+  renderApp();
 });
 
 renderApp();

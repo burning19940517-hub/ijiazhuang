@@ -1,0 +1,802 @@
+{
+  "schemaVersion": "1.0",
+  "stage": "interaction-stage-3-worker-responsive-browser",
+  "generatedAt": "2026-08-02T08:13:17.454Z",
+  "checkedPages": 20,
+  "viewportChecks": 80,
+  "passed": 83,
+  "failed": 0,
+  "consoleErrors": [],
+  "pageErrors": [],
+  "httpFailures": [],
+  "screenshots": [
+    "evidence/interaction-stage3-screenshots/T-01-02-onboarding.png",
+    "evidence/interaction-stage3-screenshots/T-03-dispatch.png",
+    "evidence/interaction-stage3-screenshots/T-06-work-log.png",
+    "evidence/interaction-stage3-screenshots/T-07-variation.png",
+    "evidence/interaction-stage3-screenshots/T-15-02-measurement.png",
+    "evidence/interaction-stage3-screenshots/T-09-02-contact.png",
+    "evidence/interaction-stage3-screenshots/T-11-01-withdrawal.png",
+    "evidence/interaction-stage3-screenshots/T-14-appeal.png"
+  ],
+  "checks": [
+    {
+      "pageId": "T-01-01",
+      "viewport": "375",
+      "expectedWidth": 375,
+      "actualWidth": 375,
+      "horizontalOverflow": 0,
+      "bars": [],
+      "status": "pass"
+    },
+    {
+      "pageId": "T-01-01",
+      "viewport": "390",
+      "expectedWidth": 390,
+      "actualWidth": 390,
+      "horizontalOverflow": 0,
+      "bars": [],
+      "status": "pass"
+    },
+    {
+      "pageId": "T-01-01",
+      "viewport": "430",
+      "expectedWidth": 430,
+      "actualWidth": 430,
+      "horizontalOverflow": 0,
+      "bars": [],
+      "status": "pass"
+    },
+    {
+      "pageId": "T-01-01",
+      "viewport": "780",
+      "expectedWidth": 780,
+      "actualWidth": 780,
+      "horizontalOverflow": 0,
+      "bars": [],
+      "status": "pass"
+    },
+    {
+      "pageId": "T-01-02",
+      "viewport": "375",
+      "expectedWidth": 375,
+      "actualWidth": 375,
+      "horizontalOverflow": 0,
+      "bars": [],
+      "status": "pass"
+    },
+    {
+      "pageId": "T-01-02",
+      "viewport": "390",
+      "expectedWidth": 390,
+      "actualWidth": 390,
+      "horizontalOverflow": 0,
+      "bars": [],
+      "status": "pass"
+    },
+    {
+      "pageId": "T-01-02",
+      "viewport": "430",
+      "expectedWidth": 430,
+      "actualWidth": 430,
+      "horizontalOverflow": 0,
+      "bars": [],
+      "status": "pass"
+    },
+    {
+      "pageId": "T-01-02",
+      "viewport": "780",
+      "expectedWidth": 780,
+      "actualWidth": 780,
+      "horizontalOverflow": 0,
+      "bars": [],
+      "status": "pass"
+    },
+    {
+      "pageId": "T-01-03",
+      "viewport": "375",
+      "expectedWidth": 375,
+      "actualWidth": 375,
+      "horizontalOverflow": 0,
+      "bars": [],
+      "status": "pass"
+    },
+    {
+      "pageId": "T-01-03",
+      "viewport": "390",
+      "expectedWidth": 390,
+      "actualWidth": 390,
+      "horizontalOverflow": 0,
+      "bars": [],
+      "status": "pass"
+    },
+    {
+      "pageId": "T-01-03",
+      "viewport": "430",
+      "expectedWidth": 430,
+      "actualWidth": 430,
+      "horizontalOverflow": 0,
+      "bars": [],
+      "status": "pass"
+    },
+    {
+      "pageId": "T-01-03",
+      "viewport": "780",
+      "expectedWidth": 780,
+      "actualWidth": 780,
+      "horizontalOverflow": 0,
+      "bars": [],
+      "status": "pass"
+    },
+    {
+      "pageId": "T-02",
+      "viewport": "375",
+      "expectedWidth": 375,
+      "actualWidth": 375,
+      "horizontalOverflow": 0,
+      "bars": [],
+      "status": "pass"
+    },
+    {
+      "pageId": "T-02",
+      "viewport": "390",
+      "expectedWidth": 390,
+      "actualWidth": 390,
+      "horizontalOverflow": 0,
+      "bars": [],
+      "status": "pass"
+    },
+    {
+      "pageId": "T-02",
+      "viewport": "430",
+      "expectedWidth": 430,
+      "actualWidth": 430,
+      "horizontalOverflow": 0,
+      "bars": [],
+      "status": "pass"
+    },
+    {
+      "pageId": "T-02",
+      "viewport": "780",
+      "expectedWidth": 780,
+      "actualWidth": 780,
+      "horizontalOverflow": 0,
+      "bars": [],
+      "status": "pass"
+    },
+    {
+      "pageId": "T-03",
+      "viewport": "375",
+      "expectedWidth": 375,
+      "actualWidth": 375,
+      "horizontalOverflow": 0,
+      "bars": [],
+      "status": "pass"
+    },
+    {
+      "pageId": "T-03",
+      "viewport": "390",
+      "expectedWidth": 390,
+      "actualWidth": 390,
+      "horizontalOverflow": 0,
+      "bars": [],
+      "status": "pass"
+    },
+    {
+      "pageId": "T-03",
+      "viewport": "430",
+      "expectedWidth": 430,
+      "actualWidth": 430,
+      "horizontalOverflow": 0,
+      "bars": [],
+      "status": "pass"
+    },
+    {
+      "pageId": "T-03",
+      "viewport": "780",
+      "expectedWidth": 780,
+      "actualWidth": 780,
+      "horizontalOverflow": 0,
+      "bars": [],
+      "status": "pass"
+    },
+    {
+      "pageId": "T-04",
+      "viewport": "375",
+      "expectedWidth": 375,
+      "actualWidth": 375,
+      "horizontalOverflow": 0,
+      "bars": [],
+      "status": "pass"
+    },
+    {
+      "pageId": "T-04",
+      "viewport": "390",
+      "expectedWidth": 390,
+      "actualWidth": 390,
+      "horizontalOverflow": 0,
+      "bars": [],
+      "status": "pass"
+    },
+    {
+      "pageId": "T-04",
+      "viewport": "430",
+      "expectedWidth": 430,
+      "actualWidth": 430,
+      "horizontalOverflow": 0,
+      "bars": [],
+      "status": "pass"
+    },
+    {
+      "pageId": "T-04",
+      "viewport": "780",
+      "expectedWidth": 780,
+      "actualWidth": 780,
+      "horizontalOverflow": 0,
+      "bars": [],
+      "status": "pass"
+    },
+    {
+      "pageId": "T-05",
+      "viewport": "375",
+      "expectedWidth": 375,
+      "actualWidth": 375,
+      "horizontalOverflow": 0,
+      "bars": [],
+      "status": "pass"
+    },
+    {
+      "pageId": "T-05",
+      "viewport": "390",
+      "expectedWidth": 390,
+      "actualWidth": 390,
+      "horizontalOverflow": 0,
+      "bars": [],
+      "status": "pass"
+    },
+    {
+      "pageId": "T-05",
+      "viewport": "430",
+      "expectedWidth": 430,
+      "actualWidth": 430,
+      "horizontalOverflow": 0,
+      "bars": [],
+      "status": "pass"
+    },
+    {
+      "pageId": "T-05",
+      "viewport": "780",
+      "expectedWidth": 780,
+      "actualWidth": 780,
+      "horizontalOverflow": 0,
+      "bars": [],
+      "status": "pass"
+    },
+    {
+      "pageId": "T-06",
+      "viewport": "375",
+      "expectedWidth": 375,
+      "actualWidth": 375,
+      "horizontalOverflow": 0,
+      "bars": [],
+      "status": "pass"
+    },
+    {
+      "pageId": "T-06",
+      "viewport": "390",
+      "expectedWidth": 390,
+      "actualWidth": 390,
+      "horizontalOverflow": 0,
+      "bars": [],
+      "status": "pass"
+    },
+    {
+      "pageId": "T-06",
+      "viewport": "430",
+      "expectedWidth": 430,
+      "actualWidth": 430,
+      "horizontalOverflow": 0,
+      "bars": [],
+      "status": "pass"
+    },
+    {
+      "pageId": "T-06",
+      "viewport": "780",
+      "expectedWidth": 780,
+      "actualWidth": 780,
+      "horizontalOverflow": 0,
+      "bars": [],
+      "status": "pass"
+    },
+    {
+      "pageId": "T-07",
+      "viewport": "375",
+      "expectedWidth": 375,
+      "actualWidth": 375,
+      "horizontalOverflow": 0,
+      "bars": [],
+      "status": "pass"
+    },
+    {
+      "pageId": "T-07",
+      "viewport": "390",
+      "expectedWidth": 390,
+      "actualWidth": 390,
+      "horizontalOverflow": 0,
+      "bars": [],
+      "status": "pass"
+    },
+    {
+      "pageId": "T-07",
+      "viewport": "430",
+      "expectedWidth": 430,
+      "actualWidth": 430,
+      "horizontalOverflow": 0,
+      "bars": [],
+      "status": "pass"
+    },
+    {
+      "pageId": "T-07",
+      "viewport": "780",
+      "expectedWidth": 780,
+      "actualWidth": 780,
+      "horizontalOverflow": 0,
+      "bars": [],
+      "status": "pass"
+    },
+    {
+      "pageId": "T-08",
+      "viewport": "375",
+      "expectedWidth": 375,
+      "actualWidth": 375,
+      "horizontalOverflow": 0,
+      "bars": [],
+      "status": "pass"
+    },
+    {
+      "pageId": "T-08",
+      "viewport": "390",
+      "expectedWidth": 390,
+      "actualWidth": 390,
+      "horizontalOverflow": 0,
+      "bars": [],
+      "status": "pass"
+    },
+    {
+      "pageId": "T-08",
+      "viewport": "430",
+      "expectedWidth": 430,
+      "actualWidth": 430,
+      "horizontalOverflow": 0,
+      "bars": [],
+      "status": "pass"
+    },
+    {
+      "pageId": "T-08",
+      "viewport": "780",
+      "expectedWidth": 780,
+      "actualWidth": 780,
+      "horizontalOverflow": 0,
+      "bars": [],
+      "status": "pass"
+    },
+    {
+      "pageId": "T-09-01",
+      "viewport": "375",
+      "expectedWidth": 375,
+      "actualWidth": 375,
+      "horizontalOverflow": 0,
+      "bars": [],
+      "status": "pass"
+    },
+    {
+      "pageId": "T-09-01",
+      "viewport": "390",
+      "expectedWidth": 390,
+      "actualWidth": 390,
+      "horizontalOverflow": 0,
+      "bars": [],
+      "status": "pass"
+    },
+    {
+      "pageId": "T-09-01",
+      "viewport": "430",
+      "expectedWidth": 430,
+      "actualWidth": 430,
+      "horizontalOverflow": 0,
+      "bars": [],
+      "status": "pass"
+    },
+    {
+      "pageId": "T-09-01",
+      "viewport": "780",
+      "expectedWidth": 780,
+      "actualWidth": 780,
+      "horizontalOverflow": 0,
+      "bars": [],
+      "status": "pass"
+    },
+    {
+      "pageId": "T-09-02",
+      "viewport": "375",
+      "expectedWidth": 375,
+      "actualWidth": 375,
+      "horizontalOverflow": 0,
+      "bars": [
+        {
+          "className": "tui3-composer",
+          "contained": true
+        },
+        {
+          "className": "tui3-composer-input",
+          "contained": true
+        }
+      ],
+      "status": "pass"
+    },
+    {
+      "pageId": "T-09-02",
+      "viewport": "390",
+      "expectedWidth": 390,
+      "actualWidth": 390,
+      "horizontalOverflow": 0,
+      "bars": [
+        {
+          "className": "tui3-composer",
+          "contained": true
+        },
+        {
+          "className": "tui3-composer-input",
+          "contained": true
+        }
+      ],
+      "status": "pass"
+    },
+    {
+      "pageId": "T-09-02",
+      "viewport": "430",
+      "expectedWidth": 430,
+      "actualWidth": 430,
+      "horizontalOverflow": 0,
+      "bars": [
+        {
+          "className": "tui3-composer",
+          "contained": true
+        },
+        {
+          "className": "tui3-composer-input",
+          "contained": true
+        }
+      ],
+      "status": "pass"
+    },
+    {
+      "pageId": "T-09-02",
+      "viewport": "780",
+      "expectedWidth": 780,
+      "actualWidth": 780,
+      "horizontalOverflow": 0,
+      "bars": [
+        {
+          "className": "tui3-composer",
+          "contained": true
+        },
+        {
+          "className": "tui3-composer-input",
+          "contained": true
+        }
+      ],
+      "status": "pass"
+    },
+    {
+      "pageId": "T-10",
+      "viewport": "375",
+      "expectedWidth": 375,
+      "actualWidth": 375,
+      "horizontalOverflow": 0,
+      "bars": [],
+      "status": "pass"
+    },
+    {
+      "pageId": "T-10",
+      "viewport": "390",
+      "expectedWidth": 390,
+      "actualWidth": 390,
+      "horizontalOverflow": 0,
+      "bars": [],
+      "status": "pass"
+    },
+    {
+      "pageId": "T-10",
+      "viewport": "430",
+      "expectedWidth": 430,
+      "actualWidth": 430,
+      "horizontalOverflow": 0,
+      "bars": [],
+      "status": "pass"
+    },
+    {
+      "pageId": "T-10",
+      "viewport": "780",
+      "expectedWidth": 780,
+      "actualWidth": 780,
+      "horizontalOverflow": 0,
+      "bars": [],
+      "status": "pass"
+    },
+    {
+      "pageId": "T-11",
+      "viewport": "375",
+      "expectedWidth": 375,
+      "actualWidth": 375,
+      "horizontalOverflow": 0,
+      "bars": [],
+      "status": "pass"
+    },
+    {
+      "pageId": "T-11",
+      "viewport": "390",
+      "expectedWidth": 390,
+      "actualWidth": 390,
+      "horizontalOverflow": 0,
+      "bars": [],
+      "status": "pass"
+    },
+    {
+      "pageId": "T-11",
+      "viewport": "430",
+      "expectedWidth": 430,
+      "actualWidth": 430,
+      "horizontalOverflow": 0,
+      "bars": [],
+      "status": "pass"
+    },
+    {
+      "pageId": "T-11",
+      "viewport": "780",
+      "expectedWidth": 780,
+      "actualWidth": 780,
+      "horizontalOverflow": 0,
+      "bars": [],
+      "status": "pass"
+    },
+    {
+      "pageId": "T-11-01",
+      "viewport": "375",
+      "expectedWidth": 375,
+      "actualWidth": 375,
+      "horizontalOverflow": 0,
+      "bars": [],
+      "status": "pass"
+    },
+    {
+      "pageId": "T-11-01",
+      "viewport": "390",
+      "expectedWidth": 390,
+      "actualWidth": 390,
+      "horizontalOverflow": 0,
+      "bars": [],
+      "status": "pass"
+    },
+    {
+      "pageId": "T-11-01",
+      "viewport": "430",
+      "expectedWidth": 430,
+      "actualWidth": 430,
+      "horizontalOverflow": 0,
+      "bars": [],
+      "status": "pass"
+    },
+    {
+      "pageId": "T-11-01",
+      "viewport": "780",
+      "expectedWidth": 780,
+      "actualWidth": 780,
+      "horizontalOverflow": 0,
+      "bars": [],
+      "status": "pass"
+    },
+    {
+      "pageId": "T-12",
+      "viewport": "375",
+      "expectedWidth": 375,
+      "actualWidth": 375,
+      "horizontalOverflow": 0,
+      "bars": [],
+      "status": "pass"
+    },
+    {
+      "pageId": "T-12",
+      "viewport": "390",
+      "expectedWidth": 390,
+      "actualWidth": 390,
+      "horizontalOverflow": 0,
+      "bars": [],
+      "status": "pass"
+    },
+    {
+      "pageId": "T-12",
+      "viewport": "430",
+      "expectedWidth": 430,
+      "actualWidth": 430,
+      "horizontalOverflow": 0,
+      "bars": [],
+      "status": "pass"
+    },
+    {
+      "pageId": "T-12",
+      "viewport": "780",
+      "expectedWidth": 780,
+      "actualWidth": 780,
+      "horizontalOverflow": 0,
+      "bars": [],
+      "status": "pass"
+    },
+    {
+      "pageId": "T-13",
+      "viewport": "375",
+      "expectedWidth": 375,
+      "actualWidth": 375,
+      "horizontalOverflow": 0,
+      "bars": [],
+      "status": "pass"
+    },
+    {
+      "pageId": "T-13",
+      "viewport": "390",
+      "expectedWidth": 390,
+      "actualWidth": 390,
+      "horizontalOverflow": 0,
+      "bars": [],
+      "status": "pass"
+    },
+    {
+      "pageId": "T-13",
+      "viewport": "430",
+      "expectedWidth": 430,
+      "actualWidth": 430,
+      "horizontalOverflow": 0,
+      "bars": [],
+      "status": "pass"
+    },
+    {
+      "pageId": "T-13",
+      "viewport": "780",
+      "expectedWidth": 780,
+      "actualWidth": 780,
+      "horizontalOverflow": 0,
+      "bars": [],
+      "status": "pass"
+    },
+    {
+      "pageId": "T-14",
+      "viewport": "375",
+      "expectedWidth": 375,
+      "actualWidth": 375,
+      "horizontalOverflow": 0,
+      "bars": [],
+      "status": "pass"
+    },
+    {
+      "pageId": "T-14",
+      "viewport": "390",
+      "expectedWidth": 390,
+      "actualWidth": 390,
+      "horizontalOverflow": 0,
+      "bars": [],
+      "status": "pass"
+    },
+    {
+      "pageId": "T-14",
+      "viewport": "430",
+      "expectedWidth": 430,
+      "actualWidth": 430,
+      "horizontalOverflow": 0,
+      "bars": [],
+      "status": "pass"
+    },
+    {
+      "pageId": "T-14",
+      "viewport": "780",
+      "expectedWidth": 780,
+      "actualWidth": 780,
+      "horizontalOverflow": 0,
+      "bars": [],
+      "status": "pass"
+    },
+    {
+      "pageId": "T-15-01",
+      "viewport": "375",
+      "expectedWidth": 375,
+      "actualWidth": 375,
+      "horizontalOverflow": 0,
+      "bars": [],
+      "status": "pass"
+    },
+    {
+      "pageId": "T-15-01",
+      "viewport": "390",
+      "expectedWidth": 390,
+      "actualWidth": 390,
+      "horizontalOverflow": 0,
+      "bars": [],
+      "status": "pass"
+    },
+    {
+      "pageId": "T-15-01",
+      "viewport": "430",
+      "expectedWidth": 430,
+      "actualWidth": 430,
+      "horizontalOverflow": 0,
+      "bars": [],
+      "status": "pass"
+    },
+    {
+      "pageId": "T-15-01",
+      "viewport": "780",
+      "expectedWidth": 780,
+      "actualWidth": 780,
+      "horizontalOverflow": 0,
+      "bars": [],
+      "status": "pass"
+    },
+    {
+      "pageId": "T-15-02",
+      "viewport": "375",
+      "expectedWidth": 375,
+      "actualWidth": 375,
+      "horizontalOverflow": 0,
+      "bars": [],
+      "status": "pass"
+    },
+    {
+      "pageId": "T-15-02",
+      "viewport": "390",
+      "expectedWidth": 390,
+      "actualWidth": 390,
+      "horizontalOverflow": 0,
+      "bars": [],
+      "status": "pass"
+    },
+    {
+      "pageId": "T-15-02",
+      "viewport": "430",
+      "expectedWidth": 430,
+      "actualWidth": 430,
+      "horizontalOverflow": 0,
+      "bars": [],
+      "status": "pass"
+    },
+    {
+      "pageId": "T-15-02",
+      "viewport": "780",
+      "expectedWidth": 780,
+      "actualWidth": 780,
+      "horizontalOverflow": 0,
+      "bars": [],
+      "status": "pass"
+    },
+    {
+      "pageId": "T-10",
+      "viewport": "1440-review-shell",
+      "navInPhone": true,
+      "navVsTree": true,
+      "navVsAnnotation": true,
+      "status": "pass"
+    },
+    {
+      "pageId": "T-09-02",
+      "viewport": "1440-review-shell",
+      "composerInPhone": true,
+      "status": "pass"
+    },
+    {
+      "pageId": "T-02",
+      "viewport": "experience-mode",
+      "treeHidden": true,
+      "annotationHidden": true,
+      "scenarioHidden": true,
+      "status": "pass"
+    }
+  ]
+}

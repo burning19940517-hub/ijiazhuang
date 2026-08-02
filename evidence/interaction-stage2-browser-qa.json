@@ -1,0 +1,538 @@
+{
+  "schemaVersion": "1.0",
+  "stage": "interaction-stage-2-customer-responsive-browser",
+  "generatedAt": "2026-08-02T08:13:06.684Z",
+  "checkedPages": 10,
+  "viewportChecks": 40,
+  "passed": 43,
+  "failed": 0,
+  "consoleErrors": [],
+  "pageErrors": [],
+  "httpFailures": [],
+  "screenshots": [
+    "evidence/interaction-stage2-screenshots/C-01-home-390.png",
+    "evidence/interaction-stage2-screenshots/C-07-03-measurement.png",
+    "evidence/interaction-stage2-screenshots/C-14-contact-message.png",
+    "evidence/interaction-stage2-screenshots/C-16-02-order-refund.png",
+    "evidence/interaction-stage2-screenshots/C-18-reacceptance.png",
+    "evidence/interaction-stage2-screenshots/C-20-05-withdrawal.png",
+    "evidence/interaction-stage2-screenshots/C-21-01-profile.png"
+  ],
+  "checks": [
+    {
+      "pageId": "C-01",
+      "viewport": "375",
+      "expectedWidth": 375,
+      "actualWidth": 375,
+      "horizontalOverflow": 0,
+      "bars": [],
+      "status": "pass"
+    },
+    {
+      "pageId": "C-01",
+      "viewport": "390",
+      "expectedWidth": 390,
+      "actualWidth": 390,
+      "horizontalOverflow": 0,
+      "bars": [],
+      "status": "pass"
+    },
+    {
+      "pageId": "C-01",
+      "viewport": "430",
+      "expectedWidth": 430,
+      "actualWidth": 430,
+      "horizontalOverflow": 0,
+      "bars": [],
+      "status": "pass"
+    },
+    {
+      "pageId": "C-01",
+      "viewport": "780",
+      "expectedWidth": 780,
+      "actualWidth": 780,
+      "horizontalOverflow": 0,
+      "bars": [],
+      "status": "pass"
+    },
+    {
+      "pageId": "C-07-03",
+      "viewport": "375",
+      "expectedWidth": 375,
+      "actualWidth": 375,
+      "horizontalOverflow": 0,
+      "bars": [],
+      "status": "pass"
+    },
+    {
+      "pageId": "C-07-03",
+      "viewport": "390",
+      "expectedWidth": 390,
+      "actualWidth": 390,
+      "horizontalOverflow": 0,
+      "bars": [],
+      "status": "pass"
+    },
+    {
+      "pageId": "C-07-03",
+      "viewport": "430",
+      "expectedWidth": 430,
+      "actualWidth": 430,
+      "horizontalOverflow": 0,
+      "bars": [],
+      "status": "pass"
+    },
+    {
+      "pageId": "C-07-03",
+      "viewport": "780",
+      "expectedWidth": 780,
+      "actualWidth": 780,
+      "horizontalOverflow": 0,
+      "bars": [],
+      "status": "pass"
+    },
+    {
+      "pageId": "C-10-01",
+      "viewport": "375",
+      "expectedWidth": 375,
+      "actualWidth": 375,
+      "horizontalOverflow": 0,
+      "bars": [],
+      "status": "pass"
+    },
+    {
+      "pageId": "C-10-01",
+      "viewport": "390",
+      "expectedWidth": 390,
+      "actualWidth": 390,
+      "horizontalOverflow": 0,
+      "bars": [],
+      "status": "pass"
+    },
+    {
+      "pageId": "C-10-01",
+      "viewport": "430",
+      "expectedWidth": 430,
+      "actualWidth": 430,
+      "horizontalOverflow": 0,
+      "bars": [],
+      "status": "pass"
+    },
+    {
+      "pageId": "C-10-01",
+      "viewport": "780",
+      "expectedWidth": 780,
+      "actualWidth": 780,
+      "horizontalOverflow": 0,
+      "bars": [],
+      "status": "pass"
+    },
+    {
+      "pageId": "C-13",
+      "viewport": "375",
+      "expectedWidth": 375,
+      "actualWidth": 375,
+      "horizontalOverflow": 0,
+      "bars": [
+        {
+          "className": "ui5-bottom-nav stage2-live-control",
+          "box": {
+            "x": 487.5,
+            "y": 1096,
+            "width": 375,
+            "height": 66
+          },
+          "contained": true
+        }
+      ],
+      "status": "pass"
+    },
+    {
+      "pageId": "C-13",
+      "viewport": "390",
+      "expectedWidth": 390,
+      "actualWidth": 390,
+      "horizontalOverflow": 0,
+      "bars": [
+        {
+          "className": "ui5-bottom-nav stage2-live-control",
+          "box": {
+            "x": 480,
+            "y": 1128,
+            "width": 390,
+            "height": 66
+          },
+          "contained": true
+        }
+      ],
+      "status": "pass"
+    },
+    {
+      "pageId": "C-13",
+      "viewport": "430",
+      "expectedWidth": 430,
+      "actualWidth": 430,
+      "horizontalOverflow": 0,
+      "bars": [
+        {
+          "className": "ui5-bottom-nav stage2-live-control",
+          "box": {
+            "x": 460,
+            "y": 1164,
+            "width": 430,
+            "height": 66
+          },
+          "contained": true
+        }
+      ],
+      "status": "pass"
+    },
+    {
+      "pageId": "C-13",
+      "viewport": "780",
+      "expectedWidth": 780,
+      "actualWidth": 780,
+      "horizontalOverflow": 0,
+      "bars": [
+        {
+          "className": "ui5-bottom-nav stage2-live-control",
+          "box": {
+            "x": 285,
+            "y": 1164,
+            "width": 780,
+            "height": 66
+          },
+          "contained": true
+        }
+      ],
+      "status": "pass"
+    },
+    {
+      "pageId": "C-14",
+      "viewport": "375",
+      "expectedWidth": 375,
+      "actualWidth": 375,
+      "horizontalOverflow": 0,
+      "bars": [
+        {
+          "className": "ui5-input-bar",
+          "box": {
+            "x": 487.5,
+            "y": 1035,
+            "width": 375,
+            "height": 152
+          },
+          "contained": true
+        }
+      ],
+      "status": "pass"
+    },
+    {
+      "pageId": "C-14",
+      "viewport": "390",
+      "expectedWidth": 390,
+      "actualWidth": 390,
+      "horizontalOverflow": 0,
+      "bars": [
+        {
+          "className": "ui5-input-bar",
+          "box": {
+            "x": 480,
+            "y": 1067,
+            "width": 390,
+            "height": 152
+          },
+          "contained": true
+        }
+      ],
+      "status": "pass"
+    },
+    {
+      "pageId": "C-14",
+      "viewport": "430",
+      "expectedWidth": 430,
+      "actualWidth": 430,
+      "horizontalOverflow": 0,
+      "bars": [
+        {
+          "className": "ui5-input-bar",
+          "box": {
+            "x": 460,
+            "y": 1103,
+            "width": 430,
+            "height": 152
+          },
+          "contained": true
+        }
+      ],
+      "status": "pass"
+    },
+    {
+      "pageId": "C-14",
+      "viewport": "780",
+      "expectedWidth": 780,
+      "actualWidth": 780,
+      "horizontalOverflow": 0,
+      "bars": [
+        {
+          "className": "ui5-input-bar",
+          "box": {
+            "x": 285,
+            "y": 1074.5,
+            "width": 550,
+            "height": 180.5
+          },
+          "contained": true
+        }
+      ],
+      "status": "pass"
+    },
+    {
+      "pageId": "C-15",
+      "viewport": "375",
+      "expectedWidth": 375,
+      "actualWidth": 375,
+      "horizontalOverflow": 0,
+      "bars": [
+        {
+          "className": "ui6-bottom-nav stage2-live-control",
+          "box": {
+            "x": 487.5,
+            "y": 1094,
+            "width": 375,
+            "height": 68
+          },
+          "contained": true
+        }
+      ],
+      "status": "pass"
+    },
+    {
+      "pageId": "C-15",
+      "viewport": "390",
+      "expectedWidth": 390,
+      "actualWidth": 390,
+      "horizontalOverflow": 0,
+      "bars": [
+        {
+          "className": "ui6-bottom-nav stage2-live-control",
+          "box": {
+            "x": 480,
+            "y": 1126,
+            "width": 390,
+            "height": 68
+          },
+          "contained": true
+        }
+      ],
+      "status": "pass"
+    },
+    {
+      "pageId": "C-15",
+      "viewport": "430",
+      "expectedWidth": 430,
+      "actualWidth": 430,
+      "horizontalOverflow": 0,
+      "bars": [
+        {
+          "className": "ui6-bottom-nav stage2-live-control",
+          "box": {
+            "x": 460,
+            "y": 1162,
+            "width": 430,
+            "height": 68
+          },
+          "contained": true
+        }
+      ],
+      "status": "pass"
+    },
+    {
+      "pageId": "C-15",
+      "viewport": "780",
+      "expectedWidth": 780,
+      "actualWidth": 780,
+      "horizontalOverflow": 0,
+      "bars": [
+        {
+          "className": "ui6-bottom-nav stage2-live-control",
+          "box": {
+            "x": 285,
+            "y": 1162,
+            "width": 780,
+            "height": 68
+          },
+          "contained": true
+        }
+      ],
+      "status": "pass"
+    },
+    {
+      "pageId": "C-16-02",
+      "viewport": "375",
+      "expectedWidth": 375,
+      "actualWidth": 375,
+      "horizontalOverflow": 0,
+      "bars": [],
+      "status": "pass"
+    },
+    {
+      "pageId": "C-16-02",
+      "viewport": "390",
+      "expectedWidth": 390,
+      "actualWidth": 390,
+      "horizontalOverflow": 0,
+      "bars": [],
+      "status": "pass"
+    },
+    {
+      "pageId": "C-16-02",
+      "viewport": "430",
+      "expectedWidth": 430,
+      "actualWidth": 430,
+      "horizontalOverflow": 0,
+      "bars": [],
+      "status": "pass"
+    },
+    {
+      "pageId": "C-16-02",
+      "viewport": "780",
+      "expectedWidth": 780,
+      "actualWidth": 780,
+      "horizontalOverflow": 0,
+      "bars": [],
+      "status": "pass"
+    },
+    {
+      "pageId": "C-18",
+      "viewport": "375",
+      "expectedWidth": 375,
+      "actualWidth": 375,
+      "horizontalOverflow": 0,
+      "bars": [],
+      "status": "pass"
+    },
+    {
+      "pageId": "C-18",
+      "viewport": "390",
+      "expectedWidth": 390,
+      "actualWidth": 390,
+      "horizontalOverflow": 0,
+      "bars": [],
+      "status": "pass"
+    },
+    {
+      "pageId": "C-18",
+      "viewport": "430",
+      "expectedWidth": 430,
+      "actualWidth": 430,
+      "horizontalOverflow": 0,
+      "bars": [],
+      "status": "pass"
+    },
+    {
+      "pageId": "C-18",
+      "viewport": "780",
+      "expectedWidth": 780,
+      "actualWidth": 780,
+      "horizontalOverflow": 0,
+      "bars": [],
+      "status": "pass"
+    },
+    {
+      "pageId": "C-20-05",
+      "viewport": "375",
+      "expectedWidth": 375,
+      "actualWidth": 375,
+      "horizontalOverflow": 0,
+      "bars": [],
+      "status": "pass"
+    },
+    {
+      "pageId": "C-20-05",
+      "viewport": "390",
+      "expectedWidth": 390,
+      "actualWidth": 390,
+      "horizontalOverflow": 0,
+      "bars": [],
+      "status": "pass"
+    },
+    {
+      "pageId": "C-20-05",
+      "viewport": "430",
+      "expectedWidth": 430,
+      "actualWidth": 430,
+      "horizontalOverflow": 0,
+      "bars": [],
+      "status": "pass"
+    },
+    {
+      "pageId": "C-20-05",
+      "viewport": "780",
+      "expectedWidth": 780,
+      "actualWidth": 780,
+      "horizontalOverflow": 0,
+      "bars": [],
+      "status": "pass"
+    },
+    {
+      "pageId": "C-21-03",
+      "viewport": "375",
+      "expectedWidth": 375,
+      "actualWidth": 375,
+      "horizontalOverflow": 0,
+      "bars": [],
+      "status": "pass"
+    },
+    {
+      "pageId": "C-21-03",
+      "viewport": "390",
+      "expectedWidth": 390,
+      "actualWidth": 390,
+      "horizontalOverflow": 0,
+      "bars": [],
+      "status": "pass"
+    },
+    {
+      "pageId": "C-21-03",
+      "viewport": "430",
+      "expectedWidth": 430,
+      "actualWidth": 430,
+      "horizontalOverflow": 0,
+      "bars": [],
+      "status": "pass"
+    },
+    {
+      "pageId": "C-21-03",
+      "viewport": "780",
+      "expectedWidth": 780,
+      "actualWidth": 780,
+      "horizontalOverflow": 0,
+      "bars": [],
+      "status": "pass"
+    },
+    {
+      "pageId": "C-13",
+      "viewport": "1440-review-shell",
+      "navInPhone": true,
+      "navVsTree": true,
+      "navVsAnnotation": true,
+      "status": "pass"
+    },
+    {
+      "pageId": "C-14",
+      "viewport": "1440-review-shell",
+      "globalTabBarCount": 0,
+      "composerInPhone": true,
+      "status": "pass"
+    },
+    {
+      "pageId": "C-01",
+      "viewport": "experience-mode",
+      "treeHidden": true,
+      "annotationHidden": true,
+      "scenarioHidden": true,
+      "status": "pass"
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "schemaVersion": "1.0",
+  "candidate": "1.9.0-interaction-stage1-candidate",
+  "generatedAt": "2026-08-02T02:48:00+08:00",
+  "status": "pass",
+  "browser": "Chromium runtime contract + Codex in-app browser manual verification",
+  "runtimeContract": { "passed": 59, "failed": 0, "result": "evidence/runtime-stage1-results.json" },
+  "manifestValidation": { "structural": "pass", "strictFullProductGate": "expected-reject", "reason": "4186 controls remain not-run and pages are not fully interaction-implemented" },
+  "manualChecks": [
+    { "id": "B-S1-RESET", "status": "pass", "actual": "C-01 / normal / SEED-STAGE1-001" },
+    { "id": "B-S1-VALIDATION", "status": "pass", "actual": "数量 0 显示错误；改为 1 显示购买数量已更新" },
+    { "id": "B-S1-REFRESH", "status": "pass", "actual": "C-06 刷新后仍保留 SI-0001" },
+    { "id": "B-S1-HISTORY", "status": "pass", "actual": "后退恢复 C-04 数量 1；前进恢复 C-06 / SI-0001" },
+    { "id": "B-S1-MEASUREMENT", "status": "pass", "actual": "C-07-03 创建主卧、WALL-0001、4.20m×2.80m" },
+    { "id": "B-S1-CROSS-ROLE-MEASURE", "status": "pass", "actual": "MO-9901 / MT-PLATFORM-0001 / DT-MEASURE-0001 跨 C/A/T 贯穿" },
+    { "id": "B-S1-PAYMENT", "status": "pass", "actual": "PAY-30-0001 成功后 C-10-02 显示 ¥19,140.00 与 success" },
+    { "id": "B-S1-INSTALL-ACCEPTANCE", "status": "pass", "actual": "ID-0001 / DT-INSTALL-0001 / WO-0001 到 ACCEPT-0001 待用户验收" },
+    { "id": "B-S1-CONSOLE", "status": "pass", "actual": "console.error=0; warning=0" }
+  ],
+  "responsive": {
+    "mobileExperience": [
+      { "requestedWidth": 375, "clientWidth": 360, "canvasWidth": 360, "contained": true, "horizontalOverflow": false },
+      { "requestedWidth": 390, "clientWidth": 375, "canvasWidth": 375, "contained": true, "horizontalOverflow": false },
+      { "requestedWidth": 430, "clientWidth": 415, "canvasWidth": 390, "contained": true, "horizontalOverflow": false },
+      { "requestedWidth": 780, "clientWidth": 765, "canvasWidth": 390, "contained": true, "horizontalOverflow": false }
+    ],
+    "adminReview1440": { "treeCanvasOverlap": false, "canvasAnnotationOverlap": false, "bodyHorizontalOverflow": false, "canvasInternalScroll": true },
+    "adminDesktopWidths": [1280, 1440, 1600, 1920]
+  },
+  "screenshots": [
+    "evidence/interaction-stage1-screenshots/01-gs01-selection-persisted.png",
+    "evidence/interaction-stage1-screenshots/02-gs01-multi-room-wall.png",
+    "evidence/interaction-stage1-screenshots/03-gs02-admin-dispatch-review.png",
+    "evidence/interaction-stage1-screenshots/04-gs03-stage-payment.png",
+    "evidence/interaction-stage1-screenshots/05-gs03-payment-result.png",
+    "evidence/interaction-stage1-screenshots/06-gs04-customer-acceptance.png"
+  ],
+  "fixesDuringGate": [
+    { "issue": "375 体验模式下 390px phone frame 被可视区裁掉约 15px", "rootCause": "使用 100vw 未扣除浏览器滚动条可用宽度", "file": "src/styles.css", "resolution": "改为父容器 100% 约束并复验四档 contained=true" }
+  ]
+}

@@ -1,0 +1,308 @@
+{
+  "schemaVersion": "1.0",
+  "stage": "interaction-stage-4b-admin-static",
+  "generatedAt": "2026-08-02T05:23:58.530Z",
+  "summary": {
+    "passed": 23,
+    "failed": 0
+  },
+  "counts": {
+    "pages": 39,
+    "scenarios": 310,
+    "materialControls": 916,
+    "stage1PrecoveredInScope": 6,
+    "stage4bNewPass": 910,
+    "stage4bHighRiskPass": 12,
+    "fullProductImplementedControls": 2380,
+    "fullProductPendingControls": 1857,
+    "fullProductRuntimePass": 2388,
+    "fullProductRuntimeNotRun": 1857,
+    "fullyImplementedPages": 139,
+    "incompletePages": 64
+  },
+  "recovery": {
+    "path": "evidence/baselines/2.2.0-interaction-stage4a-admin-candidate-source.zip",
+    "sha256": "8163a6c4268b10efa678d7568689cd6d3fc7a0afb8f29279de3d14707cc8db35",
+    "bytes": 28430588
+  },
+  "checks": [
+    {
+      "id": "S4B-VERSION",
+      "status": "pass",
+      "actual": "2.3.0-interaction-stage4b-admin-candidate",
+      "expected": "2.3.0-interaction-stage4b-admin-candidate"
+    },
+    {
+      "id": "S4B-SCOPE",
+      "status": "pass",
+      "actual": {
+        "pages": 39,
+        "scenarios": 310,
+        "controls": 916
+      },
+      "expected": {
+        "pages": 39,
+        "scenarios": 310,
+        "controls": 916
+      }
+    },
+    {
+      "id": "S4B-SCOPE-PAGES",
+      "status": "pass",
+      "actual": {
+        "fully-implemented-evidence-derived": 39
+      },
+      "expected": {
+        "fully-implemented-evidence-derived": 39
+      }
+    },
+    {
+      "id": "S4B-SCOPE-CONTROLS",
+      "status": "pass",
+      "actual": {
+        "implemented-evidence-derived": 916
+      },
+      "expected": {
+        "implemented-evidence-derived": 916
+      }
+    },
+    {
+      "id": "S4B-CONTRACT-MAP",
+      "status": "pass",
+      "actual": {
+        "tests": 910,
+        "mapped": 916,
+        "missing": 0,
+        "duplicates": 0
+      },
+      "expected": {
+        "tests": 910,
+        "mapped": 916,
+        "missing": 0,
+        "duplicates": 0
+      }
+    },
+    {
+      "id": "S4B-RUNTIME",
+      "status": "pass",
+      "actual": {
+        "pass": 910,
+        "fail": 0
+      },
+      "expected": {
+        "pass": 910,
+        "fail": 0
+      }
+    },
+    {
+      "id": "S4B-HIGH-RISK",
+      "status": "pass",
+      "actual": {
+        "pass": 12,
+        "fail": 0
+      },
+      "expected": {
+        "pass": 12,
+        "fail": 0
+      }
+    },
+    {
+      "id": "S4B-BROWSER",
+      "status": "pass",
+      "actual": {
+        "pages": 39,
+        "viewport": 156,
+        "fail": 0,
+        "console": 0,
+        "pageErrors": 0,
+        "http": 0
+      },
+      "expected": {
+        "pages": 39,
+        "viewport": 156,
+        "fail": 0
+      }
+    },
+    {
+      "id": "S4B-REGRESSION-STAGE1",
+      "status": "pass",
+      "actual": {
+        "pass": 59,
+        "fail": 0
+      },
+      "expected": {
+        "pass": 59,
+        "fail": 0
+      }
+    },
+    {
+      "id": "S4B-REGRESSION-STAGE2",
+      "status": "pass",
+      "actual": {
+        "core": 470,
+        "risk": 18,
+        "fail": 0
+      },
+      "expected": {
+        "core": 470,
+        "risk": 18,
+        "fail": 0
+      }
+    },
+    {
+      "id": "S4B-REGRESSION-STAGE3",
+      "status": "pass",
+      "actual": {
+        "core": 285,
+        "risk": 10,
+        "fail": 0
+      },
+      "expected": {
+        "core": 285,
+        "risk": 10,
+        "fail": 0
+      }
+    },
+    {
+      "id": "S4B-REGRESSION-STAGE4A",
+      "status": "pass",
+      "actual": {
+        "core": 664,
+        "risk": 11,
+        "fail": 0
+      },
+      "expected": {
+        "core": 664,
+        "risk": 11,
+        "fail": 0
+      }
+    },
+    {
+      "id": "S4B-PRODUCT-COUNTS",
+      "status": "pass",
+      "actual": {
+        "implemented-evidence-derived": 2380,
+        "interaction-pending": 1857
+      },
+      "expected": {
+        "implemented-evidence-derived": 2380,
+        "interaction-pending": 1857
+      }
+    },
+    {
+      "id": "S4B-RUNTIME-COUNTS",
+      "status": "pass",
+      "actual": {
+        "not-run": 1857,
+        "pass": 2388
+      },
+      "expected": {
+        "pass": 2388,
+        "not-run": 1857
+      }
+    },
+    {
+      "id": "S4B-PAGE-COUNTS",
+      "status": "pass",
+      "actual": {
+        "implemented": 139,
+        "incomplete": 64
+      },
+      "expected": {
+        "implemented": 139,
+        "incomplete": 64
+      }
+    },
+    {
+      "id": "S4B-LATER-BOUNDARY",
+      "status": "pass",
+      "actual": {
+        "total": 1857,
+        "status": {
+          "interaction-pending": 1857
+        }
+      },
+      "expected": {
+        "total": 1857,
+        "status": {
+          "interaction-pending": 1857
+        }
+      }
+    },
+    {
+      "id": "S4B-FLOWS",
+      "status": "pass",
+      "actual": [
+        "S4B-FLOW-MEASUREMENT-SOLUTION",
+        "S4B-FLOW-FORMAL-ORDER-PAYMENT",
+        "S4B-FLOW-INSTALLATION-FULFILLMENT",
+        "S4B-FLOW-PLATFORM-DISPATCH"
+      ],
+      "expected": 4
+    },
+    {
+      "id": "S4B-STATE-MACHINES",
+      "status": "pass",
+      "actual": [
+        "SM-MEASUREMENT-REPORT-S4B",
+        "SM-MERCHANT-CONFIRMATION-S4B",
+        "SM-MAIN-ORDER-S4B",
+        "SM-STAGE-PAYMENT-S4B",
+        "SM-INSTALLATION-DEMAND-S4B",
+        "SM-WORK-ORDER-S4B",
+        "SM-DISPATCH-TASK-S4B",
+        "SM-ACCEPTANCE-REMEDIATION-S4B"
+      ],
+      "expected": 8
+    },
+    {
+      "id": "S4B-ACCEPTANCE",
+      "status": "pass",
+      "actual": 917,
+      "expected": {
+        "runtimeTests": 917,
+        "note": "916 material controls; one Stage 1 control has an additional route/state assertion"
+      }
+    },
+    {
+      "id": "S4B-UNIQUE",
+      "status": "pass",
+      "actual": {
+        "pages": true,
+        "controls": true,
+        "tests": true
+      },
+      "expected": true
+    },
+    {
+      "id": "S4B-RECOVERY",
+      "status": "pass",
+      "actual": {
+        "path": "evidence/baselines/2.2.0-interaction-stage4a-admin-candidate-source.zip",
+        "sha256": "8163a6c4268b10efa678d7568689cd6d3fc7a0afb8f29279de3d14707cc8db35",
+        "bytes": 28430588
+      },
+      "expected": "exists with SHA-256"
+    },
+    {
+      "id": "S4B-UTF8",
+      "status": "pass",
+      "actual": [],
+      "expected": []
+    },
+    {
+      "id": "S4B-OBJECT-RESPONSIBILITY",
+      "status": "pass",
+      "actual": {
+        "taskId": "MT-PLATFORM-0001",
+        "revisionNo": 3,
+        "otherTaskUnchanged": true,
+        "responsibility": "platform"
+      },
+      "expected": {
+        "otherTaskUnchanged": true,
+        "responsibility": "platform"
+      }
+    }
+  ]
+}

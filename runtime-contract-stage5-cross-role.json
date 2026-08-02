@@ -1,0 +1,451 @@
+{
+  "schemaVersion": "1.0",
+  "id": "runtime-contract-stage5-cross-role",
+  "stage": "interaction-stage-5-cross-role-final-candidate",
+  "seedId": "SEED-STAGE5-CROSS-ROLE-001",
+  "version": "3.0.0-interaction-complete-candidate",
+  "boundary": "支付、微信回调、地图、定位、上传、通知送达、打款和第三方集成均为显式本地模拟；跨角色实体、状态、金额、消息、审计和历史快照为真实持久化演示。",
+  "forbiddenResults": [
+    "toast-only",
+    "url-only",
+    "target-id-only",
+    "handler-exists-only",
+    "duplicate-entity",
+    "illegal-state-mutation",
+    "cross-order-contamination"
+  ],
+  "flows": [
+    {
+      "id": "S5-FLOW-A",
+      "name": "三类商品独立选品、测量、方案与订单",
+      "status": "requires-browser-evidence"
+    },
+    {
+      "id": "S5-FLOW-B",
+      "name": "用户自测多房间多墙面与失败恢复",
+      "status": "requires-browser-evidence"
+    },
+    {
+      "id": "S5-FLOW-C",
+      "name": "99 元平台量房跨角色闭环",
+      "status": "requires-browser-evidence"
+    },
+    {
+      "id": "S5-FLOW-D",
+      "name": "多商家订单、阶段款与物流拆分",
+      "status": "requires-browser-evidence"
+    },
+    {
+      "id": "S5-FLOW-E",
+      "name": "平台派单、安装履约与验收",
+      "status": "requires-browser-evidence"
+    },
+    {
+      "id": "S5-FLOW-F",
+      "name": "退款、售后、整改与争议",
+      "status": "requires-browser-evidence"
+    },
+    {
+      "id": "S5-FLOW-G",
+      "name": "二级分销、佣金、提现与追偿",
+      "status": "requires-browser-evidence"
+    },
+    {
+      "id": "S5-FLOW-H",
+      "name": "三角色消息、通知与审计",
+      "status": "requires-browser-evidence"
+    },
+    {
+      "id": "S5-FLOW-I",
+      "name": "规则版本、历史快照与回滚",
+      "status": "requires-browser-evidence"
+    }
+  ],
+  "tests": [
+    {
+      "id": "S5-J01",
+      "flowId": "S5-FLOW-A",
+      "name": "整装自测到正式订单",
+      "startPath": "/#/page/C-04?scenario=normal&seed=stage5",
+      "terminalPageId": "C-09-03",
+      "entityTypes": [
+        "SelectionItem",
+        "MeasurementTask",
+        "MeasurementSnapshot",
+        "MainOrder"
+      ],
+      "action": "execute cross-role browser journey with persisted shared entities",
+      "expect": "页面动作改变同一共享对象，并能在对应角色页面、刷新恢复、通知和审计中观察到一致结果",
+      "forbid": "仅跳转、仅提示、重复实体、非法状态、跨单污染或刷新丢失",
+      "status": "not-run"
+    },
+    {
+      "id": "S5-J02",
+      "flowId": "S5-FLOW-A",
+      "name": "局改与其他商品独立放行",
+      "startPath": "/#/page/C-04?scenario=normal&seed=stage5",
+      "terminalPageId": "C-09-03",
+      "entityTypes": [
+        "SelectionItem",
+        "MeasurementTask"
+      ],
+      "action": "execute cross-role browser journey with persisted shared entities",
+      "expect": "页面动作改变同一共享对象，并能在对应角色页面、刷新恢复、通知和审计中观察到一致结果",
+      "forbid": "仅跳转、仅提示、重复实体、非法状态、跨单污染或刷新丢失",
+      "status": "not-run"
+    },
+    {
+      "id": "S5-J03",
+      "flowId": "S5-FLOW-A",
+      "name": "散件同 SKU 再购生成新任务",
+      "startPath": "/#/page/C-04?scenario=normal&seed=stage5",
+      "terminalPageId": "C-06",
+      "entityTypes": [
+        "SelectionItem",
+        "MeasurementTask"
+      ],
+      "action": "execute cross-role browser journey with persisted shared entities",
+      "expect": "页面动作改变同一共享对象，并能在对应角色页面、刷新恢复、通知和审计中观察到一致结果",
+      "forbid": "仅跳转、仅提示、重复实体、非法状态、跨单污染或刷新丢失",
+      "status": "not-run"
+    },
+    {
+      "id": "S5-J04",
+      "flowId": "S5-FLOW-B",
+      "name": "自测非法尺寸、上传失败与草稿恢复",
+      "startPath": "/#/page/C-07-03?scenario=normal&seed=stage5",
+      "terminalPageId": "C-07-05",
+      "entityTypes": [
+        "MeasurementTask",
+        "MeasurementSnapshot"
+      ],
+      "action": "execute cross-role browser journey with persisted shared entities",
+      "expect": "页面动作改变同一共享对象，并能在对应角色页面、刷新恢复、通知和审计中观察到一致结果",
+      "forbid": "仅跳转、仅提示、重复实体、非法状态、跨单污染或刷新丢失",
+      "status": "not-run"
+    },
+    {
+      "id": "S5-J05",
+      "flowId": "S5-FLOW-C",
+      "name": "99 元量房预约到用户报告",
+      "startPath": "/#/page/C-08-01?scenario=normal&seed=stage5",
+      "terminalPageId": "C-08-03",
+      "entityTypes": [
+        "MeasurementOrder",
+        "DispatchTask",
+        "MeasurementReport"
+      ],
+      "action": "execute cross-role browser journey with persisted shared entities",
+      "expect": "页面动作改变同一共享对象，并能在对应角色页面、刷新恢复、通知和审计中观察到一致结果",
+      "forbid": "仅跳转、仅提示、重复实体、非法状态、跨单污染或刷新丢失",
+      "status": "not-run"
+    },
+    {
+      "id": "S5-J06",
+      "flowId": "S5-FLOW-C",
+      "name": "量房取消/失约与恢复",
+      "startPath": "/#/page/C-08-01?scenario=normal&seed=stage5",
+      "terminalPageId": "C-08-02",
+      "entityTypes": [
+        "MeasurementOrder",
+        "MeasurementTask"
+      ],
+      "action": "execute cross-role browser journey with persisted shared entities",
+      "expect": "页面动作改变同一共享对象，并能在对应角色页面、刷新恢复、通知和审计中观察到一致结果",
+      "forbid": "仅跳转、仅提示、重复实体、非法状态、跨单污染或刷新丢失",
+      "status": "not-run"
+    },
+    {
+      "id": "S5-J07",
+      "flowId": "S5-FLOW-C",
+      "name": "平台报告退回 revisionNo+1 后通过",
+      "startPath": "/#/page/A-05-11?scenario=normal&seed=stage5",
+      "terminalPageId": "C-08-03",
+      "entityTypes": [
+        "MeasurementTask",
+        "MeasurementReport"
+      ],
+      "action": "execute cross-role browser journey with persisted shared entities",
+      "expect": "页面动作改变同一共享对象，并能在对应角色页面、刷新恢复、通知和审计中观察到一致结果",
+      "forbid": "仅跳转、仅提示、重复实体、非法状态、跨单污染或刷新丢失",
+      "status": "not-run"
+    },
+    {
+      "id": "S5-J08",
+      "flowId": "S5-FLOW-D",
+      "name": "方案报价商家接受后生成正式订单",
+      "startPath": "/#/page/C-09-01?scenario=normal&seed=stage5",
+      "terminalPageId": "C-09-03",
+      "entityTypes": [
+        "Solution",
+        "Quote",
+        "MainOrder"
+      ],
+      "action": "execute cross-role browser journey with persisted shared entities",
+      "expect": "页面动作改变同一共享对象，并能在对应角色页面、刷新恢复、通知和审计中观察到一致结果",
+      "forbid": "仅跳转、仅提示、重复实体、非法状态、跨单污染或刷新丢失",
+      "status": "not-run"
+    },
+    {
+      "id": "S5-J09",
+      "flowId": "S5-FLOW-D",
+      "name": "商家拒绝后替代报价重新确认",
+      "startPath": "/#/page/A-05-13?scenario=normal&seed=stage5",
+      "terminalPageId": "C-09-03",
+      "entityTypes": [
+        "Quote",
+        "MainOrder"
+      ],
+      "action": "execute cross-role browser journey with persisted shared entities",
+      "expect": "页面动作改变同一共享对象，并能在对应角色页面、刷新恢复、通知和审计中观察到一致结果",
+      "forbid": "仅跳转、仅提示、重复实体、非法状态、跨单污染或刷新丢失",
+      "status": "not-run"
+    },
+    {
+      "id": "S5-J10",
+      "flowId": "S5-FLOW-D",
+      "name": "商家超时后替代报价恢复",
+      "startPath": "/#/page/A-05-13?scenario=normal&seed=stage5",
+      "terminalPageId": "C-09-03",
+      "entityTypes": [
+        "Quote",
+        "MainOrder"
+      ],
+      "action": "execute cross-role browser journey with persisted shared entities",
+      "expect": "页面动作改变同一共享对象，并能在对应角色页面、刷新恢复、通知和审计中观察到一致结果",
+      "forbid": "仅跳转、仅提示、重复实体、非法状态、跨单污染或刷新丢失",
+      "status": "not-run"
+    },
+    {
+      "id": "S5-J11",
+      "flowId": "S5-FLOW-D",
+      "name": "多商家主子单金额守恒",
+      "startPath": "/#/page/C-09-03?scenario=normal&seed=stage5",
+      "terminalPageId": "C-16-02",
+      "entityTypes": [
+        "MainOrder",
+        "MerchantSubOrder"
+      ],
+      "action": "execute cross-role browser journey with persisted shared entities",
+      "expect": "页面动作改变同一共享对象，并能在对应角色页面、刷新恢复、通知和审计中观察到一致结果",
+      "forbid": "仅跳转、仅提示、重复实体、非法状态、跨单污染或刷新丢失",
+      "status": "not-run"
+    },
+    {
+      "id": "S5-J12",
+      "flowId": "S5-FLOW-D",
+      "name": "30/50/20 阶段款完整支付",
+      "startPath": "/#/page/C-10-01?scenario=normal&seed=stage5",
+      "terminalPageId": "C-16-02",
+      "entityTypes": [
+        "StagePayment",
+        "PaymentRecord"
+      ],
+      "action": "execute cross-role browser journey with persisted shared entities",
+      "expect": "页面动作改变同一共享对象，并能在对应角色页面、刷新恢复、通知和审计中观察到一致结果",
+      "forbid": "仅跳转、仅提示、重复实体、非法状态、跨单污染或刷新丢失",
+      "status": "not-run"
+    },
+    {
+      "id": "S5-J13",
+      "flowId": "S5-FLOW-D",
+      "name": "支付失败/未知查询与重复扣款阻断",
+      "startPath": "/#/page/C-10-01?scenario=normal&seed=stage5",
+      "terminalPageId": "C-10-02",
+      "entityTypes": [
+        "StagePayment",
+        "PaymentRecord"
+      ],
+      "action": "execute cross-role browser journey with persisted shared entities",
+      "expect": "页面动作改变同一共享对象，并能在对应角色页面、刷新恢复、通知和审计中观察到一致结果",
+      "forbid": "仅跳转、仅提示、重复实体、非法状态、跨单污染或刷新丢失",
+      "status": "not-run"
+    },
+    {
+      "id": "S5-J14",
+      "flowId": "S5-FLOW-D",
+      "name": "多商家物流与安装需求隔离",
+      "startPath": "/#/page/A-06-05?scenario=normal&seed=stage5",
+      "terminalPageId": "C-16-04",
+      "entityTypes": [
+        "Shipment",
+        "InstallationDemand"
+      ],
+      "action": "execute cross-role browser journey with persisted shared entities",
+      "expect": "页面动作改变同一共享对象，并能在对应角色页面、刷新恢复、通知和审计中观察到一致结果",
+      "forbid": "仅跳转、仅提示、重复实体、非法状态、跨单污染或刷新丢失",
+      "status": "not-run"
+    },
+    {
+      "id": "S5-J15",
+      "flowId": "S5-FLOW-E",
+      "name": "平台安装派单与师傅接单",
+      "startPath": "/#/page/A-06-13?scenario=normal&seed=stage5",
+      "terminalPageId": "T-05",
+      "entityTypes": [
+        "InstallationDemand",
+        "DispatchTask",
+        "WorkOrder"
+      ],
+      "action": "execute cross-role browser journey with persisted shared entities",
+      "expect": "页面动作改变同一共享对象，并能在对应角色页面、刷新恢复、通知和审计中观察到一致结果",
+      "forbid": "仅跳转、仅提示、重复实体、非法状态、跨单污染或刷新丢失",
+      "status": "not-run"
+    },
+    {
+      "id": "S5-J16",
+      "flowId": "S5-FLOW-E",
+      "name": "师傅拒单后平台重派",
+      "startPath": "/#/page/T-03?scenario=normal&seed=stage5",
+      "terminalPageId": "A-07-03",
+      "entityTypes": [
+        "DispatchTask",
+        "WorkerAssignment"
+      ],
+      "action": "execute cross-role browser journey with persisted shared entities",
+      "expect": "页面动作改变同一共享对象，并能在对应角色页面、刷新恢复、通知和审计中观察到一致结果",
+      "forbid": "仅跳转、仅提示、重复实体、非法状态、跨单污染或刷新丢失",
+      "status": "not-run"
+    },
+    {
+      "id": "S5-J17",
+      "flowId": "S5-FLOW-E",
+      "name": "预约到场施工与离线草稿恢复",
+      "startPath": "/#/page/T-05?scenario=normal&seed=stage5",
+      "terminalPageId": "T-06",
+      "entityTypes": [
+        "WorkOrder",
+        "WorkEvidence"
+      ],
+      "action": "execute cross-role browser journey with persisted shared entities",
+      "expect": "页面动作改变同一共享对象，并能在对应角色页面、刷新恢复、通知和审计中观察到一致结果",
+      "forbid": "仅跳转、仅提示、重复实体、非法状态、跨单污染或刷新丢失",
+      "status": "not-run"
+    },
+    {
+      "id": "S5-J18",
+      "flowId": "S5-FLOW-E",
+      "name": "必要增项接受后继续施工",
+      "startPath": "/#/page/T-07?scenario=normal&seed=stage5",
+      "terminalPageId": "T-08",
+      "entityTypes": [
+        "AdditionOrder",
+        "WorkOrder"
+      ],
+      "action": "execute cross-role browser journey with persisted shared entities",
+      "expect": "页面动作改变同一共享对象，并能在对应角色页面、刷新恢复、通知和审计中观察到一致结果",
+      "forbid": "仅跳转、仅提示、重复实体、非法状态、跨单污染或刷新丢失",
+      "status": "not-run"
+    },
+    {
+      "id": "S5-J19",
+      "flowId": "S5-FLOW-E",
+      "name": "必要增项拒绝后暂停运营处理",
+      "startPath": "/#/page/T-07?scenario=normal&seed=stage5",
+      "terminalPageId": "A-10-03",
+      "entityTypes": [
+        "AdditionOrder",
+        "WorkOrder"
+      ],
+      "action": "execute cross-role browser journey with persisted shared entities",
+      "expect": "页面动作改变同一共享对象，并能在对应角色页面、刷新恢复、通知和审计中观察到一致结果",
+      "forbid": "仅跳转、仅提示、重复实体、非法状态、跨单污染或刷新丢失",
+      "status": "not-run"
+    },
+    {
+      "id": "S5-J20",
+      "flowId": "S5-FLOW-E",
+      "name": "完工验收与 30 天自动完成",
+      "startPath": "/#/page/T-08?scenario=normal&seed=stage5",
+      "terminalPageId": "C-18",
+      "entityTypes": [
+        "Acceptance",
+        "WorkOrder"
+      ],
+      "action": "execute cross-role browser journey with persisted shared entities",
+      "expect": "页面动作改变同一共享对象，并能在对应角色页面、刷新恢复、通知和审计中观察到一致结果",
+      "forbid": "仅跳转、仅提示、重复实体、非法状态、跨单污染或刷新丢失",
+      "status": "not-run"
+    },
+    {
+      "id": "S5-J21",
+      "flowId": "S5-FLOW-F",
+      "name": "验收不通过、整改再验收与争议",
+      "startPath": "/#/page/C-18?scenario=normal&seed=stage5",
+      "terminalPageId": "A-10-12",
+      "entityTypes": [
+        "AfterSalesCase",
+        "RemediationRound",
+        "Dispute"
+      ],
+      "action": "execute cross-role browser journey with persisted shared entities",
+      "expect": "页面动作改变同一共享对象，并能在对应角色页面、刷新恢复、通知和审计中观察到一致结果",
+      "forbid": "仅跳转、仅提示、重复实体、非法状态、跨单污染或刷新丢失",
+      "status": "not-run"
+    },
+    {
+      "id": "S5-J22",
+      "flowId": "S5-FLOW-F",
+      "name": "待发货前申请与发货后客服部分退款",
+      "startPath": "/#/page/C-19-01?scenario=normal&seed=stage5",
+      "terminalPageId": "A-08-05",
+      "entityTypes": [
+        "Refund",
+        "MainOrder"
+      ],
+      "action": "execute cross-role browser journey with persisted shared entities",
+      "expect": "页面动作改变同一共享对象，并能在对应角色页面、刷新恢复、通知和审计中观察到一致结果",
+      "forbid": "仅跳转、仅提示、重复实体、非法状态、跨单污染或刷新丢失",
+      "status": "not-run"
+    },
+    {
+      "id": "S5-J23",
+      "flowId": "S5-FLOW-G",
+      "name": "二级归因、佣金、提现与追偿不足",
+      "startPath": "/#/page/C-20-02?scenario=normal&seed=stage5",
+      "terminalPageId": "A-09-12",
+      "entityTypes": [
+        "Referral",
+        "Attribution",
+        "Commission",
+        "Withdrawal"
+      ],
+      "action": "execute cross-role browser journey with persisted shared entities",
+      "expect": "页面动作改变同一共享对象，并能在对应角色页面、刷新恢复、通知和审计中观察到一致结果",
+      "forbid": "仅跳转、仅提示、重复实体、非法状态、跨单污染或刷新丢失",
+      "status": "not-run"
+    },
+    {
+      "id": "S5-J24",
+      "flowId": "S5-FLOW-H",
+      "name": "三角色消息、联系方式与业务引用",
+      "startPath": "/#/page/C-14?scenario=normal&seed=stage5",
+      "terminalPageId": "A-10-09",
+      "entityTypes": [
+        "Conversation",
+        "Notification",
+        "AuditLog"
+      ],
+      "action": "execute cross-role browser journey with persisted shared entities",
+      "expect": "页面动作改变同一共享对象，并能在对应角色页面、刷新恢复、通知和审计中观察到一致结果",
+      "forbid": "仅跳转、仅提示、重复实体、非法状态、跨单污染或刷新丢失",
+      "status": "not-run"
+    },
+    {
+      "id": "S5-J25",
+      "flowId": "S5-FLOW-I",
+      "name": "规则发布/回滚与历史快照隔离",
+      "startPath": "/#/page/A-12-08?scenario=normal&seed=stage5",
+      "terminalPageId": "C-16-02",
+      "entityTypes": [
+        "ConfigurationVersion",
+        "RuleSnapshot",
+        "MainOrder"
+      ],
+      "action": "execute cross-role browser journey with persisted shared entities",
+      "expect": "页面动作改变同一共享对象，并能在对应角色页面、刷新恢复、通知和审计中观察到一致结果",
+      "forbid": "仅跳转、仅提示、重复实体、非法状态、跨单污染或刷新丢失",
+      "status": "not-run"
+    }
+  ]
+}

@@ -1,0 +1,229 @@
+{
+  "schemaVersion": "1.0",
+  "stage": "interaction-stage-4d-admin-support-after-sales",
+  "generatedAt": "2026-08-02T08:12:38.405Z",
+  "total": 14,
+  "passed": 14,
+  "failed": 0,
+  "results": [
+    {
+      "id": "S4D-HR-01-MESSAGE-FAIL-RETRY-IDEMPOTENCY",
+      "status": "pass",
+      "expected": "客服/售后耐久对象、守卫、通知与审计均可由浏览器动作观察。",
+      "actual": {
+        "conversationId": "CONV-CD-001",
+        "messageCount": 3,
+        "contactAllowed": true,
+        "duplicatePrevented": true
+      },
+      "startedAt": "2026-08-02T08:12:26.205Z",
+      "finishedAt": "2026-08-02T08:12:27.937Z",
+      "validator": "Playwright Stage 4D high-risk semantic sequence"
+    },
+    {
+      "id": "S4D-HR-02-CONVERSATION-TRANSFER-CONFLICT",
+      "status": "pass",
+      "expected": "客服/售后耐久对象、守卫、通知与审计均可由浏览器动作观察。",
+      "actual": {
+        "conversationId": "CONV-CD-001",
+        "assignee": "ADM-CS-026",
+        "version": 4,
+        "staleVersionBlocked": true
+      },
+      "startedAt": "2026-08-02T08:12:27.937Z",
+      "finishedAt": "2026-08-02T08:12:28.515Z",
+      "validator": "Playwright Stage 4D high-risk semantic sequence"
+    },
+    {
+      "id": "S4D-HR-03-AFTER-SALES-DUPLICATE-CREATE",
+      "status": "pass",
+      "expected": "客服/售后耐久对象、守卫、通知与审计均可由浏览器动作观察。",
+      "actual": {
+        "caseId": "AF-CD-0001",
+        "protectionClock": "blocked-by-after-sales",
+        "duplicatePrevented": true,
+        "refundSourcePageId": "A-08-05"
+      },
+      "startedAt": "2026-08-02T08:12:28.516Z",
+      "finishedAt": "2026-08-02T08:12:29.095Z",
+      "validator": "Playwright Stage 4D high-risk semantic sequence"
+    },
+    {
+      "id": "S4D-HR-04-RESPONSIBILITY-EVIDENCE-GUARD",
+      "status": "pass",
+      "expected": "客服/售后耐久对象、守卫、通知与审计均可由浏览器动作观察。",
+      "actual": {
+        "assessmentId": "RESP-CD-001",
+        "issueType": "installation-quality",
+        "allocations": {
+          "platform": 0,
+          "worker": 100,
+          "customer": 0,
+          "carrier": 0
+        },
+        "evidenceGuarded": true
+      },
+      "startedAt": "2026-08-02T08:12:29.095Z",
+      "finishedAt": "2026-08-02T08:12:29.843Z",
+      "validator": "Playwright Stage 4D high-risk semantic sequence"
+    },
+    {
+      "id": "S4D-HR-05-RESPONSIBILITY-SOURCE-MATRIX",
+      "status": "pass",
+      "expected": "客服/售后耐久对象、守卫、通知与审计均可由浏览器动作观察。",
+      "actual": {
+        "product-quality": "platform",
+        "platform-measurement": "platform",
+        "user-self-measurement": "customer",
+        "installation-quality": "worker"
+      },
+      "startedAt": "2026-08-02T08:12:29.843Z",
+      "finishedAt": "2026-08-02T08:12:31.063Z",
+      "validator": "Playwright Stage 4D high-risk semantic sequence"
+    },
+    {
+      "id": "S4D-HR-06-REMEDY-AMOUNT-CONSERVATION",
+      "status": "pass",
+      "expected": "客服/售后耐久对象、守卫、通知与审计均可由浏览器动作观察。",
+      "actual": {
+        "remedyId": "REMEDY-CD-001",
+        "sourceCents": 68000,
+        "impactCents": 68000,
+        "conserved": true,
+        "refundSourcePageId": "A-08-05"
+      },
+      "startedAt": "2026-08-02T08:12:31.063Z",
+      "finishedAt": "2026-08-02T08:12:31.718Z",
+      "validator": "Playwright Stage 4D high-risk semantic sequence"
+    },
+    {
+      "id": "S4D-HR-07-REMEDIATION-ROUND-LIMIT-TIMEOUT",
+      "status": "pass",
+      "expected": "客服/售后耐久对象、守卫、通知与审计均可由浏览器动作观察。",
+      "actual": {
+        "remediationId": "RR-CD-260802-02",
+        "roundNo": 2,
+        "maxRounds": 2,
+        "timeoutEscalated": true
+      },
+      "startedAt": "2026-08-02T08:12:31.718Z",
+      "finishedAt": "2026-08-02T08:12:32.577Z",
+      "validator": "Playwright Stage 4D high-risk semantic sequence"
+    },
+    {
+      "id": "S4D-HR-08-REACCEPTANCE-FAIL-REFLOW",
+      "status": "pass",
+      "expected": "客服/售后耐久对象、守卫、通知与审计均可由浏览器动作观察。",
+      "actual": {
+        "acceptanceId": "ACCEPT-REM-0001",
+        "status": "escalated-dispute",
+        "remediationRound": 2,
+        "disputeId": "DSP-CD-001"
+      },
+      "startedAt": "2026-08-02T08:12:32.577Z",
+      "finishedAt": "2026-08-02T08:12:33.485Z",
+      "validator": "Playwright Stage 4D high-risk semantic sequence"
+    },
+    {
+      "id": "S4D-HR-09-DISPUTE-EVIDENCE-FREEZE-NO-SELF-APPROVAL",
+      "status": "pass",
+      "expected": "客服/售后耐久对象、守卫、通知与审计均可由浏览器动作观察。",
+      "actual": {
+        "disputeId": "DSP-CD-001",
+        "frozenEvidenceIds": [
+          "EVD-PROD-001",
+          "EVD-MEAS-001",
+          "EVD-INST-001",
+          "EVD-CHAT-001"
+        ],
+        "status": "pending-dual-approval",
+        "selfApprovalPrevented": true
+      },
+      "startedAt": "2026-08-02T08:12:33.485Z",
+      "finishedAt": "2026-08-02T08:12:34.613Z",
+      "validator": "Playwright Stage 4D high-risk semantic sequence"
+    },
+    {
+      "id": "S4D-HR-10-COMPENSATION-RECOVERY-SHORTAGE",
+      "status": "pass",
+      "expected": "客服/售后耐久对象、守卫、通知与审计均可由浏览器动作观察。",
+      "actual": {
+        "compensationId": "COMPEN-CD-001",
+        "recoveryId": "RECOVERY-CD-001",
+        "receivableCents": 30000,
+        "conserved": true,
+        "duplicatePrevented": true
+      },
+      "startedAt": "2026-08-02T08:12:34.613Z",
+      "finishedAt": "2026-08-02T08:12:35.594Z",
+      "validator": "Playwright Stage 4D high-risk semantic sequence"
+    },
+    {
+      "id": "S4D-HR-11-WARRANTY-VERSION-EFFECTIVE",
+      "status": "pass",
+      "expected": "客服/售后耐久对象、守卫、通知与审计均可由浏览器动作观察。",
+      "actual": {
+        "warrantyPolicyId": "WARRANTY-V4",
+        "version": 4,
+        "effectiveAt": "2026-09-01T00:00:00+08:00",
+        "historicalSnapshotPreserved": true
+      },
+      "startedAt": "2026-08-02T08:12:35.594Z",
+      "finishedAt": "2026-08-02T08:12:36.235Z",
+      "validator": "Playwright Stage 4D high-risk semantic sequence"
+    },
+    {
+      "id": "S4D-HR-12-PERMISSION-GUARD",
+      "status": "pass",
+      "expected": "客服/售后耐久对象、守卫、通知与审计均可由浏览器动作观察。",
+      "actual": {
+        "compensationId": "COMPEN-CD-001",
+        "status": "draft",
+        "recoveryStatus": "draft",
+        "permissionBlocked": true
+      },
+      "startedAt": "2026-08-02T08:12:36.235Z",
+      "finishedAt": "2026-08-02T08:12:36.550Z",
+      "validator": "Playwright Stage 4D high-risk semantic sequence"
+    },
+    {
+      "id": "S4D-HR-13-BULK-PARTIAL-FAILURE",
+      "status": "pass",
+      "expected": "客服/售后耐久对象、守卫、通知与审计均可由浏览器动作观察。",
+      "actual": {
+        "id": "BULK-S4D-0001",
+        "selected": 4,
+        "eligible": 2,
+        "succeeded": 2,
+        "failed": 2,
+        "failures": [
+          {
+            "objectId": "CONV-CD-LOCKED",
+            "reason": "已被其他客服认领"
+          },
+          {
+            "objectId": "AF-CD-NO-EVIDENCE",
+            "reason": "证据不足"
+          }
+        ]
+      },
+      "startedAt": "2026-08-02T08:12:36.550Z",
+      "finishedAt": "2026-08-02T08:12:36.832Z",
+      "validator": "Playwright Stage 4D high-risk semantic sequence"
+    },
+    {
+      "id": "S4D-HR-14-REFUND-WINDOW-AND-NECESSARY-VARIATION",
+      "status": "pass",
+      "expected": "客服/售后耐久对象、守卫、通知与审计均可由浏览器动作观察。",
+      "actual": {
+        "remedyId": "REMEDY-CD-001",
+        "refundSourcePageId": "A-08-05",
+        "necessaryVariationDecision": "paused-platform-review",
+        "userRefundBoundary": "pre-shipment-request / post-shipment-authorized-admin"
+      },
+      "startedAt": "2026-08-02T08:12:36.832Z",
+      "finishedAt": "2026-08-02T08:12:37.147Z",
+      "validator": "Playwright Stage 4D high-risk semantic sequence"
+    }
+  ]
+}

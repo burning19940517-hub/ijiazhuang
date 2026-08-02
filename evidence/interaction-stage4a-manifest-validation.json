@@ -1,0 +1,19 @@
+{
+  "schemaVersion": "1.0",
+  "stage": "interaction-stage-4a-admin-manifest-gate",
+  "candidateVersion": "2.2.0-interaction-stage4a-admin-candidate",
+  "nonStrict": {
+    "status": "pass",
+    "productPages": 203,
+    "implementedPages": 100,
+    "incompletePages": 103,
+    "scenarios": 1370,
+    "runtimePass": 1478,
+    "runtimeNotRun": 2767
+  },
+  "strict": {
+    "status": "expected-rejection",
+    "reason": "A-05～A-12 共 103 页尚未进入交互阶段，2767 项正式运行测试保持 not-run；本阶段不得把它们伪装为完成。",
+    "firstRejectedPage": "A-05-01"
+  }
+}

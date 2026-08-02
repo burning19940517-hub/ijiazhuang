@@ -1,0 +1,4880 @@
+{
+  "schemaVersion": "1.0",
+  "stage": "interaction-stage-3-worker-all-pages",
+  "baseUrl": "http://127.0.0.1:4173",
+  "resetPath": "/#/page/T-02?seed=stage3&reset=1",
+  "classification": {
+    "workerPages": 20,
+    "workerScenarios": 119,
+    "registeredControls": 293,
+    "materialControls": 293,
+    "stage1EvidenceDerivedMaterialControls": 8,
+    "stage3CandidateControls": 285,
+    "displayRecordsReclassified": 0,
+    "rule": "保留 manifest 中全部师傅端 material-control；未删除、合并或降级任何控件以提高通过率。纯标题、金额、说明和状态标签仍是展示材料，没有额外伪造成控件。"
+  },
+  "tests": [
+    {
+      "id": "S3-T-01-01-CTL-01",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-01-01",
+      "scenario": "first-login",
+      "startPath": "/#/page/T-01-01?scenario=first-login&seed=stage3",
+      "controlId": "T-01-01-CTL-01",
+      "action": "click",
+      "expectedContract": "后续发起按需授权并创建 AuthSession。",
+      "expect": {
+        "pageId": "T-01-01",
+        "dialogText": "操作：微信登录"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-01-01-CTL-02",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-01-01",
+      "scenario": "first-login",
+      "startPath": "/#/page/T-01-01?scenario=first-login&seed=stage3",
+      "controlId": "T-01-01-CTL-02",
+      "action": "click",
+      "expectedContract": "在 T-01-01 同页打开“control-t-01-01-ctl-02”工作面，不新增页面树节点。",
+      "expect": {
+        "pageId": "T-01-01",
+        "dialogText": "操作：手机号登录"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-01-01-CTL-03",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-01-01",
+      "scenario": "first-login",
+      "startPath": "/#/page/T-01-01?scenario=first-login&seed=stage3",
+      "controlId": "T-01-01-CTL-03",
+      "action": "click",
+      "expectedContract": "后续展开服务者身份和隐私边界。",
+      "expect": {
+        "pageId": "T-01-01",
+        "dialogText": "操作：服务者身份说明"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-01-01-CTL-04",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-01-01",
+      "scenario": "first-login",
+      "startPath": "/#/page/T-01-01?scenario=first-login&seed=stage3",
+      "controlId": "T-01-01-CTL-04",
+      "action": "click",
+      "expectedContract": "后续形成 ConsentRecord。",
+      "expect": {
+        "pageId": "T-01-01",
+        "dialogText": "操作：协议同意"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-01-01-CTL-05",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-01-01",
+      "scenario": "first-login",
+      "startPath": "/#/page/T-01-01?scenario=first-login&seed=stage3",
+      "controlId": "T-01-01-CTL-05",
+      "action": "click",
+      "expectedContract": "在 T-01-01 同页打开“control-t-01-01-ctl-05”工作面，不新增页面树节点。",
+      "expect": {
+        "pageId": "T-01-01",
+        "dialogText": "操作：师傅协议"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-01-01-CTL-06",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-01-01",
+      "scenario": "first-login",
+      "startPath": "/#/page/T-01-01?scenario=first-login&seed=stage3",
+      "controlId": "T-01-01-CTL-06",
+      "action": "click",
+      "expectedContract": "后续展示最小收集范围。",
+      "expect": {
+        "pageId": "T-01-01",
+        "dialogText": "操作：隐私政策"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-01-01-CTL-07",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-01-01",
+      "scenario": "first-login",
+      "startPath": "/#/page/T-01-01?scenario=first-login&seed=stage3",
+      "controlId": "T-01-01-CTL-07",
+      "action": "click",
+      "expectedContract": "进入 C-01（/#/page/C-01），并保持当前业务对象 ID 与来源上下文。",
+      "expect": {
+        "urlContains": "/page/C-01",
+        "pageId": "C-01"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-01-01-CTL-08",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-01-01",
+      "scenario": "certified-return",
+      "startPath": "/#/page/T-01-01?scenario=certified-return&seed=stage3",
+      "controlId": "T-01-01-CTL-08",
+      "action": "click",
+      "expectedContract": "后续恢复授权范围并进入 T-02。",
+      "expect": {
+        "urlContains": "/page/T-02",
+        "pageId": "T-02"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-01-01-CTL-09",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-01-01",
+      "scenario": "login-failed",
+      "startPath": "/#/page/T-01-01?scenario=login-failed&seed=stage3",
+      "controlId": "T-01-01-CTL-09",
+      "action": "click",
+      "expectedContract": "后续使用原幂等键再次登录。",
+      "expect": {
+        "pageId": "T-01-01",
+        "dialogText": "操作：登录重试"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-01-01-CTL-10",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-01-01",
+      "scenario": "account-limited",
+      "startPath": "/#/page/T-01-01?scenario=account-limited&seed=stage3",
+      "controlId": "T-01-01-CTL-10",
+      "action": "click",
+      "expectedContract": "后续创建携带限制编号的客服请求。",
+      "expect": {
+        "pageId": "T-01-01",
+        "dialogText": "操作：账号申诉"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-01-02-CTL-01",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-01-02",
+      "scenario": "new-application",
+      "startPath": "/#/page/T-01-02?scenario=new-application&seed=stage3",
+      "controlId": "T-01-02-CTL-01",
+      "action": "click",
+      "expectedContract": "后续载入对应草稿区。",
+      "expect": {
+        "pageId": "T-01-02",
+        "dialogText": "操作：步骤导航"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-01-02-CTL-02",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-01-02",
+      "scenario": "new-application",
+      "startPath": "/#/page/T-01-02?scenario=new-application&seed=stage3",
+      "controlId": "T-01-02-CTL-02",
+      "action": "click",
+      "expectedContract": "后续写入脱敏 WorkerIdentity。",
+      "expect": {
+        "pageId": "T-01-02",
+        "dialogText": "操作：真实姓名与人脸核验"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-01-02-CTL-03",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-01-02",
+      "scenario": "new-application",
+      "startPath": "/#/page/T-01-02?scenario=new-application&seed=stage3",
+      "controlId": "T-01-02-CTL-03",
+      "action": "click",
+      "expectedContract": "后续生成加密 IdentityDocument。",
+      "expect": {
+        "pageId": "T-01-02",
+        "dialogText": "操作：身份证正反面"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-01-02-CTL-04",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-01-02",
+      "scenario": "ocr-failed",
+      "startPath": "/#/page/T-01-02?scenario=ocr-failed&seed=stage3",
+      "controlId": "T-01-02-CTL-04",
+      "action": "click",
+      "expectedContract": "后续复用原上传件或重新拍摄。",
+      "expect": {
+        "pageId": "T-01-02",
+        "dialogText": "操作：证件识别重试"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-01-02-CTL-05",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-01-02",
+      "scenario": "new-application",
+      "startPath": "/#/page/T-01-02?scenario=new-application&seed=stage3",
+      "controlId": "T-01-02-CTL-05",
+      "action": "click",
+      "expectedContract": "后续创建 WorkerSkill 草稿。",
+      "expect": {
+        "pageId": "T-01-02",
+        "dialogText": "操作：工种选择"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-01-02-CTL-06",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-01-02",
+      "scenario": "new-application",
+      "startPath": "/#/page/T-01-02?scenario=new-application&seed=stage3",
+      "controlId": "T-01-02-CTL-06",
+      "action": "click",
+      "expectedContract": "后续形成 Qualification 版本。",
+      "expect": {
+        "pageId": "T-01-02",
+        "dialogText": "操作：技能证书"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-01-02-CTL-07",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-01-02",
+      "scenario": "new-application",
+      "startPath": "/#/page/T-01-02?scenario=new-application&seed=stage3",
+      "controlId": "T-01-02-CTL-07",
+      "action": "click",
+      "expectedContract": "后续更新技能档案草稿。",
+      "expect": {
+        "pageId": "T-01-02",
+        "dialogText": "操作：从业年限"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-01-02-CTL-08",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-01-02",
+      "scenario": "new-application",
+      "startPath": "/#/page/T-01-02?scenario=new-application&seed=stage3",
+      "controlId": "T-01-02-CTL-08",
+      "action": "click",
+      "expectedContract": "后续创建待审核 PortfolioItem。",
+      "expect": {
+        "pageId": "T-01-02",
+        "dialogText": "操作：作品案例"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-01-02-CTL-09",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-01-02",
+      "scenario": "new-application",
+      "startPath": "/#/page/T-01-02?scenario=new-application&seed=stage3",
+      "controlId": "T-01-02-CTL-09",
+      "action": "click",
+      "expectedContract": "后续保存 ServiceArea。",
+      "expect": {
+        "pageId": "T-01-02",
+        "dialogText": "操作：服务城市与区域"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-01-02-CTL-10",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-01-02",
+      "scenario": "new-application",
+      "startPath": "/#/page/T-01-02?scenario=new-application&seed=stage3",
+      "controlId": "T-01-02-CTL-10",
+      "action": "click",
+      "expectedContract": "后续更新服务能力范围。",
+      "expect": {
+        "pageId": "T-01-02",
+        "dialogText": "操作：服务半径"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-01-02-CTL-11",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-01-02",
+      "scenario": "new-application",
+      "startPath": "/#/page/T-01-02?scenario=new-application&seed=stage3",
+      "controlId": "T-01-02-CTL-11",
+      "action": "click",
+      "expectedContract": "后续写入 AvailabilitySchedule。",
+      "expect": {
+        "pageId": "T-01-02",
+        "dialogText": "操作：可服务时间"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-01-02-CTL-12",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-01-02",
+      "scenario": "new-application",
+      "startPath": "/#/page/T-01-02?scenario=new-application&seed=stage3",
+      "controlId": "T-01-02-CTL-12",
+      "action": "click",
+      "expectedContract": "后续形成待审核 WithdrawalAccount。",
+      "expect": {
+        "pageId": "T-01-02",
+        "dialogText": "操作：收款账户"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-01-02-CTL-13",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-01-02",
+      "scenario": "new-application",
+      "startPath": "/#/page/T-01-02?scenario=new-application&seed=stage3",
+      "controlId": "T-01-02-CTL-13",
+      "action": "click",
+      "expectedContract": "后续写入版本化 Draft。",
+      "expect": {
+        "pageId": "T-01-02",
+        "dialogText": "操作：保存草稿"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-01-02-CTL-14",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-01-02",
+      "scenario": "new-application",
+      "startPath": "/#/page/T-01-02?scenario=new-application&seed=stage3",
+      "controlId": "T-01-02-CTL-14",
+      "action": "click",
+      "expectedContract": "后续冻结本版本并进入 T-01-03。",
+      "expect": {
+        "pageId": "T-01-02",
+        "dialogText": "操作：提交入驻申请"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-01-02-CTL-15",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-01-02",
+      "scenario": "qualification-missing",
+      "startPath": "/#/page/T-01-02?scenario=qualification-missing&seed=stage3",
+      "controlId": "T-01-02-CTL-15",
+      "action": "click",
+      "expectedContract": "后续滚动并聚焦对应表单区。",
+      "expect": {
+        "pageId": "T-01-02",
+        "dialogText": "操作：校验问题定位"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-01-03-CTL-01",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-01-03",
+      "scenario": "reviewing",
+      "startPath": "/#/page/T-01-03?scenario=reviewing&seed=stage3",
+      "controlId": "T-01-03-CTL-01",
+      "action": "click",
+      "expectedContract": "后续展开审核决定摘要。",
+      "expect": {
+        "pageId": "T-01-03",
+        "dialogText": "操作：审核状态总览"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-01-03-CTL-02",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-01-03",
+      "scenario": "reviewing",
+      "startPath": "/#/page/T-01-03?scenario=reviewing&seed=stage3",
+      "controlId": "T-01-03-CTL-02",
+      "action": "click",
+      "expectedContract": "后续加载不可篡改审核事件。",
+      "expect": {
+        "pageId": "T-01-03",
+        "dialogText": "操作：审核时间线"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-01-03-CTL-03",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-01-03",
+      "scenario": "reviewing",
+      "startPath": "/#/page/T-01-03?scenario=reviewing&seed=stage3",
+      "controlId": "T-01-03-CTL-03",
+      "action": "click",
+      "expectedContract": "后续展示版本、结论和公开原因。",
+      "expect": {
+        "pageId": "T-01-03",
+        "dialogText": "操作：材料清单"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-01-03-CTL-04",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-01-03",
+      "scenario": "supplement-needed",
+      "startPath": "/#/page/T-01-03?scenario=supplement-needed&seed=stage3",
+      "controlId": "T-01-03-CTL-04",
+      "action": "click",
+      "expectedContract": "进入 T-01-02（/#/page/T-01-02），并保持当前业务对象 ID 与来源上下文。",
+      "expect": {
+        "urlContains": "/page/T-01-02",
+        "pageId": "T-01-02"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-01-03-CTL-05",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-01-03",
+      "scenario": "approved",
+      "startPath": "/#/page/T-01-03?scenario=approved&seed=stage3",
+      "controlId": "T-01-03-CTL-05",
+      "action": "click",
+      "expectedContract": "进入 T-02（/#/page/T-02），并保持当前业务对象 ID 与来源上下文。",
+      "expect": {
+        "urlContains": "/page/T-02",
+        "pageId": "T-02"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-01-03-CTL-06",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-01-03",
+      "scenario": "rejected",
+      "startPath": "/#/page/T-01-03?scenario=rejected&seed=stage3",
+      "controlId": "T-01-03-CTL-06",
+      "action": "click",
+      "expectedContract": "后续创建引用原申请的新草稿。",
+      "expect": {
+        "pageId": "T-01-03",
+        "dialogText": "操作：重新申请"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-01-03-CTL-07",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-01-03",
+      "scenario": "frozen",
+      "startPath": "/#/page/T-01-03?scenario=frozen&seed=stage3",
+      "controlId": "T-01-03-CTL-07",
+      "action": "click",
+      "expectedContract": "后续创建 AppealRequest。",
+      "expect": {
+        "pageId": "T-01-03",
+        "dialogText": "操作：发起申诉"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-01-03-CTL-08",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-01-03",
+      "scenario": "reviewing",
+      "startPath": "/#/page/T-01-03?scenario=reviewing&seed=stage3",
+      "controlId": "T-01-03-CTL-08",
+      "action": "click",
+      "expectedContract": "后续创建带申请编号的会话。",
+      "expect": {
+        "pageId": "T-01-03",
+        "dialogText": "操作：联系平台客服"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-01-03-CTL-09",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-01-03",
+      "scenario": "reviewing",
+      "startPath": "/#/page/T-01-03?scenario=reviewing&seed=stage3",
+      "controlId": "T-01-03-CTL-09",
+      "action": "click",
+      "expectedContract": "后续拉取最新版本。",
+      "expect": {
+        "pageId": "T-01-03",
+        "dialogText": "操作：刷新审核结果"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-02-CTL-01",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-02",
+      "scenario": "busy-normal",
+      "startPath": "/#/page/T-02?scenario=busy-normal&seed=stage3",
+      "controlId": "T-02-CTL-01",
+      "action": "click",
+      "expectedContract": "后续更新 WorkerOnlineStatus。",
+      "expect": {
+        "pageId": "T-02",
+        "dialogText": "操作：在线状态"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-02-CTL-02",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-02",
+      "scenario": "location-off",
+      "startPath": "/#/page/T-02?scenario=location-off&seed=stage3",
+      "controlId": "T-02-CTL-02",
+      "action": "click",
+      "expectedContract": "后续按需请求或打开系统权限。",
+      "expect": {
+        "pageId": "T-02",
+        "dialogText": "操作：定位授权"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-02-CTL-03",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-02",
+      "scenario": "busy-normal",
+      "startPath": "/#/page/T-02?scenario=busy-normal&seed=stage3",
+      "controlId": "T-02-CTL-03",
+      "action": "click",
+      "expectedContract": "后续筛选对应任务。",
+      "expect": {
+        "pageId": "T-02",
+        "dialogText": "操作：今日概览"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-02-CTL-04",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-02",
+      "scenario": "busy-normal",
+      "startPath": "/#/page/T-02?scenario=busy-normal&seed=stage3",
+      "controlId": "T-02-CTL-04",
+      "action": "click",
+      "expectedContract": "进入 T-03（/#/page/T-03），并保持当前业务对象 ID 与来源上下文。",
+      "expect": {
+        "urlContains": "/page/T-03",
+        "pageId": "T-03"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-02-CTL-05",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-02",
+      "scenario": "busy-normal",
+      "startPath": "/#/page/T-02?scenario=busy-normal&seed=stage3",
+      "controlId": "T-02-CTL-05",
+      "action": "click",
+      "expectedContract": "进入 T-15-01（/#/page/T-15-01），并保持当前业务对象 ID 与来源上下文。",
+      "expect": {
+        "urlContains": "/page/T-15-01",
+        "pageId": "T-15-01"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-02-CTL-06",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-02",
+      "scenario": "busy-normal",
+      "startPath": "/#/page/T-02?scenario=busy-normal&seed=stage3",
+      "controlId": "T-02-CTL-06",
+      "action": "click",
+      "expectedContract": "进入 T-06（/#/page/T-06），并保持当前业务对象 ID 与来源上下文。",
+      "expect": {
+        "urlContains": "/page/T-06",
+        "pageId": "T-06"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-02-CTL-07",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-02",
+      "scenario": "busy-normal",
+      "startPath": "/#/page/T-02?scenario=busy-normal&seed=stage3",
+      "controlId": "T-02-CTL-07",
+      "action": "click",
+      "expectedContract": "进入 T-05（/#/page/T-05），并保持当前业务对象 ID 与来源上下文。",
+      "expect": {
+        "urlContains": "/page/T-05",
+        "pageId": "T-05",
+        "stateId": "remediation"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-02-CTL-08",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-02",
+      "scenario": "busy-normal",
+      "startPath": "/#/page/T-02?scenario=busy-normal&seed=stage3",
+      "controlId": "T-02-CTL-08",
+      "action": "click",
+      "expectedContract": "进入 T-09-01（/#/page/T-09-01），并保持当前业务对象 ID 与来源上下文。",
+      "expect": {
+        "urlContains": "/page/T-09-01",
+        "pageId": "T-09-01"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-02-CTL-09",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-02",
+      "scenario": "busy-normal",
+      "startPath": "/#/page/T-02?scenario=busy-normal&seed=stage3",
+      "controlId": "T-02-CTL-09",
+      "action": "click",
+      "expectedContract": "进入 T-11（/#/page/T-11），并保持当前业务对象 ID 与来源上下文。",
+      "expect": {
+        "urlContains": "/page/T-11",
+        "pageId": "T-11"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-02-CTL-10",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-02",
+      "scenario": "busy-normal",
+      "startPath": "/#/page/T-02?scenario=busy-normal&seed=stage3",
+      "controlId": "T-02-CTL-10",
+      "action": "click",
+      "expectedContract": "进入 T-10（/#/page/T-10），并保持当前业务对象 ID 与来源上下文。",
+      "expect": {
+        "urlContains": "/page/T-10",
+        "pageId": "T-10"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-02-CTL-11",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-02",
+      "scenario": "busy-normal",
+      "startPath": "/#/page/T-02?scenario=busy-normal&seed=stage3",
+      "controlId": "T-02-CTL-11",
+      "action": "click",
+      "expectedContract": "后续回到 T-02 默认视图。",
+      "expect": {
+        "urlContains": "/page/T-02",
+        "pageId": "T-02"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-02-CTL-12",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-02",
+      "scenario": "busy-normal",
+      "startPath": "/#/page/T-02?scenario=busy-normal&seed=stage3",
+      "controlId": "T-02-CTL-12",
+      "action": "click",
+      "expectedContract": "进入 T-04（/#/page/T-04），并保持当前业务对象 ID 与来源上下文。",
+      "expect": {
+        "urlContains": "/page/T-04",
+        "pageId": "T-04"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-02-CTL-13",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-02",
+      "scenario": "no-tasks",
+      "startPath": "/#/page/T-02?scenario=no-tasks&seed=stage3",
+      "controlId": "T-02-CTL-13",
+      "action": "click",
+      "expectedContract": "在 T-02 同页打开“control-t-02-ctl-13”工作面，不新增页面树节点。",
+      "expect": {
+        "pageId": "T-02",
+        "dialogText": "操作：异常处理入口"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-02-CTL-14",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-02",
+      "scenario": "busy-normal",
+      "startPath": "/#/page/T-02?scenario=busy-normal&seed=stage3",
+      "controlId": "T-02-CTL-14",
+      "action": "click",
+      "expectedContract": "进入 T-09-01（/#/page/T-09-01），并保持当前业务对象 ID 与来源上下文。",
+      "expect": {
+        "urlContains": "/page/T-09-01",
+        "pageId": "T-09-01"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-02-CTL-15",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-02",
+      "scenario": "busy-normal",
+      "startPath": "/#/page/T-02?scenario=busy-normal&seed=stage3",
+      "controlId": "T-02-CTL-15",
+      "action": "click",
+      "expectedContract": "进入 T-10（/#/page/T-10），并保持当前业务对象 ID 与来源上下文。",
+      "expect": {
+        "urlContains": "/page/T-10",
+        "pageId": "T-10"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-03-CTL-01",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-03",
+      "scenario": "pending",
+      "startPath": "/#/page/T-03?scenario=pending&seed=stage3",
+      "controlId": "T-03-CTL-01",
+      "action": "click",
+      "expectedContract": "后续返回 T-02。",
+      "expect": {
+        "urlContains": "/page/T-02",
+        "pageId": "T-02"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-03-CTL-02",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-03",
+      "scenario": "pending",
+      "startPath": "/#/page/T-03?scenario=pending&seed=stage3",
+      "controlId": "T-03-CTL-02",
+      "action": "click",
+      "expectedContract": "后续展示超时自动改派规则。",
+      "expect": {
+        "pageId": "T-03",
+        "dialogText": "操作：派单倒计时"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-03-CTL-03",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-03",
+      "scenario": "pending",
+      "startPath": "/#/page/T-03?scenario=pending&seed=stage3",
+      "controlId": "T-03-CTL-03",
+      "action": "click",
+      "expectedContract": "后续展开商品、空间和服务要求。",
+      "expect": {
+        "pageId": "T-03",
+        "dialogText": "操作：用户与订单摘要"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-03-CTL-04",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-03",
+      "scenario": "pending",
+      "startPath": "/#/page/T-03?scenario=pending&seed=stage3",
+      "controlId": "T-03-CTL-04",
+      "action": "click",
+      "expectedContract": "后续展示路线估算。",
+      "expect": {
+        "pageId": "T-03",
+        "dialogText": "操作：地址距离区间"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-03-CTL-05",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-03",
+      "scenario": "pending",
+      "startPath": "/#/page/T-03?scenario=pending&seed=stage3",
+      "controlId": "T-03-CTL-05",
+      "action": "click",
+      "expectedContract": "后续与排班冲突校验。",
+      "expect": {
+        "pageId": "T-03",
+        "dialogText": "操作：预约时间"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-03-CTL-06",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-03",
+      "scenario": "pending",
+      "startPath": "/#/page/T-03?scenario=pending&seed=stage3",
+      "controlId": "T-03-CTL-06",
+      "action": "click",
+      "expectedContract": "后续展示匹配证据。",
+      "expect": {
+        "pageId": "T-03",
+        "dialogText": "操作：技能要求"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-03-CTL-07",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-03",
+      "scenario": "pending",
+      "startPath": "/#/page/T-03?scenario=pending&seed=stage3",
+      "controlId": "T-03-CTL-07",
+      "action": "click",
+      "expectedContract": "后续展开用户已提交证据。",
+      "expect": {
+        "pageId": "T-03",
+        "dialogText": "操作：现场信息"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-03-CTL-08",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-03",
+      "scenario": "pending",
+      "startPath": "/#/page/T-03?scenario=pending&seed=stage3",
+      "controlId": "T-03-CTL-08",
+      "action": "click",
+      "expectedContract": "后续展示价目规则快照。",
+      "expect": {
+        "pageId": "T-03",
+        "dialogText": "操作：平台统一价格"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-03-CTL-09",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-03",
+      "scenario": "pending",
+      "startPath": "/#/page/T-03?scenario=pending&seed=stage3",
+      "controlId": "T-03-CTL-09",
+      "action": "click",
+      "expectedContract": "后续展示 IncomeEstimate 计算。",
+      "expect": {
+        "pageId": "T-03",
+        "dialogText": "操作：预计收入"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-03-CTL-11",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-03",
+      "scenario": "pending",
+      "startPath": "/#/page/T-03?scenario=pending&seed=stage3",
+      "controlId": "T-03-CTL-11",
+      "action": "click",
+      "expectedContract": "在 T-03 同页打开“control-t-03-ctl-11”工作面，不新增页面树节点。",
+      "expect": {
+        "pageId": "T-03",
+        "dialogText": "操作：拒绝派单"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-03-CTL-12",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-03",
+      "scenario": "schedule-conflict",
+      "startPath": "/#/page/T-03?scenario=schedule-conflict&seed=stage3",
+      "controlId": "T-03-CTL-12",
+      "action": "click",
+      "expectedContract": "后续写入 DispatchDecision。",
+      "expect": {
+        "pageId": "T-03",
+        "dialogText": "操作：拒绝原因"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-03-CTL-13",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-03",
+      "scenario": "pending",
+      "startPath": "/#/page/T-03?scenario=pending&seed=stage3",
+      "controlId": "T-03-CTL-13",
+      "action": "click",
+      "expectedContract": "后续创建携带派单号的客服入口。",
+      "expect": {
+        "pageId": "T-03",
+        "dialogText": "操作：联系平台"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-03-CTL-14",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-03",
+      "scenario": "accepted",
+      "startPath": "/#/page/T-03?scenario=accepted&seed=stage3",
+      "controlId": "T-03-CTL-14",
+      "action": "click",
+      "expectedContract": "进入 T-02（/#/page/T-02），并保持当前业务对象 ID 与来源上下文。",
+      "expect": {
+        "urlContains": "/page/T-02",
+        "pageId": "T-02"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-03-CTL-15",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-03",
+      "scenario": "rejected",
+      "startPath": "/#/page/T-03?scenario=rejected&seed=stage3",
+      "controlId": "T-03-CTL-15",
+      "action": "click",
+      "expectedContract": "后续展示决定时间、原因和平台事件。",
+      "expect": {
+        "pageId": "T-03",
+        "dialogText": "操作：查看决定记录"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-03-CTL-16",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-03",
+      "scenario": "accepted",
+      "startPath": "/#/page/T-03?scenario=accepted&seed=stage3",
+      "controlId": "T-03-CTL-16",
+      "action": "click",
+      "expectedContract": "按 DispatchOffer.type 唯一映射：installation→T-05；measurement→T-15-01。",
+      "expect": {
+        "urlContains": "/page/T-05",
+        "pageId": "T-05"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-04-CTL-01",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-04",
+      "scenario": "multi-status",
+      "startPath": "/#/page/T-04?scenario=multi-status&seed=stage3",
+      "controlId": "T-04-CTL-01",
+      "action": "click",
+      "expectedContract": "后续筛选本人有权限的服务单。",
+      "expect": {
+        "pageId": "T-04",
+        "dialogText": "操作：搜索工单"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-04-CTL-02",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-04",
+      "scenario": "multi-status",
+      "startPath": "/#/page/T-04?scenario=multi-status&seed=stage3",
+      "controlId": "T-04-CTL-02",
+      "action": "click",
+      "expectedContract": "后续更新列表和数量。",
+      "expect": {
+        "pageId": "T-04",
+        "dialogText": "操作：状态筛选"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-04-CTL-03",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-04",
+      "scenario": "multi-status",
+      "startPath": "/#/page/T-04?scenario=multi-status&seed=stage3",
+      "controlId": "T-04-CTL-03",
+      "action": "click",
+      "expectedContract": "后续应用日期、工种和异常标签。",
+      "expect": {
+        "pageId": "T-04",
+        "dialogText": "操作：日期与异常筛选"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-04-CTL-04",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-04",
+      "scenario": "multi-status",
+      "startPath": "/#/page/T-04?scenario=multi-status&seed=stage3",
+      "controlId": "T-04-CTL-04",
+      "action": "click",
+      "expectedContract": "进入 T-05（/#/page/T-05），并保持当前业务对象 ID 与来源上下文。",
+      "expect": {
+        "urlContains": "/page/T-05",
+        "pageId": "T-05"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-04-CTL-05",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-04",
+      "scenario": "multi-status",
+      "startPath": "/#/page/T-04?scenario=multi-status&seed=stage3",
+      "controlId": "T-04-CTL-05",
+      "action": "click",
+      "expectedContract": "进入 T-05（/#/page/T-05），并保持当前业务对象 ID 与来源上下文。",
+      "expect": {
+        "urlContains": "/page/T-05",
+        "pageId": "T-05"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-04-CTL-06",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-04",
+      "scenario": "permission-limited",
+      "startPath": "/#/page/T-04?scenario=permission-limited&seed=stage3",
+      "controlId": "T-04-CTL-06",
+      "action": "click",
+      "expectedContract": "后续显示资质/账号限制明细。",
+      "expect": {
+        "pageId": "T-04",
+        "dialogText": "操作：权限限制说明"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-04-CTL-07",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-04",
+      "scenario": "load-failed",
+      "startPath": "/#/page/T-04?scenario=load-failed&seed=stage3",
+      "controlId": "T-04-CTL-07",
+      "action": "click",
+      "expectedContract": "后续复用筛选条件请求列表。",
+      "expect": {
+        "pageId": "T-04",
+        "dialogText": "操作：列表重试"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-04-CTL-08",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-04",
+      "scenario": "filter-empty",
+      "startPath": "/#/page/T-04?scenario=filter-empty&seed=stage3",
+      "controlId": "T-04-CTL-08",
+      "action": "click",
+      "expectedContract": "后续恢复默认状态范围。",
+      "expect": {
+        "pageId": "T-04",
+        "dialogText": "操作：清除筛选"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-04-CTL-09",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-04",
+      "scenario": "today-empty",
+      "startPath": "/#/page/T-04?scenario=today-empty&seed=stage3",
+      "controlId": "T-04-CTL-09",
+      "action": "click",
+      "expectedContract": "后续创建携带筛选和错误码的支持入口。",
+      "expect": {
+        "pageId": "T-04",
+        "dialogText": "操作：联系平台"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-04-CTL-10",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-04",
+      "scenario": "multi-status",
+      "startPath": "/#/page/T-04?scenario=multi-status&seed=stage3",
+      "controlId": "T-04-CTL-10",
+      "action": "click",
+      "expectedContract": "进入 T-02（/#/page/T-02），并保持当前业务对象 ID 与来源上下文。",
+      "expect": {
+        "urlContains": "/page/T-02",
+        "pageId": "T-02"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-04-CTL-11",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-04",
+      "scenario": "multi-status",
+      "startPath": "/#/page/T-04?scenario=multi-status&seed=stage3",
+      "controlId": "T-04-CTL-11",
+      "action": "click",
+      "expectedContract": "后续保持 T-04 并恢复列表。",
+      "expect": {
+        "urlContains": "/page/T-04",
+        "pageId": "T-04"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-04-CTL-12",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-04",
+      "scenario": "multi-status",
+      "startPath": "/#/page/T-04?scenario=multi-status&seed=stage3",
+      "controlId": "T-04-CTL-12",
+      "action": "click",
+      "expectedContract": "进入 T-09-01（/#/page/T-09-01），并保持当前业务对象 ID 与来源上下文。",
+      "expect": {
+        "urlContains": "/page/T-09-01",
+        "pageId": "T-09-01"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-04-CTL-13",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-04",
+      "scenario": "multi-status",
+      "startPath": "/#/page/T-04?scenario=multi-status&seed=stage3",
+      "controlId": "T-04-CTL-13",
+      "action": "click",
+      "expectedContract": "进入 T-10（/#/page/T-10），并保持当前业务对象 ID 与来源上下文。",
+      "expect": {
+        "urlContains": "/page/T-10",
+        "pageId": "T-10"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-05-CTL-01",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-05",
+      "scenario": "appointment-pending",
+      "startPath": "/#/page/T-05?scenario=appointment-pending&seed=stage3",
+      "controlId": "T-05-CTL-01",
+      "action": "click",
+      "expectedContract": "进入 T-04（/#/page/T-04），并保持当前业务对象 ID 与来源上下文。",
+      "expect": {
+        "urlContains": "/page/T-04",
+        "pageId": "T-04"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-05-CTL-02",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-05",
+      "scenario": "appointment-pending",
+      "startPath": "/#/page/T-05?scenario=appointment-pending&seed=stage3",
+      "controlId": "T-05-CTL-02",
+      "action": "click",
+      "expectedContract": "后续展开状态机说明。",
+      "expect": {
+        "pageId": "T-05",
+        "dialogText": "操作：状态与下一步"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-05-CTL-03",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-05",
+      "scenario": "appointment-pending",
+      "startPath": "/#/page/T-05?scenario=appointment-pending&seed=stage3",
+      "controlId": "T-05-CTL-03",
+      "action": "click",
+      "expectedContract": "后续按需授权并打开导航。",
+      "expect": {
+        "pageId": "T-05",
+        "dialogText": "操作：地址与导航"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-05-CTL-04",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-05",
+      "scenario": "appointment-pending",
+      "startPath": "/#/page/T-05?scenario=appointment-pending&seed=stage3",
+      "controlId": "T-05-CTL-04",
+      "action": "click",
+      "expectedContract": "后续展示预约详情或改约入口。",
+      "expect": {
+        "pageId": "T-05",
+        "dialogText": "操作：预约信息"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-05-CTL-05",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-05",
+      "scenario": "appointment-pending",
+      "startPath": "/#/page/T-05?scenario=appointment-pending&seed=stage3",
+      "controlId": "T-05-CTL-05",
+      "action": "click",
+      "expectedContract": "在 T-05 同页打开“control-t-05-ctl-05”工作面，不新增页面树节点。",
+      "expect": {
+        "pageId": "T-05",
+        "dialogText": "操作：联系用户"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-05-CTL-06",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-05",
+      "scenario": "appointment-pending",
+      "startPath": "/#/page/T-05?scenario=appointment-pending&seed=stage3",
+      "controlId": "T-05-CTL-06",
+      "action": "click",
+      "expectedContract": "进入 T-09-02（/#/page/T-09-02），并保持当前业务对象 ID 与来源上下文。",
+      "expect": {
+        "urlContains": "/page/T-09-02",
+        "pageId": "T-09-02"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-05-CTL-07",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-05",
+      "scenario": "appointment-pending",
+      "startPath": "/#/page/T-05?scenario=appointment-pending&seed=stage3",
+      "controlId": "T-05-CTL-07",
+      "action": "click",
+      "expectedContract": "后续展示 WorkOrderItemScope。",
+      "expect": {
+        "pageId": "T-05",
+        "dialogText": "操作：订单项安装范围"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-05-CTL-08",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-05",
+      "scenario": "appointment-pending",
+      "startPath": "/#/page/T-05?scenario=appointment-pending&seed=stage3",
+      "controlId": "T-05-CTL-08",
+      "action": "click",
+      "expectedContract": "在 T-05 同页打开“control-t-05-ctl-08”工作面，不新增页面树节点。",
+      "expect": {
+        "pageId": "T-05",
+        "dialogText": "操作：测量快照"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-05-CTL-09",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-05",
+      "scenario": "appointment-pending",
+      "startPath": "/#/page/T-05?scenario=appointment-pending&seed=stage3",
+      "controlId": "T-05-CTL-09",
+      "action": "click",
+      "expectedContract": "后续标记核对结果草稿。",
+      "expect": {
+        "pageId": "T-05",
+        "dialogText": "操作：材料工具清单"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-05-CTL-10",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-05",
+      "scenario": "appointment-pending",
+      "startPath": "/#/page/T-05?scenario=appointment-pending&seed=stage3",
+      "controlId": "T-05-CTL-10",
+      "action": "click",
+      "expectedContract": "后续加载价格快照。",
+      "expect": {
+        "pageId": "T-05",
+        "dialogText": "操作：平台价格明细"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-05-CTL-11",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-05",
+      "scenario": "appointment-pending",
+      "startPath": "/#/page/T-05?scenario=appointment-pending&seed=stage3",
+      "controlId": "T-05-CTL-11",
+      "action": "click",
+      "expectedContract": "后续展示 IncomeEstimate 明细。",
+      "expect": {
+        "pageId": "T-05",
+        "dialogText": "操作：预计收入"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-05-CTL-12",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-05",
+      "scenario": "appointment-pending",
+      "startPath": "/#/page/T-05?scenario=appointment-pending&seed=stage3",
+      "controlId": "T-05-CTL-12",
+      "action": "click",
+      "expectedContract": "后续加载不可篡改事件。",
+      "expect": {
+        "pageId": "T-05",
+        "dialogText": "操作：履约时间线"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-05-CTL-13",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-05",
+      "scenario": "arrival-pending",
+      "startPath": "/#/page/T-05?scenario=arrival-pending&seed=stage3",
+      "controlId": "T-05-CTL-13",
+      "action": "click",
+      "expectedContract": "后续创建带工单上下文的异常草稿。",
+      "expect": {
+        "pageId": "T-05",
+        "dialogText": "操作：异常上报"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-05-CTL-14",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-05",
+      "scenario": "appointment-pending",
+      "startPath": "/#/page/T-05?scenario=appointment-pending&seed=stage3",
+      "controlId": "T-05-CTL-14",
+      "action": "click",
+      "expectedContract": "后续创建 AppointmentChangeRequest。",
+      "expect": {
+        "pageId": "T-05",
+        "dialogText": "操作：申请改约"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-05-CTL-15",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-05",
+      "scenario": "cancel-risk",
+      "startPath": "/#/page/T-05?scenario=cancel-risk&seed=stage3",
+      "controlId": "T-05-CTL-15",
+      "action": "click",
+      "expectedContract": "后续展示平台配置规则，不承诺补偿。",
+      "expect": {
+        "pageId": "T-05",
+        "dialogText": "操作：取消风险说明"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-05-CTL-16",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-05",
+      "scenario": "remediation",
+      "startPath": "/#/page/T-05?scenario=remediation&seed=stage3",
+      "controlId": "T-05-CTL-16",
+      "action": "click",
+      "expectedContract": "后续加载 RemediationRound。",
+      "expect": {
+        "pageId": "T-05",
+        "dialogText": "操作：整改范围"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-06-CTL-01",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-06",
+      "scenario": "checkin-ready",
+      "startPath": "/#/page/T-06?scenario=checkin-ready&seed=stage3",
+      "controlId": "T-06-CTL-01",
+      "action": "click",
+      "expectedContract": "进入 T-05（/#/page/T-05），并保持当前业务对象 ID 与来源上下文。",
+      "expect": {
+        "urlContains": "/page/T-05",
+        "pageId": "T-05"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-06-CTL-02",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-06",
+      "scenario": "location-denied",
+      "startPath": "/#/page/T-06?scenario=location-denied&seed=stage3",
+      "controlId": "T-06-CTL-02",
+      "action": "click",
+      "expectedContract": "后续按需请求一次定位。",
+      "expect": {
+        "pageId": "T-06",
+        "dialogText": "操作：定位授权"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-06-CTL-04",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-06",
+      "scenario": "location-denied",
+      "startPath": "/#/page/T-06?scenario=location-denied&seed=stage3",
+      "controlId": "T-06-CTL-04",
+      "action": "click",
+      "expectedContract": "后续上传门牌与现场证据。",
+      "expect": {
+        "pageId": "T-06",
+        "dialogText": "操作：人工签到申诉"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-06-CTL-05",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-06",
+      "scenario": "distance-anomaly",
+      "startPath": "/#/page/T-06?scenario=distance-anomaly&seed=stage3",
+      "controlId": "T-06-CTL-05",
+      "action": "click",
+      "expectedContract": "后续展示平台核验要求。",
+      "expect": {
+        "pageId": "T-06",
+        "dialogText": "操作：距离异常说明"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-06-CTL-06",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-06",
+      "scenario": "checkin-ready",
+      "startPath": "/#/page/T-06?scenario=checkin-ready&seed=stage3",
+      "controlId": "T-06-CTL-06",
+      "action": "click",
+      "expectedContract": "后续保存 SiteConditionChecklist 草稿。",
+      "expect": {
+        "pageId": "T-06",
+        "dialogText": "操作：现场条件清单"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-06-CTL-07",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-06",
+      "scenario": "checkin-ready",
+      "startPath": "/#/page/T-06?scenario=checkin-ready&seed=stage3",
+      "controlId": "T-06-CTL-07",
+      "action": "click",
+      "expectedContract": "后续创建带阶段和上传者的 WorkEvidence。",
+      "expect": {
+        "pageId": "T-06",
+        "dialogText": "操作：开工前证据"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-06-CTL-08",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-06",
+      "scenario": "work-interrupted",
+      "startPath": "/#/page/T-06?scenario=work-interrupted&seed=stage3",
+      "controlId": "T-06-CTL-08",
+      "action": "click",
+      "expectedContract": "后续复用文件哈希和幂等键。",
+      "expect": {
+        "pageId": "T-06",
+        "dialogText": "操作：上传重试"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-06-CTL-09",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-06",
+      "scenario": "checkin-ready",
+      "startPath": "/#/page/T-06?scenario=checkin-ready&seed=stage3",
+      "controlId": "T-06-CTL-09",
+      "action": "click",
+      "expectedContract": "后续记录核对结论，不修改原快照。",
+      "expect": {
+        "pageId": "T-06",
+        "dialogText": "操作：尺寸方案复核"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-06-CTL-11",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-06",
+      "scenario": "checkin-ready",
+      "startPath": "/#/page/T-06?scenario=checkin-ready&seed=stage3",
+      "controlId": "T-06-CTL-11",
+      "action": "click",
+      "expectedContract": "后续创建版本化 WorkLog。",
+      "expect": {
+        "pageId": "T-06",
+        "dialogText": "操作：施工日志"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-06-CTL-12",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-06",
+      "scenario": "checkin-ready",
+      "startPath": "/#/page/T-06?scenario=checkin-ready&seed=stage3",
+      "controlId": "T-06-CTL-12",
+      "action": "click",
+      "expectedContract": "后续关联 WorkEvidence 到工序。",
+      "expect": {
+        "pageId": "T-06",
+        "dialogText": "操作：阶段照片"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-06-CTL-13",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-06",
+      "scenario": "site-blocked",
+      "startPath": "/#/page/T-06?scenario=site-blocked&seed=stage3",
+      "controlId": "T-06-CTL-13",
+      "action": "click",
+      "expectedContract": "后续记录暂停原因与等待方。",
+      "expect": {
+        "pageId": "T-06",
+        "dialogText": "操作：暂停施工"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-06-CTL-14",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-06",
+      "scenario": "checkin-ready",
+      "startPath": "/#/page/T-06?scenario=checkin-ready&seed=stage3",
+      "controlId": "T-06-CTL-14",
+      "action": "click",
+      "expectedContract": "进入 T-07（/#/page/T-07），并保持当前业务对象 ID 与来源上下文。",
+      "expect": {
+        "urlContains": "/page/T-07",
+        "pageId": "T-07"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-06-CTL-15",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-06",
+      "scenario": "checkin-ready",
+      "startPath": "/#/page/T-06?scenario=checkin-ready&seed=stage3",
+      "controlId": "T-06-CTL-15",
+      "action": "click",
+      "expectedContract": "后续形成可恢复 Draft。",
+      "expect": {
+        "pageId": "T-06",
+        "dialogText": "操作：保存离线草稿"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-06-CTL-16",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-06",
+      "scenario": "checkin-ready",
+      "startPath": "/#/page/T-06?scenario=checkin-ready&seed=stage3",
+      "controlId": "T-06-CTL-16",
+      "action": "click",
+      "expectedContract": "后续按状态恢复或进入 T-08。",
+      "expect": {
+        "urlContains": "/page/T-08",
+        "pageId": "T-08"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-07-CTL-01",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-07",
+      "scenario": "user-pending",
+      "startPath": "/#/page/T-07?scenario=user-pending&seed=stage3",
+      "controlId": "T-07-CTL-01",
+      "action": "click",
+      "expectedContract": "进入 T-06（/#/page/T-06），并保持当前业务对象 ID 与来源上下文。",
+      "expect": {
+        "urlContains": "/page/T-06",
+        "pageId": "T-06"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-07-CTL-02",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-07",
+      "scenario": "user-pending",
+      "startPath": "/#/page/T-07?scenario=user-pending&seed=stage3",
+      "controlId": "T-07-CTL-02",
+      "action": "click",
+      "expectedContract": "后续保存增项原因。",
+      "expect": {
+        "pageId": "T-07",
+        "dialogText": "操作：增项原因"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-07-CTL-03",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-07",
+      "scenario": "user-pending",
+      "startPath": "/#/page/T-07?scenario=user-pending&seed=stage3",
+      "controlId": "T-07-CTL-03",
+      "action": "click",
+      "expectedContract": "后续绑定 WorkEvidence。",
+      "expect": {
+        "pageId": "T-07",
+        "dialogText": "操作：现场证据"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-07-CTL-04",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-07",
+      "scenario": "user-pending",
+      "startPath": "/#/page/T-07?scenario=user-pending&seed=stage3",
+      "controlId": "T-07-CTL-04",
+      "action": "click",
+      "expectedContract": "后续创建 AdditionalWorkItem。",
+      "expect": {
+        "pageId": "T-07",
+        "dialogText": "操作：平台项目选择"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-07-CTL-05",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-07",
+      "scenario": "user-pending",
+      "startPath": "/#/page/T-07?scenario=user-pending&seed=stage3",
+      "controlId": "T-07-CTL-05",
+      "action": "click",
+      "expectedContract": "后续重算金额。",
+      "expect": {
+        "pageId": "T-07",
+        "dialogText": "操作：数量与单位"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-07-CTL-06",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-07",
+      "scenario": "user-pending",
+      "startPath": "/#/page/T-07?scenario=user-pending&seed=stage3",
+      "controlId": "T-07-CTL-06",
+      "action": "click",
+      "expectedContract": "后续展示不可自行修改的快照。",
+      "expect": {
+        "pageId": "T-07",
+        "dialogText": "操作：平台价格快照"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-07-CTL-07",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-07",
+      "scenario": "user-pending",
+      "startPath": "/#/page/T-07?scenario=user-pending&seed=stage3",
+      "controlId": "T-07-CTL-07",
+      "action": "click",
+      "expectedContract": "后续更新影响摘要。",
+      "expect": {
+        "pageId": "T-07",
+        "dialogText": "操作：工期影响"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-07-CTL-09",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-07",
+      "scenario": "user-pending",
+      "startPath": "/#/page/T-07?scenario=user-pending&seed=stage3",
+      "controlId": "T-07-CTL-09",
+      "action": "click",
+      "expectedContract": "后续加载用户确认版本与时间。",
+      "expect": {
+        "pageId": "T-07",
+        "dialogText": "操作：用户确认状态"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-07-CTL-10",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-07",
+      "scenario": "user-pending",
+      "startPath": "/#/page/T-07?scenario=user-pending&seed=stage3",
+      "controlId": "T-07-CTL-10",
+      "action": "click",
+      "expectedContract": "后续查询 PaymentRecord。",
+      "expect": {
+        "pageId": "T-07",
+        "dialogText": "操作：支付状态"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-07-CTL-11",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-07",
+      "scenario": "user-pending",
+      "startPath": "/#/page/T-07?scenario=user-pending&seed=stage3",
+      "controlId": "T-07-CTL-11",
+      "action": "click",
+      "expectedContract": "后续加载平台决定。",
+      "expect": {
+        "pageId": "T-07",
+        "dialogText": "操作：平台审核状态"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-07-CTL-12",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-07",
+      "scenario": "user-pending",
+      "startPath": "/#/page/T-07?scenario=user-pending&seed=stage3",
+      "controlId": "T-07-CTL-12",
+      "action": "click",
+      "expectedContract": "后续提交撤回原因。",
+      "expect": {
+        "pageId": "T-07",
+        "dialogText": "操作：撤回申请"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-07-CTL-13",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-07",
+      "scenario": "paid-ready",
+      "startPath": "/#/page/T-07?scenario=paid-ready&seed=stage3",
+      "controlId": "T-07-CTL-13",
+      "action": "click",
+      "expectedContract": "后续记录继续原方案或替代方案。",
+      "expect": {
+        "pageId": "T-07",
+        "dialogText": "操作：原方案/替代方案"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-07-CTL-14",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-07",
+      "scenario": "required-rejected",
+      "startPath": "/#/page/T-07?scenario=required-rejected&seed=stage3",
+      "controlId": "T-07-CTL-14",
+      "action": "click",
+      "expectedContract": "后续创建 DisputeEscalation。",
+      "expect": {
+        "pageId": "T-07",
+        "dialogText": "操作：平台介入"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-07-CTL-15",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-07",
+      "scenario": "user-pending",
+      "startPath": "/#/page/T-07?scenario=user-pending&seed=stage3",
+      "controlId": "T-07-CTL-15",
+      "action": "click",
+      "expectedContract": "后续携带增项编号进入支持。",
+      "expect": {
+        "pageId": "T-07",
+        "dialogText": "操作：联系平台支持"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-08-CTL-01",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-08",
+      "scenario": "ready",
+      "startPath": "/#/page/T-08?scenario=ready&seed=stage3",
+      "controlId": "T-08-CTL-01",
+      "action": "click",
+      "expectedContract": "进入 T-06（/#/page/T-06），并保持当前业务对象 ID 与来源上下文。",
+      "expect": {
+        "urlContains": "/page/T-06",
+        "pageId": "T-06"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-08-CTL-02",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-08",
+      "scenario": "ready",
+      "startPath": "/#/page/T-08?scenario=ready&seed=stage3",
+      "controlId": "T-08-CTL-02",
+      "action": "click",
+      "expectedContract": "后续保存完工清单草稿。",
+      "expect": {
+        "pageId": "T-08",
+        "dialogText": "操作：完工清单"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-08-CTL-03",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-08",
+      "scenario": "ready",
+      "startPath": "/#/page/T-08?scenario=ready&seed=stage3",
+      "controlId": "T-08-CTL-03",
+      "action": "click",
+      "expectedContract": "后续创建 WorkEvidence。",
+      "expect": {
+        "pageId": "T-08",
+        "dialogText": "操作：完工证据"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-08-CTL-04",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-08",
+      "scenario": "evidence-missing",
+      "startPath": "/#/page/T-08?scenario=evidence-missing&seed=stage3",
+      "controlId": "T-08-CTL-04",
+      "action": "click",
+      "expectedContract": "后续聚焦对应证据/清单。",
+      "expect": {
+        "pageId": "T-08",
+        "dialogText": "操作：缺失项定位"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-08-CTL-05",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-08",
+      "scenario": "ready",
+      "startPath": "/#/page/T-08?scenario=ready&seed=stage3",
+      "controlId": "T-08-CTL-05",
+      "action": "click",
+      "expectedContract": "后续形成 MaterialUsageRecord。",
+      "expect": {
+        "pageId": "T-08",
+        "dialogText": "操作：材料使用记录"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-08-CTL-06",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-08",
+      "scenario": "ready",
+      "startPath": "/#/page/T-08?scenario=ready&seed=stage3",
+      "controlId": "T-08-CTL-06",
+      "action": "click",
+      "expectedContract": "后续记录清理结论。",
+      "expect": {
+        "pageId": "T-08",
+        "dialogText": "操作：现场清理确认"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-08-CTL-07",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-08",
+      "scenario": "ready",
+      "startPath": "/#/page/T-08?scenario=ready&seed=stage3",
+      "controlId": "T-08-CTL-07",
+      "action": "click",
+      "expectedContract": "后续随提交进入验收任务。",
+      "expect": {
+        "pageId": "T-08",
+        "dialogText": "操作：遗留事项"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-08-CTL-08",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-08",
+      "scenario": "ready",
+      "startPath": "/#/page/T-08?scenario=ready&seed=stage3",
+      "controlId": "T-08-CTL-08",
+      "action": "click",
+      "expectedContract": "后续决定现场确认与通知路径。",
+      "expect": {
+        "pageId": "T-08",
+        "dialogText": "操作：用户在场状态"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-08-CTL-09",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-08",
+      "scenario": "ready",
+      "startPath": "/#/page/T-08?scenario=ready&seed=stage3",
+      "controlId": "T-08-CTL-09",
+      "action": "click",
+      "expectedContract": "后续形成可选现场确认记录。",
+      "expect": {
+        "pageId": "T-08",
+        "dialogText": "操作：用户现场确认"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-08-CTL-10",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-08",
+      "scenario": "ready",
+      "startPath": "/#/page/T-08?scenario=ready&seed=stage3",
+      "controlId": "T-08-CTL-10",
+      "action": "click",
+      "expectedContract": "后续写入版本化 Draft。",
+      "expect": {
+        "pageId": "T-08",
+        "dialogText": "操作：保存完工草稿"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-08-CTL-12",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-08",
+      "scenario": "submitting",
+      "startPath": "/#/page/T-08?scenario=submitting&seed=stage3",
+      "controlId": "T-08-CTL-12",
+      "action": "click",
+      "expectedContract": "后续按幂等键查询提交状态。",
+      "expect": {
+        "pageId": "T-08",
+        "dialogText": "操作：查询提交结果"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-08-CTL-13",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-08",
+      "scenario": "returned",
+      "startPath": "/#/page/T-08?scenario=returned&seed=stage3",
+      "controlId": "T-08-CTL-13",
+      "action": "click",
+      "expectedContract": "进入 T-05（/#/page/T-05），并保持当前业务对象 ID 与来源上下文。",
+      "expect": {
+        "urlContains": "/page/T-05",
+        "pageId": "T-05",
+        "stateId": "remediation"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-08-CTL-14",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-08",
+      "scenario": "submitting",
+      "startPath": "/#/page/T-08?scenario=submitting&seed=stage3",
+      "controlId": "T-08-CTL-14",
+      "action": "click",
+      "expectedContract": "后续携带服务单和提交编号进入支持。",
+      "expect": {
+        "pageId": "T-08",
+        "dialogText": "操作：联系平台支持"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-09-01-CTL-01",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-09-01",
+      "scenario": "multi-unread",
+      "startPath": "/#/page/T-09-01?scenario=multi-unread&seed=stage3",
+      "controlId": "T-09-01-CTL-01",
+      "action": "click",
+      "expectedContract": "后续筛选本人可见会话。",
+      "expect": {
+        "pageId": "T-09-01",
+        "dialogText": "操作：搜索会话"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-09-01-CTL-02",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-09-01",
+      "scenario": "multi-unread",
+      "startPath": "/#/page/T-09-01?scenario=multi-unread&seed=stage3",
+      "controlId": "T-09-01-CTL-02",
+      "action": "click",
+      "expectedContract": "后续更新UnreadCounter。",
+      "expect": {
+        "pageId": "T-09-01",
+        "dialogText": "操作：全部已读"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-09-01-CTL-03",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-09-01",
+      "scenario": "multi-unread",
+      "startPath": "/#/page/T-09-01?scenario=multi-unread&seed=stage3",
+      "controlId": "T-09-01-CTL-03",
+      "action": "click",
+      "expectedContract": "在 T-09-01 同页打开“control-t-09-01-ctl-03”工作面，不新增页面树节点。",
+      "expect": {
+        "pageId": "T-09-01",
+        "dialogText": "操作：平台通知"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-09-01-CTL-04",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-09-01",
+      "scenario": "multi-unread",
+      "startPath": "/#/page/T-09-01?scenario=multi-unread&seed=stage3",
+      "controlId": "T-09-01-CTL-04",
+      "action": "click",
+      "expectedContract": "在 T-09-01 同页打开“control-t-09-01-ctl-04”工作面，不新增页面树节点。",
+      "expect": {
+        "pageId": "T-09-01",
+        "dialogText": "操作：平台客服"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-09-01-CTL-05",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-09-01",
+      "scenario": "multi-unread",
+      "startPath": "/#/page/T-09-01?scenario=multi-unread&seed=stage3",
+      "controlId": "T-09-01-CTL-05",
+      "action": "click",
+      "expectedContract": "进入 T-09-02（/#/page/T-09-02），并保持当前业务对象 ID 与来源上下文。",
+      "expect": {
+        "urlContains": "/page/T-09-02",
+        "pageId": "T-09-02"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-09-01-CTL-06",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-09-01",
+      "scenario": "multi-unread",
+      "startPath": "/#/page/T-09-01?scenario=multi-unread&seed=stage3",
+      "controlId": "T-09-01-CTL-06",
+      "action": "click",
+      "expectedContract": "进入 T-09-02（/#/page/T-09-02），并保持当前业务对象 ID 与来源上下文。",
+      "expect": {
+        "urlContains": "/page/T-09-02",
+        "pageId": "T-09-02"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-09-01-CTL-07",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-09-01",
+      "scenario": "multi-unread",
+      "startPath": "/#/page/T-09-01?scenario=multi-unread&seed=stage3",
+      "controlId": "T-09-01-CTL-07",
+      "action": "click",
+      "expectedContract": "后续更新会话偏好。",
+      "expect": {
+        "pageId": "T-09-01",
+        "dialogText": "操作：置顶会话"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-09-01-CTL-08",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-09-01",
+      "scenario": "multi-unread",
+      "startPath": "/#/page/T-09-01?scenario=multi-unread&seed=stage3",
+      "controlId": "T-09-01-CTL-08",
+      "action": "click",
+      "expectedContract": "后续更新通知偏好。",
+      "expect": {
+        "pageId": "T-09-01",
+        "dialogText": "操作：免打扰"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-09-01-CTL-09",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-09-01",
+      "scenario": "load-failed",
+      "startPath": "/#/page/T-09-01?scenario=load-failed&seed=stage3",
+      "controlId": "T-09-01-CTL-09",
+      "action": "click",
+      "expectedContract": "后续复用查询条件。",
+      "expect": {
+        "pageId": "T-09-01",
+        "dialogText": "操作：重新加载"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-09-01-CTL-10",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-09-01",
+      "scenario": "multi-unread",
+      "startPath": "/#/page/T-09-01?scenario=multi-unread&seed=stage3",
+      "controlId": "T-09-01-CTL-10",
+      "action": "click",
+      "expectedContract": "进入 T-02（/#/page/T-02），并保持当前业务对象 ID 与来源上下文。",
+      "expect": {
+        "urlContains": "/page/T-02",
+        "pageId": "T-02"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-09-01-CTL-11",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-09-01",
+      "scenario": "multi-unread",
+      "startPath": "/#/page/T-09-01?scenario=multi-unread&seed=stage3",
+      "controlId": "T-09-01-CTL-11",
+      "action": "click",
+      "expectedContract": "进入 T-04（/#/page/T-04），并保持当前业务对象 ID 与来源上下文。",
+      "expect": {
+        "urlContains": "/page/T-04",
+        "pageId": "T-04"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-09-01-CTL-12",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-09-01",
+      "scenario": "multi-unread",
+      "startPath": "/#/page/T-09-01?scenario=multi-unread&seed=stage3",
+      "controlId": "T-09-01-CTL-12",
+      "action": "click",
+      "expectedContract": "后续保持T-09-01。",
+      "expect": {
+        "urlContains": "/page/T-09-01",
+        "pageId": "T-09-01"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-09-01-CTL-13",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-09-01",
+      "scenario": "multi-unread",
+      "startPath": "/#/page/T-09-01?scenario=multi-unread&seed=stage3",
+      "controlId": "T-09-01-CTL-13",
+      "action": "click",
+      "expectedContract": "进入 T-10（/#/page/T-10），并保持当前业务对象 ID 与来源上下文。",
+      "expect": {
+        "urlContains": "/page/T-10",
+        "pageId": "T-10"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-09-02-CTL-01",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-09-02",
+      "scenario": "customer-chat",
+      "startPath": "/#/page/T-09-02?scenario=customer-chat&seed=stage3",
+      "controlId": "T-09-02-CTL-01",
+      "action": "click",
+      "expectedContract": "进入 T-09-01（/#/page/T-09-01），并保持当前业务对象 ID 与来源上下文。",
+      "expect": {
+        "urlContains": "/page/T-09-01",
+        "pageId": "T-09-01"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-09-02-CTL-02",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-09-02",
+      "scenario": "customer-chat",
+      "startPath": "/#/page/T-09-02?scenario=customer-chat&seed=stage3",
+      "controlId": "T-09-02-CTL-02",
+      "action": "click",
+      "expectedContract": "后续展开参与者与可见范围。",
+      "expect": {
+        "pageId": "T-09-02",
+        "dialogText": "操作：会话对象信息"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-09-02-CTL-03",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-09-02",
+      "scenario": "customer-chat",
+      "startPath": "/#/page/T-09-02?scenario=customer-chat&seed=stage3",
+      "controlId": "T-09-02-CTL-03",
+      "action": "click",
+      "expectedContract": "进入 T-05（/#/page/T-05），并保持当前业务对象 ID 与来源上下文。",
+      "expect": {
+        "urlContains": "/page/T-05",
+        "pageId": "T-05"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-09-02-CTL-04",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-09-02",
+      "scenario": "history-failed",
+      "startPath": "/#/page/T-09-02?scenario=history-failed&seed=stage3",
+      "controlId": "T-09-02-CTL-04",
+      "action": "click",
+      "expectedContract": "后续从原游标加载。",
+      "expect": {
+        "pageId": "T-09-02",
+        "dialogText": "操作：历史消息重试"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-09-02-CTL-05",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-09-02",
+      "scenario": "customer-chat",
+      "startPath": "/#/page/T-09-02?scenario=customer-chat&seed=stage3",
+      "controlId": "T-09-02-CTL-05",
+      "action": "click",
+      "expectedContract": "后续写入Draft。",
+      "expect": {
+        "pageId": "T-09-02",
+        "dialogText": "操作：文本输入"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-09-02-CTL-06",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-09-02",
+      "scenario": "customer-chat",
+      "startPath": "/#/page/T-09-02?scenario=customer-chat&seed=stage3",
+      "controlId": "T-09-02-CTL-06",
+      "action": "click",
+      "expectedContract": "后续更新草稿。",
+      "expect": {
+        "pageId": "T-09-02",
+        "dialogText": "操作：表情"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-09-02-CTL-07",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-09-02",
+      "scenario": "customer-chat",
+      "startPath": "/#/page/T-09-02?scenario=customer-chat&seed=stage3",
+      "controlId": "T-09-02-CTL-07",
+      "action": "click",
+      "expectedContract": "在 T-09-02 同页打开“control-t-09-02-ctl-07”工作面，不新增页面树节点。",
+      "expect": {
+        "pageId": "T-09-02",
+        "dialogText": "操作：附件面板"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-09-02-CTL-08",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-09-02",
+      "scenario": "customer-chat",
+      "startPath": "/#/page/T-09-02?scenario=customer-chat&seed=stage3",
+      "controlId": "T-09-02-CTL-08",
+      "action": "click",
+      "expectedContract": "后续创建MessageAttachment。",
+      "expect": {
+        "pageId": "T-09-02",
+        "dialogText": "操作：图片/视频"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-09-02-CTL-09",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-09-02",
+      "scenario": "customer-chat",
+      "startPath": "/#/page/T-09-02?scenario=customer-chat&seed=stage3",
+      "controlId": "T-09-02-CTL-09",
+      "action": "click",
+      "expectedContract": "后续创建MessageReference。",
+      "expect": {
+        "pageId": "T-09-02",
+        "dialogText": "操作：发送工单卡片"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-09-02-CTL-10",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-09-02",
+      "scenario": "customer-chat",
+      "startPath": "/#/page/T-09-02?scenario=customer-chat&seed=stage3",
+      "controlId": "T-09-02-CTL-10",
+      "action": "click",
+      "expectedContract": "后续创建Message和SendAttempt。",
+      "expect": {
+        "pageId": "T-09-02",
+        "dialogText": "操作：发送消息"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-09-02-CTL-11",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-09-02",
+      "scenario": "send-failed",
+      "startPath": "/#/page/T-09-02?scenario=send-failed&seed=stage3",
+      "controlId": "T-09-02-CTL-11",
+      "action": "click",
+      "expectedContract": "后续复用原幂等键。",
+      "expect": {
+        "pageId": "T-09-02",
+        "dialogText": "操作：文本重试"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-09-02-CTL-12",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-09-02",
+      "scenario": "upload-failed",
+      "startPath": "/#/page/T-09-02?scenario=upload-failed&seed=stage3",
+      "controlId": "T-09-02-CTL-12",
+      "action": "click",
+      "expectedContract": "后续复用附件哈希。",
+      "expect": {
+        "pageId": "T-09-02",
+        "dialogText": "操作：媒体重试"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-09-02-CTL-13",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-09-02",
+      "scenario": "contact-notice",
+      "startPath": "/#/page/T-09-02?scenario=contact-notice&seed=stage3",
+      "controlId": "T-09-02-CTL-13",
+      "action": "click",
+      "expectedContract": "后续按普通文本发送。",
+      "expect": {
+        "pageId": "T-09-02",
+        "dialogText": "操作：发送联系方式"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-09-02-CTL-14",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-09-02",
+      "scenario": "contact-notice",
+      "startPath": "/#/page/T-09-02?scenario=contact-notice&seed=stage3",
+      "controlId": "T-09-02-CTL-14",
+      "action": "click",
+      "expectedContract": "后续记录非强制提示已读。",
+      "expect": {
+        "pageId": "T-09-02",
+        "dialogText": "操作：安全提示确认"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-09-02-CTL-15",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-09-02",
+      "scenario": "customer-chat",
+      "startPath": "/#/page/T-09-02?scenario=customer-chat&seed=stage3",
+      "controlId": "T-09-02-CTL-15",
+      "action": "click",
+      "expectedContract": "后续创建携带消息证据的ComplaintCase草稿。",
+      "expect": {
+        "pageId": "T-09-02",
+        "dialogText": "操作：额外收费投诉"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-09-02-CTL-16",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-09-02",
+      "scenario": "customer-chat",
+      "startPath": "/#/page/T-09-02?scenario=customer-chat&seed=stage3",
+      "controlId": "T-09-02-CTL-16",
+      "action": "click",
+      "expectedContract": "在 T-09-02 同页打开“control-t-09-02-ctl-16”工作面，不新增页面树节点。",
+      "expect": {
+        "pageId": "T-09-02",
+        "dialogText": "操作：举报/长按菜单"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-09-02-CTL-17",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-09-02",
+      "scenario": "read-only",
+      "startPath": "/#/page/T-09-02?scenario=read-only&seed=stage3",
+      "controlId": "T-09-02-CTL-17",
+      "action": "click",
+      "expectedContract": "后续创建携带会话和工单编号的支持入口。",
+      "expect": {
+        "pageId": "T-09-02",
+        "dialogText": "操作：平台支持"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-10-CTL-01",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-10",
+      "scenario": "normal",
+      "startPath": "/#/page/T-10?scenario=normal&seed=stage3",
+      "controlId": "T-10-CTL-01",
+      "action": "click",
+      "expectedContract": "进入 T-13（/#/page/T-13），并保持当前业务对象 ID 与来源上下文。",
+      "expect": {
+        "urlContains": "/page/T-13",
+        "pageId": "T-13"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-10-CTL-02",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-10",
+      "scenario": "normal",
+      "startPath": "/#/page/T-10?scenario=normal&seed=stage3",
+      "controlId": "T-10-CTL-02",
+      "action": "click",
+      "expectedContract": "进入 T-12（/#/page/T-12），并保持当前业务对象 ID 与来源上下文。",
+      "expect": {
+        "urlContains": "/page/T-12",
+        "pageId": "T-12"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-10-CTL-03",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-10",
+      "scenario": "normal",
+      "startPath": "/#/page/T-10?scenario=normal&seed=stage3",
+      "controlId": "T-10-CTL-03",
+      "action": "click",
+      "expectedContract": "进入 T-12（/#/page/T-12），并保持当前业务对象 ID 与来源上下文。",
+      "expect": {
+        "urlContains": "/page/T-12",
+        "pageId": "T-12"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-10-CTL-04",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-10",
+      "scenario": "normal",
+      "startPath": "/#/page/T-10?scenario=normal&seed=stage3",
+      "controlId": "T-10-CTL-04",
+      "action": "click",
+      "expectedContract": "进入 T-02（/#/page/T-02），并保持当前业务对象 ID 与来源上下文。",
+      "expect": {
+        "urlContains": "/page/T-02",
+        "pageId": "T-02"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-10-CTL-05",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-10",
+      "scenario": "normal",
+      "startPath": "/#/page/T-10?scenario=normal&seed=stage3",
+      "controlId": "T-10-CTL-05",
+      "action": "click",
+      "expectedContract": "进入 T-04（/#/page/T-04），并保持当前业务对象 ID 与来源上下文。",
+      "expect": {
+        "urlContains": "/page/T-04",
+        "pageId": "T-04"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-10-CTL-06",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-10",
+      "scenario": "normal",
+      "startPath": "/#/page/T-10?scenario=normal&seed=stage3",
+      "controlId": "T-10-CTL-06",
+      "action": "click",
+      "expectedContract": "进入 T-09-01（/#/page/T-09-01），并保持当前业务对象 ID 与来源上下文。",
+      "expect": {
+        "urlContains": "/page/T-09-01",
+        "pageId": "T-09-01"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-10-CTL-07",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-10",
+      "scenario": "normal",
+      "startPath": "/#/page/T-10?scenario=normal&seed=stage3",
+      "controlId": "T-10-CTL-07",
+      "action": "click",
+      "expectedContract": "后续保持T-10。",
+      "expect": {
+        "urlContains": "/page/T-10",
+        "pageId": "T-10"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-10-CTL-08",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-10",
+      "scenario": "normal",
+      "startPath": "/#/page/T-10?scenario=normal&seed=stage3",
+      "controlId": "T-10-CTL-08",
+      "action": "click",
+      "expectedContract": "进入 T-11（/#/page/T-11），并保持当前业务对象 ID 与来源上下文。",
+      "expect": {
+        "urlContains": "/page/T-11",
+        "pageId": "T-11"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-10-CTL-09",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-10",
+      "scenario": "normal",
+      "startPath": "/#/page/T-10?scenario=normal&seed=stage3",
+      "controlId": "T-10-CTL-09",
+      "action": "click",
+      "expectedContract": "进入 T-12（/#/page/T-12），并保持当前业务对象 ID 与来源上下文。",
+      "expect": {
+        "urlContains": "/page/T-12",
+        "pageId": "T-12"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-10-CTL-10",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-10",
+      "scenario": "normal",
+      "startPath": "/#/page/T-10?scenario=normal&seed=stage3",
+      "controlId": "T-10-CTL-10",
+      "action": "click",
+      "expectedContract": "进入 T-13（/#/page/T-13），并保持当前业务对象 ID 与来源上下文。",
+      "expect": {
+        "urlContains": "/page/T-13",
+        "pageId": "T-13"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-10-CTL-11",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-10",
+      "scenario": "normal",
+      "startPath": "/#/page/T-10?scenario=normal&seed=stage3",
+      "controlId": "T-10-CTL-11",
+      "action": "click",
+      "expectedContract": "进入 T-13（/#/page/T-13），并保持当前业务对象 ID 与来源上下文。",
+      "expect": {
+        "urlContains": "/page/T-13",
+        "pageId": "T-13"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-10-CTL-12",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-10",
+      "scenario": "normal",
+      "startPath": "/#/page/T-10?scenario=normal&seed=stage3",
+      "controlId": "T-10-CTL-12",
+      "action": "click",
+      "expectedContract": "进入 T-14（/#/page/T-14），并保持当前业务对象 ID 与来源上下文。",
+      "expect": {
+        "urlContains": "/page/T-14",
+        "pageId": "T-14"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-10-CTL-13",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-10",
+      "scenario": "normal",
+      "startPath": "/#/page/T-10?scenario=normal&seed=stage3",
+      "controlId": "T-10-CTL-13",
+      "action": "click",
+      "expectedContract": "进入 T-09-02（/#/page/T-09-02），并保持当前业务对象 ID 与来源上下文。",
+      "expect": {
+        "urlContains": "/page/T-09-02",
+        "pageId": "T-09-02"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-10-CTL-14",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-10",
+      "scenario": "normal",
+      "startPath": "/#/page/T-10?scenario=normal&seed=stage3",
+      "controlId": "T-10-CTL-14",
+      "action": "click",
+      "expectedContract": "在 T-10 同页打开“control-t-10-ctl-14”工作面，不新增页面树节点。",
+      "expect": {
+        "pageId": "T-10",
+        "dialogText": "操作：账号设置/退出"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-11-CTL-01",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-11",
+      "scenario": "balance",
+      "startPath": "/#/page/T-11?scenario=balance&seed=stage3",
+      "controlId": "T-11-CTL-01",
+      "action": "click",
+      "expectedContract": "后续刷新统计与账本。",
+      "expect": {
+        "pageId": "T-11",
+        "dialogText": "操作：周期筛选"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-11-CTL-02",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-11",
+      "scenario": "balance",
+      "startPath": "/#/page/T-11?scenario=balance&seed=stage3",
+      "controlId": "T-11-CTL-02",
+      "action": "click",
+      "expectedContract": "后续筛选对应账本。",
+      "expect": {
+        "pageId": "T-11",
+        "dialogText": "操作：收入统计"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-11-CTL-03",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-11",
+      "scenario": "balance",
+      "startPath": "/#/page/T-11?scenario=balance&seed=stage3",
+      "controlId": "T-11-CTL-03",
+      "action": "click",
+      "expectedContract": "进入 T-11-01（/#/page/T-11-01），并保持当前业务对象 ID 与来源上下文。",
+      "expect": {
+        "urlContains": "/page/T-11-01",
+        "pageId": "T-11-01"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-11-CTL-04",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-11",
+      "scenario": "balance",
+      "startPath": "/#/page/T-11?scenario=balance&seed=stage3",
+      "controlId": "T-11-CTL-04",
+      "action": "click",
+      "expectedContract": "后续筛选冻结条目。",
+      "expect": {
+        "pageId": "T-11",
+        "dialogText": "操作：冻结金额"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-11-CTL-05",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-11",
+      "scenario": "balance",
+      "startPath": "/#/page/T-11?scenario=balance&seed=stage3",
+      "controlId": "T-11-CTL-05",
+      "action": "click",
+      "expectedContract": "后续更新账本。",
+      "expect": {
+        "pageId": "T-11",
+        "dialogText": "操作：账本筛选"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-11-CTL-06",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-11",
+      "scenario": "balance",
+      "startPath": "/#/page/T-11?scenario=balance&seed=stage3",
+      "controlId": "T-11-CTL-06",
+      "action": "click",
+      "expectedContract": "后续展开金额组成并关联T-05。",
+      "expect": {
+        "urlContains": "/page/T-05",
+        "pageId": "T-05"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-11-CTL-07",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-11",
+      "scenario": "balance",
+      "startPath": "/#/page/T-11?scenario=balance&seed=stage3",
+      "controlId": "T-11-CTL-07",
+      "action": "click",
+      "expectedContract": "后续展示规则快照。",
+      "expect": {
+        "pageId": "T-11",
+        "dialogText": "操作：平台服务费快照"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-11-CTL-08",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-11",
+      "scenario": "balance",
+      "startPath": "/#/page/T-11?scenario=balance&seed=stage3",
+      "controlId": "T-11-CTL-08",
+      "action": "click",
+      "expectedContract": "后续显示已确认增项。",
+      "expect": {
+        "pageId": "T-11",
+        "dialogText": "操作：增项收入"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-11-CTL-09",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-11",
+      "scenario": "balance",
+      "startPath": "/#/page/T-11?scenario=balance&seed=stage3",
+      "controlId": "T-11-CTL-09",
+      "action": "click",
+      "expectedContract": "后续显示责任和净额试算。",
+      "expect": {
+        "pageId": "T-11",
+        "dialogText": "操作：退款/售后扣减"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-11-CTL-10",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-11",
+      "scenario": "balance",
+      "startPath": "/#/page/T-11?scenario=balance&seed=stage3",
+      "controlId": "T-11-CTL-10",
+      "action": "click",
+      "expectedContract": "后续展示状态机与时间。",
+      "expect": {
+        "pageId": "T-11",
+        "dialogText": "操作：结算状态"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-11-CTL-11",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-11",
+      "scenario": "balance",
+      "startPath": "/#/page/T-11?scenario=balance&seed=stage3",
+      "controlId": "T-11-CTL-11",
+      "action": "click",
+      "expectedContract": "进入 T-11-01（/#/page/T-11-01），并保持当前业务对象 ID 与来源上下文。",
+      "expect": {
+        "urlContains": "/page/T-11-01",
+        "pageId": "T-11-01"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-11-CTL-12",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-11",
+      "scenario": "balance",
+      "startPath": "/#/page/T-11?scenario=balance&seed=stage3",
+      "controlId": "T-11-CTL-12",
+      "action": "click",
+      "expectedContract": "后续生成当前周期账单。",
+      "expect": {
+        "pageId": "T-11",
+        "dialogText": "操作：对账单"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-11-CTL-13",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-11",
+      "scenario": "balance",
+      "startPath": "/#/page/T-11?scenario=balance&seed=stage3",
+      "controlId": "T-11-CTL-13",
+      "action": "click",
+      "expectedContract": "后续加载批次列表。",
+      "expect": {
+        "pageId": "T-11",
+        "dialogText": "操作：结算历史"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-11-CTL-14",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-11",
+      "scenario": "balance",
+      "startPath": "/#/page/T-11?scenario=balance&seed=stage3",
+      "controlId": "T-11-CTL-14",
+      "action": "click",
+      "expectedContract": "进入 T-11-01（/#/page/T-11-01），并保持当前业务对象 ID 与来源上下文。",
+      "expect": {
+        "urlContains": "/page/T-11-01",
+        "pageId": "T-11-01"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-11-CTL-15",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-11",
+      "scenario": "arrival-failed",
+      "startPath": "/#/page/T-11?scenario=arrival-failed&seed=stage3",
+      "controlId": "T-11-CTL-15",
+      "action": "click",
+      "expectedContract": "进入 T-11-01（/#/page/T-11-01），并保持当前业务对象 ID 与来源上下文。",
+      "expect": {
+        "urlContains": "/page/T-11-01",
+        "pageId": "T-11-01",
+        "stateId": "failed"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-11-CTL-16",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-11",
+      "scenario": "account-abnormal",
+      "startPath": "/#/page/T-11?scenario=account-abnormal&seed=stage3",
+      "controlId": "T-11-CTL-16",
+      "action": "click",
+      "expectedContract": "后续提交账户复核材料。",
+      "expect": {
+        "pageId": "T-11",
+        "dialogText": "操作：账户异常审核"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-11-CTL-17",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-11",
+      "scenario": "balance",
+      "startPath": "/#/page/T-11?scenario=balance&seed=stage3",
+      "controlId": "T-11-CTL-17",
+      "action": "click",
+      "expectedContract": "后续创建带账本条目的会话。",
+      "expect": {
+        "pageId": "T-11",
+        "dialogText": "操作：收入客服"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-11-CTL-18",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-11",
+      "scenario": "balance",
+      "startPath": "/#/page/T-11?scenario=balance&seed=stage3",
+      "controlId": "T-11-CTL-18",
+      "action": "click",
+      "expectedContract": "后续返回 T-10 并保持经营提醒上下文。",
+      "expect": {
+        "urlContains": "/page/T-10",
+        "pageId": "T-10"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-12-CTL-01",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-12",
+      "scenario": "complete",
+      "startPath": "/#/page/T-12?scenario=complete&seed=stage3",
+      "controlId": "T-12-CTL-01",
+      "action": "click",
+      "expectedContract": "后续创建待审核媒体。",
+      "expect": {
+        "pageId": "T-12",
+        "dialogText": "操作：头像"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-12-CTL-02",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-12",
+      "scenario": "complete",
+      "startPath": "/#/page/T-12?scenario=complete&seed=stage3",
+      "controlId": "T-12-CTL-02",
+      "action": "click",
+      "expectedContract": "后续提交审核。",
+      "expect": {
+        "pageId": "T-12",
+        "dialogText": "操作：公开名称"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-12-CTL-03",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-12",
+      "scenario": "complete",
+      "startPath": "/#/page/T-12?scenario=complete&seed=stage3",
+      "controlId": "T-12-CTL-03",
+      "action": "click",
+      "expectedContract": "后续更新公开资料草稿。",
+      "expect": {
+        "pageId": "T-12",
+        "dialogText": "操作：个人介绍"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-12-CTL-04",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-12",
+      "scenario": "complete",
+      "startPath": "/#/page/T-12?scenario=complete&seed=stage3",
+      "controlId": "T-12-CTL-04",
+      "action": "click",
+      "expectedContract": "在 T-12 同页打开“control-t-12-ctl-04”工作面，不新增页面树节点。",
+      "expect": {
+        "pageId": "T-12",
+        "dialogText": "操作：手机号摘要"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-12-CTL-05",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-12",
+      "scenario": "complete",
+      "startPath": "/#/page/T-12?scenario=complete&seed=stage3",
+      "controlId": "T-12-CTL-05",
+      "action": "click",
+      "expectedContract": "后续展示认证状态，不显示证件原件。",
+      "expect": {
+        "pageId": "T-12",
+        "dialogText": "操作：实名状态"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-12-CTL-06",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-12",
+      "scenario": "complete",
+      "startPath": "/#/page/T-12?scenario=complete&seed=stage3",
+      "controlId": "T-12-CTL-06",
+      "action": "click",
+      "expectedContract": "后续引用T-13技能设置。",
+      "expect": {
+        "urlContains": "/page/T-13",
+        "pageId": "T-13"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-12-CTL-07",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-12",
+      "scenario": "complete",
+      "startPath": "/#/page/T-12?scenario=complete&seed=stage3",
+      "controlId": "T-12-CTL-07",
+      "action": "click",
+      "expectedContract": "后续提交资料审核。",
+      "expect": {
+        "pageId": "T-12",
+        "dialogText": "操作：从业年限"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-12-CTL-08",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-12",
+      "scenario": "complete",
+      "startPath": "/#/page/T-12?scenario=complete&seed=stage3",
+      "controlId": "T-12-CTL-08",
+      "action": "click",
+      "expectedContract": "后续管理PortfolioItem。",
+      "expect": {
+        "pageId": "T-12",
+        "dialogText": "操作：作品案例"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-12-CTL-09",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-12",
+      "scenario": "complete",
+      "startPath": "/#/page/T-12?scenario=complete&seed=stage3",
+      "controlId": "T-12-CTL-09",
+      "action": "click",
+      "expectedContract": "后续创建WorkerQualification。",
+      "expect": {
+        "pageId": "T-12",
+        "dialogText": "操作：新增证书"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-12-CTL-10",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-12",
+      "scenario": "complete",
+      "startPath": "/#/page/T-12?scenario=complete&seed=stage3",
+      "controlId": "T-12-CTL-10",
+      "action": "click",
+      "expectedContract": "后续创建新版本。",
+      "expect": {
+        "pageId": "T-12",
+        "dialogText": "操作：证书续期"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-12-CTL-11",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-12",
+      "scenario": "complete",
+      "startPath": "/#/page/T-12?scenario=complete&seed=stage3",
+      "controlId": "T-12-CTL-11",
+      "action": "click",
+      "expectedContract": "后续展示版本和原因。",
+      "expect": {
+        "pageId": "T-12",
+        "dialogText": "操作：证书状态"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-12-CTL-12",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-12",
+      "scenario": "complete",
+      "startPath": "/#/page/T-12?scenario=complete&seed=stage3",
+      "controlId": "T-12-CTL-12",
+      "action": "click",
+      "expectedContract": "进入 T-14（/#/page/T-14），并保持当前业务对象 ID 与来源上下文。",
+      "expect": {
+        "urlContains": "/page/T-14",
+        "pageId": "T-14"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-12-CTL-13",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-12",
+      "scenario": "complete",
+      "startPath": "/#/page/T-12?scenario=complete&seed=stage3",
+      "controlId": "T-12-CTL-13",
+      "action": "click",
+      "expectedContract": "在 T-12 同页打开“control-t-12-ctl-13”工作面，不新增页面树节点。",
+      "expect": {
+        "pageId": "T-12",
+        "dialogText": "操作：公开主页预览"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-12-CTL-14",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-12",
+      "scenario": "complete",
+      "startPath": "/#/page/T-12?scenario=complete&seed=stage3",
+      "controlId": "T-12-CTL-14",
+      "action": "click",
+      "expectedContract": "后续创建审核版本或直接保存允许字段。",
+      "expect": {
+        "pageId": "T-12",
+        "dialogText": "操作：保存资料"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-12-CTL-15",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-12",
+      "scenario": "upload-failed",
+      "startPath": "/#/page/T-12?scenario=upload-failed&seed=stage3",
+      "controlId": "T-12-CTL-15",
+      "action": "click",
+      "expectedContract": "后续复用文件哈希。",
+      "expect": {
+        "pageId": "T-12",
+        "dialogText": "操作：上传重试"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-12-CTL-16",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-12",
+      "scenario": "rejected",
+      "startPath": "/#/page/T-12?scenario=rejected&seed=stage3",
+      "controlId": "T-12-CTL-16",
+      "action": "click",
+      "expectedContract": "后续聚焦待修正资料。",
+      "expect": {
+        "pageId": "T-12",
+        "dialogText": "操作：驳回原因"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-12-CTL-17",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-12",
+      "scenario": "complete",
+      "startPath": "/#/page/T-12?scenario=complete&seed=stage3",
+      "controlId": "T-12-CTL-17",
+      "action": "click",
+      "expectedContract": "后续返回 T-10 并保持资料审核提示。",
+      "expect": {
+        "urlContains": "/page/T-10",
+        "pageId": "T-10"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-13-CTL-01",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-13",
+      "scenario": "normal",
+      "startPath": "/#/page/T-13?scenario=normal&seed=stage3",
+      "controlId": "T-13-CTL-01",
+      "action": "click",
+      "expectedContract": "后续更新ServiceAreaRule草稿。",
+      "expect": {
+        "pageId": "T-13",
+        "dialogText": "操作：服务城市与区域"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-13-CTL-02",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-13",
+      "scenario": "normal",
+      "startPath": "/#/page/T-13?scenario=normal&seed=stage3",
+      "controlId": "T-13-CTL-02",
+      "action": "click",
+      "expectedContract": "后续展示隐私规则。",
+      "expect": {
+        "pageId": "T-13",
+        "dialogText": "操作：1公里模糊说明"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-13-CTL-03",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-13",
+      "scenario": "normal",
+      "startPath": "/#/page/T-13?scenario=normal&seed=stage3",
+      "controlId": "T-13-CTL-03",
+      "action": "click",
+      "expectedContract": "后续更新派单半径。",
+      "expect": {
+        "pageId": "T-13",
+        "dialogText": "操作：最大服务距离"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-13-CTL-04",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-13",
+      "scenario": "normal",
+      "startPath": "/#/page/T-13?scenario=normal&seed=stage3",
+      "controlId": "T-13-CTL-04",
+      "action": "click",
+      "expectedContract": "后续更新WorkerSkillSetting。",
+      "expect": {
+        "pageId": "T-13",
+        "dialogText": "操作：工种技能"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-13-CTL-05",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-13",
+      "scenario": "normal",
+      "startPath": "/#/page/T-13?scenario=normal&seed=stage3",
+      "controlId": "T-13-CTL-05",
+      "action": "click",
+      "expectedContract": "后续更新能力标签。",
+      "expect": {
+        "pageId": "T-13",
+        "dialogText": "操作：可承接类型"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-13-CTL-06",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-13",
+      "scenario": "normal",
+      "startPath": "/#/page/T-13?scenario=normal&seed=stage3",
+      "controlId": "T-13-CTL-06",
+      "action": "click",
+      "expectedContract": "后续更新AvailabilitySchedule。",
+      "expect": {
+        "pageId": "T-13",
+        "dialogText": "操作：每周可约时间"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-13-CTL-07",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-13",
+      "scenario": "normal",
+      "startPath": "/#/page/T-13?scenario=normal&seed=stage3",
+      "controlId": "T-13-CTL-07",
+      "action": "click",
+      "expectedContract": "后续更新WorkerOnlineStatus。",
+      "expect": {
+        "pageId": "T-13",
+        "dialogText": "操作：临时休息"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-13-CTL-08",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-13",
+      "scenario": "normal",
+      "startPath": "/#/page/T-13?scenario=normal&seed=stage3",
+      "controlId": "T-13-CTL-08",
+      "action": "click",
+      "expectedContract": "后续更新接单容量。",
+      "expect": {
+        "pageId": "T-13",
+        "dialogText": "操作：并发工单上限"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-13-CTL-09",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-13",
+      "scenario": "normal",
+      "startPath": "/#/page/T-13?scenario=normal&seed=stage3",
+      "controlId": "T-13-CTL-09",
+      "action": "click",
+      "expectedContract": "后续按需请求或打开系统设置。",
+      "expect": {
+        "pageId": "T-13",
+        "dialogText": "操作：定位权限"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-13-CTL-10",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-13",
+      "scenario": "normal",
+      "startPath": "/#/page/T-13?scenario=normal&seed=stage3",
+      "controlId": "T-13-CTL-10",
+      "action": "click",
+      "expectedContract": "后续更新DispatchPreference。",
+      "expect": {
+        "pageId": "T-13",
+        "dialogText": "操作：派单偏好"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-13-CTL-11",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-13",
+      "scenario": "normal",
+      "startPath": "/#/page/T-13?scenario=normal&seed=stage3",
+      "controlId": "T-13-CTL-11",
+      "action": "click",
+      "expectedContract": "后续写入版本化设置。",
+      "expect": {
+        "pageId": "T-13",
+        "dialogText": "操作：保存设置"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-13-CTL-12",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-13",
+      "scenario": "save-failed",
+      "startPath": "/#/page/T-13?scenario=save-failed&seed=stage3",
+      "controlId": "T-13-CTL-12",
+      "action": "click",
+      "expectedContract": "后续复用原幂等键。",
+      "expect": {
+        "pageId": "T-13",
+        "dialogText": "操作：保存重试"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-13-CTL-13",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-13",
+      "scenario": "area-conflict",
+      "startPath": "/#/page/T-13?scenario=area-conflict&seed=stage3",
+      "controlId": "T-13-CTL-13",
+      "action": "click",
+      "expectedContract": "后续聚焦区域或排班。",
+      "expect": {
+        "pageId": "T-13",
+        "dialogText": "操作：区域冲突定位"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-13-CTL-14",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-13",
+      "scenario": "skill-reviewing",
+      "startPath": "/#/page/T-13?scenario=skill-reviewing&seed=stage3",
+      "controlId": "T-13-CTL-14",
+      "action": "click",
+      "expectedContract": "进入 T-12（/#/page/T-12），并保持当前业务对象 ID 与来源上下文。",
+      "expect": {
+        "urlContains": "/page/T-12",
+        "pageId": "T-12"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-13-CTL-15",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-13",
+      "scenario": "normal",
+      "startPath": "/#/page/T-13?scenario=normal&seed=stage3",
+      "controlId": "T-13-CTL-15",
+      "action": "click",
+      "expectedContract": "后续更新WorkerOnlineStatus。",
+      "expect": {
+        "pageId": "T-13",
+        "dialogText": "操作：在线状态"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-13-CTL-16",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-13",
+      "scenario": "normal",
+      "startPath": "/#/page/T-13?scenario=normal&seed=stage3",
+      "controlId": "T-13-CTL-16",
+      "action": "click",
+      "expectedContract": "后续创建带设置版本的会话。",
+      "expect": {
+        "pageId": "T-13",
+        "dialogText": "操作：平台支持"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-13-CTL-17",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-13",
+      "scenario": "normal",
+      "startPath": "/#/page/T-13?scenario=normal&seed=stage3",
+      "controlId": "T-13-CTL-17",
+      "action": "click",
+      "expectedContract": "后续返回 T-10 并保持接单状态摘要。",
+      "expect": {
+        "urlContains": "/page/T-10",
+        "pageId": "T-10"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-14-CTL-01",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-14",
+      "scenario": "positive",
+      "startPath": "/#/page/T-14?scenario=positive&seed=stage3",
+      "controlId": "T-14-CTL-01",
+      "action": "click",
+      "expectedContract": "后续展开计算口径。",
+      "expect": {
+        "pageId": "T-14",
+        "dialogText": "操作：综合评分"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-14-CTL-02",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-14",
+      "scenario": "positive",
+      "startPath": "/#/page/T-14?scenario=positive&seed=stage3",
+      "controlId": "T-14-CTL-02",
+      "action": "click",
+      "expectedContract": "后续筛选相关评价。",
+      "expect": {
+        "pageId": "T-14",
+        "dialogText": "操作：维度分"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-14-CTL-03",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-14",
+      "scenario": "positive",
+      "startPath": "/#/page/T-14?scenario=positive&seed=stage3",
+      "controlId": "T-14-CTL-03",
+      "action": "click",
+      "expectedContract": "后续更新评价列表。",
+      "expect": {
+        "pageId": "T-14",
+        "dialogText": "操作：评价筛选"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-14-CTL-04",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-14",
+      "scenario": "positive",
+      "startPath": "/#/page/T-14?scenario=positive&seed=stage3",
+      "controlId": "T-14-CTL-04",
+      "action": "click",
+      "expectedContract": "后续展开完整RatingRecord。",
+      "expect": {
+        "pageId": "T-14",
+        "dialogText": "操作：评价记录"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-14-CTL-05",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-14",
+      "scenario": "positive",
+      "startPath": "/#/page/T-14?scenario=positive&seed=stage3",
+      "controlId": "T-14-CTL-05",
+      "action": "click",
+      "expectedContract": "进入 T-05（/#/page/T-05），并保持当前业务对象 ID 与来源上下文。",
+      "expect": {
+        "urlContains": "/page/T-05",
+        "pageId": "T-05"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-14-CTL-06",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-14",
+      "scenario": "positive",
+      "startPath": "/#/page/T-14?scenario=positive&seed=stage3",
+      "controlId": "T-14-CTL-06",
+      "action": "click",
+      "expectedContract": "后续创建解释草稿。",
+      "expect": {
+        "pageId": "T-14",
+        "dialogText": "操作：公开解释"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-14-CTL-07",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-14",
+      "scenario": "positive",
+      "startPath": "/#/page/T-14?scenario=positive&seed=stage3",
+      "controlId": "T-14-CTL-07",
+      "action": "click",
+      "expectedContract": "后续创建AppealRequest。",
+      "expect": {
+        "pageId": "T-14",
+        "dialogText": "操作：评价申诉"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-14-CTL-08",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-14",
+      "scenario": "rating-appeal",
+      "startPath": "/#/page/T-14?scenario=rating-appeal&seed=stage3",
+      "controlId": "T-14-CTL-08",
+      "action": "click",
+      "expectedContract": "后续展开ComplaintCase。",
+      "expect": {
+        "pageId": "T-14",
+        "dialogText": "操作：投诉案件"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-14-CTL-09",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-14",
+      "scenario": "rating-appeal",
+      "startPath": "/#/page/T-14?scenario=rating-appeal&seed=stage3",
+      "controlId": "T-14-CTL-09",
+      "action": "click",
+      "expectedContract": "后续展示脱敏证据链。",
+      "expect": {
+        "pageId": "T-14",
+        "dialogText": "操作：投诉证据"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-14-CTL-10",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-14",
+      "scenario": "rating-appeal",
+      "startPath": "/#/page/T-14?scenario=rating-appeal&seed=stage3",
+      "controlId": "T-14-CTL-10",
+      "action": "click",
+      "expectedContract": "后续加载审计事件。",
+      "expect": {
+        "pageId": "T-14",
+        "dialogText": "操作：处理时间线"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-14-CTL-11",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-14",
+      "scenario": "violation-confirmed",
+      "startPath": "/#/page/T-14?scenario=violation-confirmed&seed=stage3",
+      "controlId": "T-14-CTL-11",
+      "action": "click",
+      "expectedContract": "后续展开ViolationRecord。",
+      "expect": {
+        "pageId": "T-14",
+        "dialogText": "操作：违规记录"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-14-CTL-12",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-14",
+      "scenario": "violation-confirmed",
+      "startPath": "/#/page/T-14?scenario=violation-confirmed&seed=stage3",
+      "controlId": "T-14-CTL-12",
+      "action": "click",
+      "expectedContract": "后续展示平台决定。",
+      "expect": {
+        "pageId": "T-14",
+        "dialogText": "操作：扣分/冻结说明"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-14-CTL-13",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-14",
+      "scenario": "violation-confirmed",
+      "startPath": "/#/page/T-14?scenario=violation-confirmed&seed=stage3",
+      "controlId": "T-14-CTL-13",
+      "action": "click",
+      "expectedContract": "后续创建AppealRequest。",
+      "expect": {
+        "pageId": "T-14",
+        "dialogText": "操作：违规申诉"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-14-CTL-14",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-14",
+      "scenario": "load-failed",
+      "startPath": "/#/page/T-14?scenario=load-failed&seed=stage3",
+      "controlId": "T-14-CTL-14",
+      "action": "click",
+      "expectedContract": "后续复用筛选和游标。",
+      "expect": {
+        "pageId": "T-14",
+        "dialogText": "操作：重新加载"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-14-CTL-15",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-14",
+      "scenario": "positive",
+      "startPath": "/#/page/T-14?scenario=positive&seed=stage3",
+      "controlId": "T-14-CTL-15",
+      "action": "click",
+      "expectedContract": "进入 T-09-02（/#/page/T-09-02），并保持当前业务对象 ID 与来源上下文。",
+      "expect": {
+        "urlContains": "/page/T-09-02",
+        "pageId": "T-09-02"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-14-CTL-16",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-14",
+      "scenario": "violation-confirmed",
+      "startPath": "/#/page/T-14?scenario=violation-confirmed&seed=stage3",
+      "controlId": "T-14-CTL-16",
+      "action": "click",
+      "expectedContract": "进入 T-05（/#/page/T-05），并保持当前业务对象 ID 与来源上下文。",
+      "expect": {
+        "urlContains": "/page/T-05",
+        "pageId": "T-05",
+        "stateId": "remediation"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-14-CTL-17",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-14",
+      "scenario": "positive",
+      "startPath": "/#/page/T-14?scenario=positive&seed=stage3",
+      "controlId": "T-14-CTL-17",
+      "action": "click",
+      "expectedContract": "后续返回 T-10 并保持案件提醒。",
+      "expect": {
+        "urlContains": "/page/T-10",
+        "pageId": "T-10"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-15-01-CTL-01",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-15-01",
+      "scenario": "assigned",
+      "startPath": "/#/page/T-15-01?scenario=assigned&seed=stage3",
+      "controlId": "T-15-01-CTL-01",
+      "action": "click",
+      "expectedContract": "进入 T-02。",
+      "expect": {
+        "urlContains": "/page/T-02",
+        "pageId": "T-02"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-15-01-CTL-02",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-15-01",
+      "scenario": "assigned",
+      "startPath": "/#/page/T-15-01?scenario=assigned&seed=stage3",
+      "controlId": "T-15-01-CTL-02",
+      "action": "click",
+      "expectedContract": "在 T-15-01 同页打开 measurement-context。",
+      "expect": {
+        "pageId": "T-15-01",
+        "dialogText": "操作：商品与任务上下文"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-15-01-CTL-03",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-15-01",
+      "scenario": "assigned",
+      "startPath": "/#/page/T-15-01?scenario=assigned&seed=stage3",
+      "controlId": "T-15-01-CTL-03",
+      "action": "click",
+      "expectedContract": "在 T-15-01 同页打开 appointment-sheet。",
+      "expect": {
+        "pageId": "T-15-01",
+        "dialogText": "操作：预约与改约"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-15-01-CTL-04",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-15-01",
+      "scenario": "assigned",
+      "startPath": "/#/page/T-15-01?scenario=assigned&seed=stage3",
+      "controlId": "T-15-01-CTL-04",
+      "action": "click",
+      "expectedContract": "在 T-15-01 同页打开 route-preview。",
+      "expect": {
+        "pageId": "T-15-01",
+        "dialogText": "操作：地址与路线"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-15-01-CTL-05",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-15-01",
+      "scenario": "assigned",
+      "startPath": "/#/page/T-15-01?scenario=assigned&seed=stage3",
+      "controlId": "T-15-01-CTL-05",
+      "action": "click",
+      "expectedContract": "在 T-15-01 同页打开 measurement-scope。",
+      "expect": {
+        "pageId": "T-15-01",
+        "dialogText": "操作：房屋与测量范围"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-15-01-CTL-06",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-15-01",
+      "scenario": "assigned",
+      "startPath": "/#/page/T-15-01?scenario=assigned&seed=stage3",
+      "controlId": "T-15-01-CTL-06",
+      "action": "click",
+      "expectedContract": "在 T-15-01 同页打开 tool-evidence-checklist。",
+      "expect": {
+        "pageId": "T-15-01",
+        "dialogText": "操作：工具与必拍清单"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-15-01-CTL-07",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-15-01",
+      "scenario": "assigned",
+      "startPath": "/#/page/T-15-01?scenario=assigned&seed=stage3",
+      "controlId": "T-15-01-CTL-07",
+      "action": "click",
+      "expectedContract": "在 T-15-01 同页打开 cancellation-rule-snapshot。",
+      "expect": {
+        "pageId": "T-15-01",
+        "dialogText": "操作：取消与失约规则"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-15-01-CTL-08",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-15-01",
+      "scenario": "assigned",
+      "startPath": "/#/page/T-15-01?scenario=assigned&seed=stage3",
+      "controlId": "T-15-01-CTL-08",
+      "action": "click",
+      "expectedContract": "进入 T-09-02，并携带 MeasurementOrder 引用。",
+      "expect": {
+        "urlContains": "/page/T-09-02",
+        "pageId": "T-09-02"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-15-01-CTL-09",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-15-01",
+      "scenario": "assigned",
+      "startPath": "/#/page/T-15-01?scenario=assigned&seed=stage3",
+      "controlId": "T-15-01-CTL-09",
+      "action": "click",
+      "expectedContract": "在 T-15-01 同页打开 arrival-checkin-sheet。",
+      "expect": {
+        "pageId": "T-15-01",
+        "dialogText": "操作：到场状态"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-15-01-CTL-11",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-15-01",
+      "scenario": "report-returned",
+      "startPath": "/#/page/T-15-01?scenario=report-returned&seed=stage3",
+      "controlId": "T-15-01-CTL-11",
+      "action": "click",
+      "expectedContract": "在 T-15-01 同页打开 report-return-reasons。",
+      "expect": {
+        "pageId": "T-15-01",
+        "dialogText": "操作：查看退回原因"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-15-01-CTL-12",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-15-01",
+      "scenario": "assigned",
+      "startPath": "/#/page/T-15-01?scenario=assigned&seed=stage3",
+      "controlId": "T-15-01-CTL-12",
+      "action": "click",
+      "expectedContract": "进入 T-09-02 平台客服会话。",
+      "expect": {
+        "urlContains": "/page/T-09-02",
+        "pageId": "T-09-02"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-15-02-CTL-01",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-15-02",
+      "scenario": "draft",
+      "startPath": "/#/page/T-15-02?scenario=draft&seed=stage3",
+      "controlId": "T-15-02-CTL-01",
+      "action": "click",
+      "expectedContract": "进入 T-15-01。",
+      "expect": {
+        "urlContains": "/page/T-15-01",
+        "pageId": "T-15-01"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-15-02-CTL-02",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-15-02",
+      "scenario": "draft",
+      "startPath": "/#/page/T-15-02?scenario=draft&seed=stage3",
+      "controlId": "T-15-02-CTL-02",
+      "action": "click",
+      "expectedContract": "在 T-15-02 同页打开 revision-history。",
+      "expect": {
+        "pageId": "T-15-02",
+        "dialogText": "操作：任务与版本"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-15-02-CTL-03",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-15-02",
+      "scenario": "draft",
+      "startPath": "/#/page/T-15-02?scenario=draft&seed=stage3",
+      "controlId": "T-15-02-CTL-03",
+      "action": "click",
+      "expectedContract": "在 T-15-02 同页切换 room-editor。",
+      "expect": {
+        "pageId": "T-15-02",
+        "stateId": "room-editor",
+        "entityMutationText": "切换房间"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-15-02-CTL-04",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-15-02",
+      "scenario": "draft",
+      "startPath": "/#/page/T-15-02?scenario=draft&seed=stage3",
+      "controlId": "T-15-02-CTL-04",
+      "action": "click",
+      "expectedContract": "在 T-15-02 同页打开 room-form。",
+      "expect": {
+        "pageId": "T-15-02",
+        "dialogText": "操作：新增房间"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-15-02-CTL-05",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-15-02",
+      "scenario": "draft",
+      "startPath": "/#/page/T-15-02?scenario=draft&seed=stage3",
+      "controlId": "T-15-02-CTL-05",
+      "action": "click",
+      "expectedContract": "在 T-15-02 同页打开 wall-form。",
+      "expect": {
+        "pageId": "T-15-02",
+        "dialogText": "操作：新增墙面"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-15-02-CTL-06",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-15-02",
+      "scenario": "draft",
+      "startPath": "/#/page/T-15-02?scenario=draft&seed=stage3",
+      "controlId": "T-15-02-CTL-06",
+      "action": "click",
+      "expectedContract": "在 T-15-02 同页打开 wall-delete-confirm。",
+      "expect": {
+        "pageId": "T-15-02",
+        "dialogText": "操作：删除墙面"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-15-02-CTL-07",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-15-02",
+      "scenario": "draft",
+      "startPath": "/#/page/T-15-02?scenario=draft&seed=stage3",
+      "controlId": "T-15-02-CTL-07",
+      "action": "click",
+      "expectedContract": "在 T-15-02 同页更新 wall-dimensions 草稿。",
+      "expect": {
+        "pageId": "T-15-02",
+        "dialogText": "操作：墙面尺寸字段"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-15-02-CTL-08",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-15-02",
+      "scenario": "draft",
+      "startPath": "/#/page/T-15-02?scenario=draft&seed=stage3",
+      "controlId": "T-15-02-CTL-08",
+      "action": "click",
+      "expectedContract": "在 T-15-02 同页打开 opening-deduction-form。",
+      "expect": {
+        "pageId": "T-15-02",
+        "dialogText": "操作：门窗与洞口扣减"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-15-02-CTL-09",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-15-02",
+      "scenario": "draft",
+      "startPath": "/#/page/T-15-02?scenario=draft&seed=stage3",
+      "controlId": "T-15-02-CTL-09",
+      "action": "click",
+      "expectedContract": "在 T-15-02 同页打开 evidence-uploader。",
+      "expect": {
+        "pageId": "T-15-02",
+        "dialogText": "操作：墙面照片"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-15-02-CTL-10",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-15-02",
+      "scenario": "draft",
+      "startPath": "/#/page/T-15-02?scenario=draft&seed=stage3",
+      "controlId": "T-15-02-CTL-10",
+      "action": "click",
+      "expectedContract": "在 T-15-02 同页打开 area-summary。",
+      "expect": {
+        "pageId": "T-15-02",
+        "dialogText": "操作：房间与全屋汇总"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-15-02-CTL-11",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-15-02",
+      "scenario": "draft",
+      "startPath": "/#/page/T-15-02?scenario=draft&seed=stage3",
+      "controlId": "T-15-02-CTL-11",
+      "action": "click",
+      "expectedContract": "在 T-15-02 同页更新 field-notes 草稿。",
+      "expect": {
+        "pageId": "T-15-02",
+        "dialogText": "操作：现场备注"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-15-02-CTL-12",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-15-02",
+      "scenario": "draft",
+      "startPath": "/#/page/T-15-02?scenario=draft&seed=stage3",
+      "controlId": "T-15-02-CTL-12",
+      "action": "click",
+      "expectedContract": "在 T-15-02 同页更新 draft-saved 状态。",
+      "expect": {
+        "pageId": "T-15-02",
+        "stateId": "draft-saved",
+        "entityMutationText": "保存草稿"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-15-02-CTL-13",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-15-02",
+      "scenario": "draft",
+      "startPath": "/#/page/T-15-02?scenario=draft&seed=stage3",
+      "controlId": "T-15-02-CTL-13",
+      "action": "click",
+      "expectedContract": "在 T-15-02 同页更新 responsibility-confirmation。",
+      "expect": {
+        "pageId": "T-15-02",
+        "dialogText": "操作：责任确认"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-S1-T1502-ROOM-NAME",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-15-02",
+      "scenario": "draft",
+      "startPath": "/#/page/T-15-02?scenario=draft&seed=stage3",
+      "controlId": "S1-T1502-ROOM-NAME",
+      "action": "click",
+      "expectedContract": "同页保存并允许新增房间。",
+      "expect": {
+        "pageId": "T-15-02",
+        "stateId": "room-draft",
+        "entityMutationText": "现场房间名称"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-S1-T1502-WALL-LENGTH",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-15-02",
+      "scenario": "draft",
+      "startPath": "/#/page/T-15-02?scenario=draft&seed=stage3",
+      "controlId": "S1-T1502-WALL-LENGTH",
+      "action": "click",
+      "expectedContract": "同页校验并保存。",
+      "expect": {
+        "pageId": "T-15-02",
+        "stateId": "wall-draft",
+        "entityMutationText": "现场墙面长度"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-S1-T1502-WALL-HEIGHT",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-15-02",
+      "scenario": "draft",
+      "startPath": "/#/page/T-15-02?scenario=draft&seed=stage3",
+      "controlId": "S1-T1502-WALL-HEIGHT",
+      "action": "click",
+      "expectedContract": "同页校验并保存。",
+      "expect": {
+        "pageId": "T-15-02",
+        "stateId": "wall-draft",
+        "entityMutationText": "现场墙面高度"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-11-01-CTL-01",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-11-01",
+      "scenario": "eligible",
+      "startPath": "/#/page/T-11-01?scenario=eligible&seed=stage3",
+      "controlId": "T-11-01-CTL-01",
+      "action": "click",
+      "expectedContract": "进入 T-11。",
+      "expect": {
+        "urlContains": "/page/T-11",
+        "pageId": "T-11"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-11-01-CTL-02",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-11-01",
+      "scenario": "eligible",
+      "startPath": "/#/page/T-11-01?scenario=eligible&seed=stage3",
+      "controlId": "T-11-01-CTL-02",
+      "action": "click",
+      "expectedContract": "在 T-11-01 同页打开 available-ledger。",
+      "expect": {
+        "pageId": "T-11-01",
+        "dialogText": "操作：可提现余额"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-11-01-CTL-03",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-11-01",
+      "scenario": "eligible",
+      "startPath": "/#/page/T-11-01?scenario=eligible&seed=stage3",
+      "controlId": "T-11-01-CTL-03",
+      "action": "click",
+      "expectedContract": "在 T-11-01 同页打开 settlement-sources。",
+      "expect": {
+        "pageId": "T-11-01",
+        "dialogText": "操作：结算批次来源"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-11-01-CTL-04",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-11-01",
+      "scenario": "eligible",
+      "startPath": "/#/page/T-11-01?scenario=eligible&seed=stage3",
+      "controlId": "T-11-01-CTL-04",
+      "action": "click",
+      "expectedContract": "在 T-11-01 同页更新 withdrawal-amount 草稿。",
+      "expect": {
+        "pageId": "T-11-01",
+        "stateId": "withdrawal-amount",
+        "entityMutationText": "提现金额"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-11-01-CTL-05",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-11-01",
+      "scenario": "eligible",
+      "startPath": "/#/page/T-11-01?scenario=eligible&seed=stage3",
+      "controlId": "T-11-01-CTL-05",
+      "action": "click",
+      "expectedContract": "在 T-11-01 同页打开 payout-account-sheet。",
+      "expect": {
+        "pageId": "T-11-01",
+        "dialogText": "操作：收款账户"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-11-01-CTL-06",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-11-01",
+      "scenario": "eligible",
+      "startPath": "/#/page/T-11-01?scenario=eligible&seed=stage3",
+      "controlId": "T-11-01-CTL-06",
+      "action": "click",
+      "expectedContract": "在 T-11-01 同页打开 withdrawal-rule-snapshot。",
+      "expect": {
+        "pageId": "T-11-01",
+        "dialogText": "操作：费用税费与到账说明"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-11-01-CTL-07",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-11-01",
+      "scenario": "eligible",
+      "startPath": "/#/page/T-11-01?scenario=eligible&seed=stage3",
+      "controlId": "T-11-01-CTL-07",
+      "action": "click",
+      "expectedContract": "在 T-11-01 同页进入 withdrawal-confirmation 确认面。",
+      "expect": {
+        "pageId": "T-11-01",
+        "dialogText": "操作：提交提现申请"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-11-01-CTL-08",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-11-01",
+      "scenario": "eligible",
+      "startPath": "/#/page/T-11-01?scenario=eligible&seed=stage3",
+      "controlId": "T-11-01-CTL-08",
+      "action": "click",
+      "expectedContract": "在 T-11-01 同页打开 withdrawal-history。",
+      "expect": {
+        "pageId": "T-11-01",
+        "dialogText": "操作：提现记录"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-11-01-CTL-09",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-11-01",
+      "scenario": "eligible",
+      "startPath": "/#/page/T-11-01?scenario=eligible&seed=stage3",
+      "controlId": "T-11-01-CTL-09",
+      "action": "click",
+      "expectedContract": "在 T-11-01 同页打开 payout-retry-confirm。",
+      "expect": {
+        "pageId": "T-11-01",
+        "dialogText": "操作：到账失败重试"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-11-01-CTL-10",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-11-01",
+      "scenario": "eligible",
+      "startPath": "/#/page/T-11-01?scenario=eligible&seed=stage3",
+      "controlId": "T-11-01-CTL-10",
+      "action": "click",
+      "expectedContract": "在 T-11-01 同页打开 account-review-sheet。",
+      "expect": {
+        "pageId": "T-11-01",
+        "dialogText": "操作：账户审核"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    },
+    {
+      "id": "S3-T-11-01-CTL-11",
+      "stage": "interaction-stage-3-worker",
+      "pageId": "T-11-01",
+      "scenario": "eligible",
+      "startPath": "/#/page/T-11-01?scenario=eligible&seed=stage3",
+      "controlId": "T-11-01-CTL-11",
+      "action": "click",
+      "expectedContract": "进入 T-09-02，并携带 WorkerWithdrawalRequest 引用。",
+      "expect": {
+        "urlContains": "/page/T-09-02",
+        "pageId": "T-09-02"
+      },
+      "forbid": {
+        "genericSuccessToastOnly": true
+      }
+    }
+  ],
+  "scenarioCoverage": {
+    "mappedControls": 285,
+    "missingControls": 0,
+    "duplicateVisibleControls": 0,
+    "missing": [],
+    "duplicates": []
+  }
+}

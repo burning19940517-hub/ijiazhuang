@@ -1,0 +1,352 @@
+{
+  "schemaVersion": "1.0",
+  "stage": "interaction-stage-4c-admin-static",
+  "generatedAt": "2026-08-02T06:01:20.573Z",
+  "summary": {
+    "passed": 25,
+    "failed": 0
+  },
+  "counts": {
+    "pages": 31,
+    "scenarios": 251,
+    "materialControls": 869,
+    "stage4cNewPass": 869,
+    "stage4cHighRiskPass": 14,
+    "fullProductImplementedControls": 3249,
+    "fullProductPendingControls": 988,
+    "fullProductRuntimePass": 3257,
+    "fullProductRuntimeNotRun": 988,
+    "fullyImplementedPages": 170,
+    "incompletePages": 33
+  },
+  "recovery": {
+    "path": "evidence/baselines/2.3.0-interaction-stage4b-admin-candidate-source.zip",
+    "sha256": "8c75804c92b6366bebc82ddcc649ca4171d1a1338d858792cbe57e3c60ba7a0e",
+    "bytes": 30108170
+  },
+  "checks": [
+    {
+      "id": "S4C-VERSION",
+      "status": "pass",
+      "actual": "2.4.0-interaction-stage4c-admin-candidate",
+      "expected": "2.4.0-interaction-stage4c-admin-candidate"
+    },
+    {
+      "id": "S4C-SCOPE",
+      "status": "pass",
+      "actual": {
+        "pages": 31,
+        "scenarios": 251,
+        "controls": 869
+      },
+      "expected": {
+        "pages": 31,
+        "scenarios": 251,
+        "controls": 869
+      }
+    },
+    {
+      "id": "S4C-SCOPE-PAGES",
+      "status": "pass",
+      "actual": {
+        "fully-implemented-evidence-derived": 31
+      },
+      "expected": {
+        "fully-implemented-evidence-derived": 31
+      }
+    },
+    {
+      "id": "S4C-SCOPE-CONTROLS",
+      "status": "pass",
+      "actual": {
+        "implemented-evidence-derived": 869
+      },
+      "expected": {
+        "implemented-evidence-derived": 869
+      }
+    },
+    {
+      "id": "S4C-CONTRACT-MAP",
+      "status": "pass",
+      "actual": {
+        "tests": 869,
+        "mapped": 869,
+        "missing": 0,
+        "duplicates": 0
+      },
+      "expected": {
+        "tests": 869,
+        "mapped": 869,
+        "missing": 0,
+        "duplicates": 0
+      }
+    },
+    {
+      "id": "S4C-RUNTIME",
+      "status": "pass",
+      "actual": {
+        "pass": 869,
+        "fail": 0
+      },
+      "expected": {
+        "pass": 869,
+        "fail": 0
+      }
+    },
+    {
+      "id": "S4C-HIGH-RISK",
+      "status": "pass",
+      "actual": {
+        "pass": 14,
+        "fail": 0
+      },
+      "expected": {
+        "pass": 14,
+        "fail": 0
+      }
+    },
+    {
+      "id": "S4C-BROWSER",
+      "status": "pass",
+      "actual": {
+        "pages": 31,
+        "viewport": 124,
+        "fail": 0,
+        "console": 0,
+        "pageErrors": 0,
+        "http": 0
+      },
+      "expected": {
+        "pages": 31,
+        "viewport": 124,
+        "fail": 0
+      }
+    },
+    {
+      "id": "S4C-REGRESSION-STAGE1",
+      "status": "pass",
+      "actual": {
+        "pass": 59,
+        "fail": 0
+      },
+      "expected": {
+        "pass": 59,
+        "fail": 0
+      }
+    },
+    {
+      "id": "S4C-REGRESSION-STAGE2",
+      "status": "pass",
+      "actual": {
+        "core": 470,
+        "risk": 18,
+        "fail": 0
+      },
+      "expected": {
+        "core": 470,
+        "risk": 18,
+        "fail": 0
+      }
+    },
+    {
+      "id": "S4C-REGRESSION-STAGE3",
+      "status": "pass",
+      "actual": {
+        "core": 285,
+        "risk": 10,
+        "fail": 0
+      },
+      "expected": {
+        "core": 285,
+        "risk": 10,
+        "fail": 0
+      }
+    },
+    {
+      "id": "S4C-REGRESSION-STAGE4A",
+      "status": "pass",
+      "actual": {
+        "core": 664,
+        "risk": 11,
+        "fail": 0
+      },
+      "expected": {
+        "core": 664,
+        "risk": 11,
+        "fail": 0
+      }
+    },
+    {
+      "id": "S4C-REGRESSION-STAGE4B",
+      "status": "pass",
+      "actual": {
+        "core": 910,
+        "risk": 12,
+        "fail": 0
+      },
+      "expected": {
+        "core": 910,
+        "risk": 12,
+        "fail": 0
+      }
+    },
+    {
+      "id": "S4C-PRODUCT-COUNTS",
+      "status": "pass",
+      "actual": {
+        "implemented-evidence-derived": 3249,
+        "interaction-pending": 988
+      },
+      "expected": {
+        "implemented-evidence-derived": 3249,
+        "interaction-pending": 988
+      }
+    },
+    {
+      "id": "S4C-RUNTIME-COUNTS",
+      "status": "pass",
+      "actual": {
+        "not-run": 988,
+        "pass": 3257
+      },
+      "expected": {
+        "pass": 3257,
+        "not-run": 988
+      }
+    },
+    {
+      "id": "S4C-PAGE-COUNTS",
+      "status": "pass",
+      "actual": {
+        "implemented": 170,
+        "incomplete": 33
+      },
+      "expected": {
+        "implemented": 170,
+        "incomplete": 33
+      }
+    },
+    {
+      "id": "S4C-LATER-BOUNDARY",
+      "status": "pass",
+      "actual": {
+        "pages": 33,
+        "controls": 988,
+        "pageStatus": {
+          "interaction-pending": 33
+        },
+        "controlStatus": {
+          "interaction-pending": 988
+        }
+      },
+      "expected": {
+        "pages": 33,
+        "controls": 988,
+        "pending": true
+      }
+    },
+    {
+      "id": "S4C-FLOWS",
+      "status": "pass",
+      "actual": [
+        "S4C-FLOW-PAYMENT-REFUND",
+        "S4C-FLOW-SETTLEMENT-INVOICE",
+        "S4C-FLOW-REFERRAL-ATTRIBUTION",
+        "S4C-FLOW-COMMISSION-WITHDRAWAL"
+      ],
+      "expected": 4
+    },
+    {
+      "id": "S4C-STATE-MACHINES",
+      "status": "pass",
+      "actual": [
+        "SM-PAYMENT-ORDER-S4C",
+        "SM-REFUND-CASE-S4C",
+        "SM-SETTLEMENT-S4C",
+        "SM-INVOICE-S4C",
+        "SM-REFERRAL-BINDING-S4C",
+        "SM-ATTRIBUTION-S4C",
+        "SM-COMMISSION-S4C",
+        "SM-WITHDRAWAL-S4C"
+      ],
+      "expected": 8
+    },
+    {
+      "id": "S4C-ACCEPTANCE",
+      "status": "pass",
+      "actual": 869,
+      "expected": 869
+    },
+    {
+      "id": "S4C-UNIQUE",
+      "status": "pass",
+      "actual": {
+        "pages": true,
+        "controls": true,
+        "tests": true
+      },
+      "expected": true
+    },
+    {
+      "id": "S4C-RECOVERY",
+      "status": "pass",
+      "actual": {
+        "path": "evidence/baselines/2.3.0-interaction-stage4b-admin-candidate-source.zip",
+        "sha256": "8c75804c92b6366bebc82ddcc649ca4171d1a1338d858792cbe57e3c60ba7a0e",
+        "bytes": 30108170
+      },
+      "expected": "exists with SHA-256"
+    },
+    {
+      "id": "S4C-UTF8",
+      "status": "pass",
+      "actual": [],
+      "expected": []
+    },
+    {
+      "id": "S4C-MONEY-CONSERVATION",
+      "status": "pass",
+      "actual": {
+        "allocation": {
+          "paymentBatchId": "PAYB-S4C-0001",
+          "totalCents": 10308800,
+          "conserved": true,
+          "duplicatePrevented": true
+        },
+        "payment": {
+          "paymentOrderId": "PAY-CD-WX-001",
+          "status": "paid",
+          "chargedCount": 1,
+          "reconciliation": "matched"
+        }
+      },
+      "expected": {
+        "conserved": true,
+        "chargedCount": 1
+      }
+    },
+    {
+      "id": "S4C-REFERRAL-BOUNDARY",
+      "status": "pass",
+      "actual": {
+        "attribution": {
+          "referralBindingId": "REF-CD-9001",
+          "validDays": 90,
+          "attributionId": "ATTR-CD-001",
+          "finalPromoterId": "PROM-CD-0108"
+        },
+        "relationship": {
+          "relationChangeId": "RELCHG-CD-001",
+          "status": "approved",
+          "toParentId": "PROM-CD-0999",
+          "maxLevel": 2,
+          "selfApprovalPrevented": true
+        }
+      },
+      "expected": {
+        "validDays": 90,
+        "maxLevel": 2
+      }
+    }
+  ]
+}

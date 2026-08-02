@@ -1,0 +1,192 @@
+{
+  "schemaVersion": "1.0",
+  "stage": "interaction-stage-3-worker-static",
+  "generatedAt": "2026-08-02T04:23:35.106Z",
+  "passed": 16,
+  "failed": 0,
+  "checks": [
+    {
+      "id": "S3-STATIC-VERSION",
+      "status": "pass",
+      "actual": "2.1.0-interaction-stage3-worker-candidate",
+      "expected": "2.1.0-interaction-stage3-worker-candidate"
+    },
+    {
+      "id": "S3-STATIC-PAGES",
+      "status": "pass",
+      "actual": {
+        "total": 203,
+        "worker": 20
+      },
+      "expected": {
+        "total": 203,
+        "worker": 20
+      }
+    },
+    {
+      "id": "S3-STATIC-WORKER-IMPLEMENTED",
+      "status": "pass",
+      "actual": {
+        "implemented": 20
+      },
+      "expected": {
+        "implemented": 20
+      }
+    },
+    {
+      "id": "S3-STATIC-WORKER-CONTROLS",
+      "status": "pass",
+      "actual": {
+        "total": 293,
+        "status": {
+          "implemented-evidence-derived": 293
+        }
+      },
+      "expected": {
+        "total": 293,
+        "implemented": 293
+      }
+    },
+    {
+      "id": "S3-STATIC-CONTRACT-MAP",
+      "status": "pass",
+      "actual": {
+        "stage3Tests": 285,
+        "workerMaterialControlsMapped": 293,
+        "missing": 0,
+        "duplicates": 0
+      },
+      "expected": {
+        "stage3Tests": 285,
+        "workerMaterialControlsMapped": 293,
+        "missing": 0,
+        "duplicates": 0
+      }
+    },
+    {
+      "id": "S3-STATIC-RUNTIME",
+      "status": "pass",
+      "actual": {
+        "pass": 285,
+        "fail": 0
+      },
+      "expected": {
+        "pass": 285,
+        "fail": 0
+      }
+    },
+    {
+      "id": "S3-STATIC-HIGH-RISK",
+      "status": "pass",
+      "actual": {
+        "pass": 10,
+        "fail": 0
+      },
+      "expected": {
+        "pass": 10,
+        "fail": 0
+      }
+    },
+    {
+      "id": "S3-STATIC-REGRESSION-STAGE1",
+      "status": "pass",
+      "actual": {
+        "pass": 59,
+        "fail": 0
+      },
+      "expected": {
+        "pass": 59,
+        "fail": 0
+      }
+    },
+    {
+      "id": "S3-STATIC-REGRESSION-STAGE2",
+      "status": "pass",
+      "actual": {
+        "corePass": 470,
+        "coreFail": 0,
+        "riskPass": 18,
+        "riskFail": 0
+      },
+      "expected": {
+        "corePass": 470,
+        "riskPass": 18,
+        "fail": 0
+      }
+    },
+    {
+      "id": "S3-STATIC-BROWSER",
+      "status": "pass",
+      "actual": {
+        "pages": 20,
+        "checksPassed": 83,
+        "failed": 0,
+        "console": 0,
+        "pageErrors": 0,
+        "http": 0
+      },
+      "expected": {
+        "pages": 20,
+        "failed": 0
+      }
+    },
+    {
+      "id": "S3-STATIC-PRODUCT-COUNTS",
+      "status": "pass",
+      "actual": {
+        "implemented-evidence-derived": 806,
+        "interaction-pending": 3431
+      },
+      "expected": {
+        "implemented-evidence-derived": 806,
+        "interaction-pending": 3431
+      }
+    },
+    {
+      "id": "S3-STATIC-TEST-COUNTS",
+      "status": "pass",
+      "actual": {
+        "not-run": 3431,
+        "pass": 814
+      },
+      "expected": {
+        "pass": 814,
+        "not-run": 3431
+      }
+    },
+    {
+      "id": "S3-STATIC-PAGE-COUNTS",
+      "status": "pass",
+      "actual": {
+        "implemented": 64,
+        "incomplete": 139
+      },
+      "expected": {
+        "implemented": 64,
+        "incomplete": 139
+      }
+    },
+    {
+      "id": "S3-STATIC-ADMIN-BOUNDARY",
+      "status": "pass",
+      "actual": 6,
+      "expected": 6
+    },
+    {
+      "id": "S3-STATIC-UNIQUE-IDS",
+      "status": "pass",
+      "actual": {
+        "pages": true,
+        "controls": true,
+        "tests": true
+      },
+      "expected": true
+    },
+    {
+      "id": "S3-STATIC-RECOVERY",
+      "status": "pass",
+      "actual": "evidence/baselines/2.0.0-interaction-stage2-customer-candidate-source.zip",
+      "expected": "exists"
+    }
+  ]
+}

@@ -1,0 +1,555 @@
+{
+  "reportType": "IA-FIX page-and-path gate",
+  "candidateVersion": "1.9.0-interaction-stage1-candidate",
+  "generatedAt": "2026-08-02T08:13:46.343Z",
+  "baseline": {
+    "previousPages": 197,
+    "previousScenarios": 1336,
+    "previousControls": 4140,
+    "previousImplemented": 0
+  },
+  "current": {
+    "pages": 203,
+    "uiComplete": 203,
+    "scenarios": 1370,
+    "controls": 4236,
+    "implemented": 0,
+    "runtimeNotRun": 4236,
+    "addedPages": [
+      "C-08-03",
+      "C-16-03",
+      "C-16-04",
+      "T-11-01",
+      "T-15-01",
+      "T-15-02"
+    ],
+    "handoffs": 5
+  },
+  "chains": [
+    {
+      "id": "C-CHAIN-01",
+      "name": "发现、收藏与选品",
+      "pages": [
+        "C-01",
+        "C-02",
+        "C-03",
+        "C-04",
+        "C-05",
+        "C-06"
+      ],
+      "missingPages": [],
+      "status": "pass"
+    },
+    {
+      "id": "C-CHAIN-02",
+      "name": "自测、方案与正式订单",
+      "pages": [
+        "C-06",
+        "C-07-01",
+        "C-07-02",
+        "C-07-03",
+        "C-07-04",
+        "C-07-05",
+        "C-09-01",
+        "C-09-02",
+        "C-09-03"
+      ],
+      "missingPages": [],
+      "status": "pass"
+    },
+    {
+      "id": "C-CHAIN-03",
+      "name": "99元量房、报告与方案",
+      "pages": [
+        "C-07-01",
+        "C-08-01",
+        "C-08-02",
+        "C-08-03",
+        "C-09-01",
+        "C-09-02",
+        "C-09-03"
+      ],
+      "missingPages": [],
+      "status": "pass"
+    },
+    {
+      "id": "C-CHAIN-04",
+      "name": "主订单、阶段支付、物流安装、验收售后",
+      "pages": [
+        "C-09-03",
+        "C-10-01",
+        "C-10-02",
+        "C-16-02",
+        "C-16-03",
+        "C-16-04",
+        "C-18",
+        "C-19-01",
+        "C-19-02"
+      ],
+      "missingPages": [],
+      "status": "pass"
+    },
+    {
+      "id": "C-CHAIN-05",
+      "name": "找工帮与平台派单",
+      "pages": [
+        "C-11-01",
+        "C-12",
+        "C-11-02",
+        "C-11-03",
+        "C-14"
+      ],
+      "missingPages": [],
+      "status": "pass"
+    },
+    {
+      "id": "C-CHAIN-06",
+      "name": "消息与业务引用",
+      "pages": [
+        "C-13",
+        "C-14",
+        "C-11-03",
+        "C-16-02",
+        "C-16-03",
+        "C-16-04"
+      ],
+      "missingPages": [],
+      "status": "pass"
+    },
+    {
+      "id": "C-CHAIN-07",
+      "name": "我的、订单与支付中心",
+      "pages": [
+        "C-15",
+        "C-16-01",
+        "C-16-02",
+        "C-17",
+        "C-10-01",
+        "C-10-02"
+      ],
+      "missingPages": [],
+      "status": "pass"
+    },
+    {
+      "id": "C-CHAIN-08",
+      "name": "二级分销、佣金与提现",
+      "pages": [
+        "C-15",
+        "C-20-01",
+        "C-20-02",
+        "C-20-03",
+        "C-20-04",
+        "C-20-05"
+      ],
+      "missingPages": [],
+      "status": "pass"
+    },
+    {
+      "id": "C-CHAIN-09",
+      "name": "个人资料、地址与房屋资产",
+      "pages": [
+        "C-15",
+        "C-21-01",
+        "C-21-02",
+        "C-21-03",
+        "C-21-04"
+      ],
+      "missingPages": [],
+      "status": "pass"
+    },
+    {
+      "id": "T-CHAIN-01",
+      "name": "入驻与审核",
+      "pages": [
+        "T-01-01",
+        "T-01-02",
+        "T-01-03",
+        "T-02"
+      ],
+      "missingPages": [],
+      "status": "pass"
+    },
+    {
+      "id": "T-CHAIN-02",
+      "name": "工作台与平台派单",
+      "pages": [
+        "T-02",
+        "T-03",
+        "T-04",
+        "T-05"
+      ],
+      "missingPages": [],
+      "status": "pass"
+    },
+    {
+      "id": "T-CHAIN-03",
+      "name": "量房预约、到场与报告",
+      "pages": [
+        "T-02",
+        "T-03",
+        "T-15-01",
+        "T-15-02",
+        "C-08-03"
+      ],
+      "missingPages": [],
+      "status": "pass"
+    },
+    {
+      "id": "T-CHAIN-04",
+      "name": "安装、增项、完工与用户验收",
+      "pages": [
+        "T-04",
+        "T-05",
+        "T-06",
+        "T-07",
+        "T-08",
+        "C-18"
+      ],
+      "missingPages": [],
+      "status": "pass"
+    },
+    {
+      "id": "T-CHAIN-05",
+      "name": "整改与再次验收",
+      "pages": [
+        "T-02",
+        "T-04",
+        "T-05",
+        "T-06",
+        "T-08",
+        "C-18"
+      ],
+      "missingPages": [],
+      "status": "pass"
+    },
+    {
+      "id": "T-CHAIN-06",
+      "name": "消息",
+      "pages": [
+        "T-09-01",
+        "T-09-02"
+      ],
+      "missingPages": [],
+      "status": "pass"
+    },
+    {
+      "id": "T-CHAIN-07",
+      "name": "我的、资料设置、评分申诉与结算提现",
+      "pages": [
+        "T-10",
+        "T-11",
+        "T-11-01",
+        "T-12",
+        "T-13",
+        "T-14"
+      ],
+      "missingPages": [],
+      "status": "pass"
+    },
+    {
+      "id": "A-CHAIN-01",
+      "name": "登录、工作台、审批、权限与审计",
+      "pages": [
+        "A-00-01",
+        "A-01-01",
+        "A-01-02",
+        "A-01-05",
+        "A-12-01",
+        "A-12-02",
+        "A-12-06"
+      ],
+      "missingPages": [],
+      "status": "pass"
+    },
+    {
+      "id": "A-CHAIN-02",
+      "name": "用户、师傅、商家账号生态",
+      "pages": [
+        "A-02-01",
+        "A-02-02",
+        "A-02-03",
+        "A-02-04",
+        "A-02-05",
+        "A-04-02",
+        "A-04-03",
+        "A-04-04",
+        "A-04-05",
+        "A-04-06",
+        "A-03-09",
+        "A-03-10",
+        "A-03-01",
+        "A-03-02",
+        "A-03-11",
+        "A-03-12"
+      ],
+      "missingPages": [],
+      "status": "pass"
+    },
+    {
+      "id": "A-CHAIN-03",
+      "name": "商品、案例、素材与首页运营",
+      "pages": [
+        "A-03-13",
+        "A-03-14",
+        "A-03-05",
+        "A-03-06",
+        "A-03-07",
+        "A-03-19",
+        "A-03-15",
+        "A-03-03",
+        "A-03-16",
+        "A-03-17",
+        "A-03-18",
+        "A-11-01",
+        "A-11-02",
+        "A-11-03",
+        "A-11-04"
+      ],
+      "missingPages": [],
+      "status": "pass"
+    },
+    {
+      "id": "A-CHAIN-04",
+      "name": "测量、方案、报价与商家确认",
+      "pages": [
+        "A-05-07",
+        "A-05-02",
+        "A-05-08",
+        "A-05-09",
+        "A-05-10",
+        "A-05-11",
+        "A-05-12",
+        "A-05-01",
+        "A-05-03",
+        "A-05-04",
+        "A-05-13",
+        "A-05-05",
+        "A-05-06"
+      ],
+      "missingPages": [],
+      "status": "pass"
+    },
+    {
+      "id": "A-CHAIN-05",
+      "name": "订单、阶段款、支付、改价与退款",
+      "pages": [
+        "A-06-01",
+        "A-06-02",
+        "A-06-09",
+        "A-06-10",
+        "A-06-03",
+        "A-06-04",
+        "A-06-07",
+        "A-06-08",
+        "A-08-01",
+        "A-08-10",
+        "A-08-03",
+        "A-08-04",
+        "A-08-05"
+      ],
+      "missingPages": [],
+      "status": "pass"
+    },
+    {
+      "id": "A-CHAIN-06",
+      "name": "物流、安装需求、派单与履约",
+      "pages": [
+        "A-06-05",
+        "A-06-11",
+        "A-06-12",
+        "A-06-13",
+        "A-07-01",
+        "A-07-02",
+        "A-07-03",
+        "A-07-04",
+        "A-07-05",
+        "A-06-06",
+        "A-06-14",
+        "A-06-15",
+        "A-06-16",
+        "A-06-17",
+        "A-06-18"
+      ],
+      "missingPages": [],
+      "status": "pass"
+    },
+    {
+      "id": "A-CHAIN-07",
+      "name": "客服、售后、整改、质保与争议",
+      "pages": [
+        "A-10-01",
+        "A-10-09",
+        "A-10-14",
+        "A-10-15",
+        "A-10-02",
+        "A-10-10",
+        "A-10-03",
+        "A-10-11",
+        "A-10-07",
+        "A-10-05",
+        "A-10-12",
+        "A-10-17",
+        "A-10-08",
+        "A-10-13",
+        "A-10-06"
+      ],
+      "missingPages": [],
+      "status": "pass"
+    },
+    {
+      "id": "A-CHAIN-08",
+      "name": "结算、分销、佣金与提现",
+      "pages": [
+        "A-08-14",
+        "A-08-06",
+        "A-08-11",
+        "A-08-07",
+        "A-08-12",
+        "A-08-13",
+        "A-08-08",
+        "A-08-15",
+        "A-08-16",
+        "A-09-01",
+        "A-09-09",
+        "A-09-02",
+        "A-09-10",
+        "A-09-03",
+        "A-09-11",
+        "A-09-05",
+        "A-09-12",
+        "A-09-13",
+        "A-09-15",
+        "A-09-06",
+        "A-09-14",
+        "A-09-07"
+      ],
+      "missingPages": [],
+      "status": "pass"
+    },
+    {
+      "id": "A-CHAIN-09",
+      "name": "协议、风控、城市、配置与审计",
+      "pages": [
+        "A-12-04",
+        "A-12-05",
+        "A-12-07",
+        "A-07-01",
+        "A-12-01",
+        "A-12-02",
+        "A-12-03",
+        "A-12-08",
+        "A-12-09",
+        "A-12-10",
+        "A-12-11",
+        "A-12-12",
+        "A-12-06"
+      ],
+      "missingPages": [],
+      "status": "pass"
+    }
+  ],
+  "closure": [
+    {
+      "id": "P0-01",
+      "status": "closed",
+      "evidence": "C-04 已有 SelectionItem 入口到 C-06"
+    },
+    {
+      "id": "P0-02",
+      "status": "closed",
+      "evidence": "C-06 已按 SelectionItem 独立放行"
+    },
+    {
+      "id": "P0-03",
+      "status": "closed",
+      "evidence": "量房报告耐久页连接预约与方案"
+    },
+    {
+      "id": "P0-04",
+      "status": "closed",
+      "evidence": "师傅量房任务与报告提交闭环"
+    },
+    {
+      "id": "P0-05",
+      "status": "closed",
+      "evidence": "订单详情进入物流与安装服务"
+    },
+    {
+      "id": "P0-06",
+      "status": "closed",
+      "evidence": "五组结构化跨端 handoff 已建立"
+    },
+    {
+      "id": "P1-01",
+      "status": "closed",
+      "evidence": "接单和整改回流目标唯一"
+    },
+    {
+      "id": "P1-02",
+      "status": "closed",
+      "evidence": "C-21 四类资产入口拆清"
+    },
+    {
+      "id": "P1-03",
+      "status": "closed",
+      "evidence": "后台粗目标替换为稳定页面"
+    },
+    {
+      "id": "P1-04",
+      "status": "closed",
+      "evidence": "三个弱入口页面已有唯一来源控件"
+    },
+    {
+      "id": "P1-05",
+      "status": "closed",
+      "evidence": "全部控件具有 page/resolver/surface/state 合同"
+    },
+    {
+      "id": "P1-06",
+      "status": "closed",
+      "evidence": "陈旧未开始/未绘制/后续模块路径文案清零"
+    },
+    {
+      "id": "P1-07",
+      "status": "closed",
+      "evidence": "师傅结算批次与提现请求页面边界明确"
+    },
+    {
+      "id": "P1-08",
+      "status": "closed",
+      "evidence": "消息引用与找工服务按类型落页"
+    },
+    {
+      "id": "P1-09",
+      "status": "closed",
+      "evidence": "分销归因佣金提现跨端承接已结构化"
+    },
+    {
+      "id": "P2-01",
+      "status": "closed",
+      "evidence": "发票由 C-16-02 同页抽屉承载"
+    }
+  ],
+  "structure": {
+    "pageDuplicates": [],
+    "controlDuplicates": [],
+    "scenarioDuplicates": [],
+    "invalidTargetPages": [],
+    "invalidHandoffs": [],
+    "controlsWithoutStructuredTarget": [],
+    "stalePathCopy": [],
+    "missingRenderedControls": [],
+    "encodingFailures": []
+  },
+  "assertions": {
+    "all25ChainsResolve": true,
+    "allPriorFindingsClosed": true,
+    "allPagesUiComplete": true,
+    "noBusinessInteractionsImplemented": false,
+    "runtimeTestsRemainNotRun": true,
+    "structuredHandoffsComplete": true,
+    "noStructuralErrors": true
+  },
+  "interactionStageBoundary": "本次不执行导航、表单、支付、派单、上传、消息、结算或提现；所有正式交互继续 interaction-pending，runtimeTests 继续 not-run。",
+  "status": "fail"
+}

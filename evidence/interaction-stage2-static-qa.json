@@ -1,0 +1,197 @@
+{
+  "schemaVersion": "1.0",
+  "stage": "interaction-stage-2-customer-static-qa",
+  "generatedAt": "2026-08-02T03:53:02.886Z",
+  "summary": {
+    "passed": 22,
+    "failed": 0
+  },
+  "counts": {
+    "productPages": 203,
+    "customerPages": 44,
+    "customerMaterialControls": 506,
+    "stage1CustomerMaterialControls": 36,
+    "stage2NewPassControls": 470,
+    "customerRuntimeKernelControls": 1,
+    "implementedControls": 521,
+    "pendingControls": 3716,
+    "runtimePass": 529,
+    "runtimeNotRun": 3716
+  },
+  "checks": [
+    {
+      "id": "candidate-version",
+      "actual": "2.0.0-interaction-stage2-customer-candidate",
+      "expected": "2.0.0-interaction-stage2-customer-candidate",
+      "status": "pass"
+    },
+    {
+      "id": "customer-pages",
+      "actual": 44,
+      "expected": 44,
+      "status": "pass"
+    },
+    {
+      "id": "customer-material-controls",
+      "actual": 506,
+      "expected": 506,
+      "status": "pass"
+    },
+    {
+      "id": "customer-runtime-kernel-controls",
+      "actual": 1,
+      "expected": 1,
+      "status": "pass"
+    },
+    {
+      "id": "stage2-contract-controls",
+      "actual": 470,
+      "expected": 470,
+      "status": "pass"
+    },
+    {
+      "id": "stage2-main-pass",
+      "actual": [
+        470,
+        0
+      ],
+      "expected": [
+        470,
+        0
+      ],
+      "status": "pass"
+    },
+    {
+      "id": "stage2-high-risk-pass",
+      "actual": [
+        18,
+        0
+      ],
+      "expected": [
+        18,
+        0
+      ],
+      "status": "pass"
+    },
+    {
+      "id": "stage1-regression",
+      "actual": [
+        59,
+        0
+      ],
+      "expected": [
+        59,
+        0
+      ],
+      "status": "pass"
+    },
+    {
+      "id": "browser-responsive",
+      "actual": [
+        43,
+        0,
+        0,
+        0,
+        0
+      ],
+      "expected": [
+        43,
+        0,
+        0,
+        0,
+        0
+      ],
+      "status": "pass"
+    },
+    {
+      "id": "customer-fully-implemented-pages",
+      "actual": 44,
+      "expected": 44,
+      "status": "pass"
+    },
+    {
+      "id": "customer-implemented-controls",
+      "actual": 507,
+      "expected": 507,
+      "status": "pass"
+    },
+    {
+      "id": "full-product-control-status",
+      "actual": {
+        "implemented-evidence-derived": 521,
+        "interaction-pending": 3716
+      },
+      "expected": {
+        "implemented-evidence-derived": 521,
+        "interaction-pending": 3716
+      },
+      "status": "pass"
+    },
+    {
+      "id": "full-product-runtime-status",
+      "actual": {
+        "not-run": 3716,
+        "pass": 529
+      },
+      "expected": {
+        "not-run": 3716,
+        "pass": 529
+      },
+      "status": "pass"
+    },
+    {
+      "id": "non-c-implemented-scope",
+      "actual": 14,
+      "expected": 14,
+      "status": "pass"
+    },
+    {
+      "id": "implemented-control-evidence-closure",
+      "actual": [],
+      "expected": [],
+      "status": "pass"
+    },
+    {
+      "id": "control-id-unique",
+      "actual": 4237,
+      "expected": 4237,
+      "status": "pass"
+    },
+    {
+      "id": "runtime-test-id-unique",
+      "actual": 4245,
+      "expected": 4245,
+      "status": "pass"
+    },
+    {
+      "id": "stage2-flows",
+      "actual": 6,
+      "expected": 6,
+      "status": "pass"
+    },
+    {
+      "id": "stage2-state-machines",
+      "actual": 5,
+      "expected": 5,
+      "status": "pass"
+    },
+    {
+      "id": "stage2-acceptance-suite",
+      "actual": 1,
+      "expected": 1,
+      "status": "pass"
+    },
+    {
+      "id": "stage1-recovery-archive",
+      "actual": true,
+      "expected": true,
+      "status": "pass"
+    },
+    {
+      "id": "utf8-replacement-character-scan",
+      "actual": [],
+      "expected": [],
+      "status": "pass"
+    }
+  ]
+}
